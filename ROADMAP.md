@@ -209,8 +209,10 @@ along with which source can answer a Canadian fund at all.
 
 ### Included work
 
-- Make the issuer fallback work end to end for one UCITS fund, then for the rest
-  of the non-US universe.
+- Resolve T25's source decision against one Canadian fund first, then make
+  that route work end to end and grow coverage by portfolio value. Keep UCITS
+  as an additional validation case; do not assume the current scraper covers
+  either market. See the September 14 sourcing review linked from `TASKS.md`.
 - Measure the hit rate against the consuming client's real holdings and record
   the number, not an impression.
 - Settle whether share classes need separate entries: the client holds `VWRP`
@@ -232,7 +234,9 @@ along with which source can answer a Canadian fund at all.
 
 ### Exit criteria
 
-- At least one UCITS fund publishes `country_weights` sourced from its issuer.
+- At least one Canadian fund publishes attributable `country_weights` from
+  the source selected in T25, with any proxy explicitly labelled; retain an
+  issuer-sourced UCITS case to verify the second market.
 - The hit rate against the client's holdings is recorded in `TASKS.md` with the
   date and the sample size.
 - Every universe entry either produces a record or carries a recorded reason it
@@ -242,16 +246,19 @@ along with which source can answer a Canadian fund at all.
 
 - Automated: tests over a captured issuer holdings file, so the parser is tested
   without a live fetch.
-- Manual: fetch a UCITS record over the CDN and compare its country weights
-  against the issuer's own factsheet.
+- Manual: fetch Canadian and UCITS records over the CDN and compare weights
+  with their named sources. Record source as-of dates and any proxy differences.
 
 ## Phase 4: A published dataset that is as fresh as it claims
 
 ### Outcome
 
 The dataset served over the CDN is current, and its `next_refresh_at` is a
-commitment rather than a claim. Today the last refresh committed on 2026-05-31,
-the published `next_refresh_at` was 2026-06-07, and both are months past.
+commitment rather than a claim. The original baseline was a May 31 refresh
+with `next_refresh_at` June 7. As checked September 14, the fork has published
+September 6 and 13 refresh commits. That establishes publication activity, not
+completion of the freshness-check and immutable-release work below. W11 carries
+source as-of dates into the client so a new build cannot hide an older filing.
 
 ### Included work
 
@@ -311,11 +318,13 @@ are blocked on nothing this repository does and can start immediately.
 - Not blocked on this repository, and startable now: give the client's profile
   model a weighted country field, and stop the region axis assigning one country
   at a flat 100%. Seed the 22 ISO 3166-1 countries the client's taxonomy omits.
-- Blocked on Phase 3: a profile source that reads this dataset, its cache, and
-  the wiring that consults it before falling back to the client's own
-  enrichment.
+- Blocked on Phase 3 and W8/W9: a profile source that reads this dataset, its
+  cache, and the wiring that consults it before falling back to the client's
+  own enrichment.
 - Blocked on Phase 2: treating an absent weighted list as unknown rather than as
-  zero coverage.
+  zero coverage. W11 defines how source age and partial coverage survive into
+  the client. W10's full constituents serve P9 look-through separately and do
+  not block geographic classification.
 
 ### Dependencies and risks
 

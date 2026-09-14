@@ -1,5 +1,17 @@
 # Nothing in flight. T21 is closed, and it owes `v1/` nothing
 
+## Planning review recorded — 2026-09-14
+
+The [sourcing review](docs/data-sourcing-review-2026-09-14.md) keeps the separate
+reference-data repo and records the recommended next sequence: T25 Canadian
+coverage, W8/W9 before W4, and source-date handling in W11. W10 separately owns
+the proposed full-constituent contract for P9; today's top-ten preview is not
+full look-through. The fork published September 6 and 13 refresh commits, but
+still has 49 ETF JSON records. W6's September 5 hit rate has not been remeasured.
+No implementation is in flight, no dataset rebuild is owed, and no existing
+fundamentals/licensing decision is reversed. The dated review is the current
+assessment; the earlier work record below explains how this checkout got here.
+
 The arc that has been running since the OpenFIGI sweep is finished. T19, T20
 and T23 are all on `main` *and* applied to `v1/`, so every defect they correct
 has stopped being served rather than only stopped being produced. **T21 joined

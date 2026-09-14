@@ -15,6 +15,20 @@ subject and does not touch the stocks pass. T7's are newer again: 2026-09-03 at
 **live EDGAR** with `SEC_USER_AGENT` set. Re-measure rather than trust a number
 here once the pipeline has run again.
 
+## Latest planning review — 2026-09-14
+
+[Data sourcing and client boundaries](docs/data-sourcing-review-2026-09-14.md)
+records the Connect Plus review and current free-source findings. Keep the
+reference-data repository; resolve Canadian coverage in T25 before W4 wiring,
+with W8/W9 as delivery prerequisites. New **W10** tracks the full-constituent
+contract needed for the client's P9 look-through; **W11** tracks source dates
+through the client. All remain open. No provider or schema change is approved
+by recording the review, and the existing fundamentals exclusion remains.
+
+The fork published refreshes on September 6 and 13 and still has 49 ETF JSON
+records. W6's portfolio coverage figures below remain dated September 5; they
+were not remeasured. Historical progress entries below retain their dates.
+
 ## Pull requests
 
 Seven are open against `wealthfolio/asset-profiles`, all from forks, and they
@@ -1696,6 +1710,12 @@ one fix, and `v1/` no longer holds any of them.
     positions track four FTSE indices. It is `wealthfolio-dev` **P12B**'s
     option 1, it survives an issuer moving a page, and it is the option this
     repository has never costed.
+  - September 14 review: test a Canadian fund first, then expand by portfolio
+    value; retain UCITS validation. Prefer testing issuer-published breakdowns
+    before a proxy. Record applicable redistribution terms; public availability
+    alone is insufficient. If index weights are selected, label them as a proxy
+    and exclude them from full constituent/overlap claims. API Ninjas holdings
+    are currently premium; see the dated sourcing review before adding an API.
   - Scope: decide which source answers non-US fund geography and record the
     decision in `DECISIONS.md`; then either widen `_ISSUER_KEYS` against a
     verified Canadian product line, or add an index-weights source with its own
@@ -2173,6 +2193,10 @@ a new provider's worth of work in the client, not a switch to flip.
     map stripped of the ISIN mirror; the choice is the task.
   - Acceptance criteria: resolving one symbol costs a bounded, small fetch, and
     the client can tell a cached index is still current without downloading it.
+    Index partitions and records must resolve against the same dataset revision;
+    test a refresh between manifest and record fetches. A small version manifest
+    plus partitioned lookups is a proposal, not a selected format. Existing
+    consumers retain a documented compatibility path.
   - Dependencies or blockers: none. Independent of Phase 3, and it changes a
     published artifact, so settle it before anything pins to the current shape.
 
@@ -2185,9 +2209,47 @@ a new provider's worth of work in the client, not a switch to flip.
     records carry an ISIN**, so the identifier route covers 10% and the symbol
     route carries the rest.
   - Acceptance criteria: the index answers a `(ticker, MIC)` question directly,
-    without the client re-deriving a venue from a Yahoo suffix.
+    without the client re-deriving a venue from a Yahoo suffix. ETF listings
+    need the same identity contract as stocks. Tests must reject the known
+    Canadian-fund/US-company ticker collisions and a mismatched or missing MIC;
+    the client must not recover such a miss by silently dropping the venue.
   - Dependencies or blockers: the listing-metadata findings above. Fixing the
     key while the venues are wrong publishes the wrong join.
+
+### Additional contracts for exposure and client freshness
+
+- [ ] **W10.** Define the full-constituent contract for the client's P9A/P9B.
+  - Finding: `normalize.py` publishes only ten `top_holdings`, although it
+    aggregates country/sector weights from the fetched holdings. This supports
+    a preview and aggregate classification, not exact overlap or concentration.
+  - Scope: design a separately fetched full-constituent artifact so ordinary
+    profiles stay small. Record stable identities, source as-of date, weights,
+    completeness and unresolved weight, plus source/publication terms. Keep
+    the existing preview compatible; do not publish a new artifact in this task.
+  - Acceptance criteria: a documented contract and fixture with more than ten
+    constituents shows how P9 joins a direct holding with two overlapping funds,
+    counts it once per exposure contribution, and reports uncovered weight.
+    Truncated source data and index proxies cannot claim full coverage.
+  - Validation: check the fixture's weights and expected combined exposure by
+    hand; implementation tests and a published-data audit belong to the follow-on.
+  - Dependencies: T25 for relevant non-US sources, W9 for identity, and source
+    rights. This is a P9 prerequisite, not a new gate on W4 geographic profiles.
+
+- [ ] **W11.** Preserve source freshness and coverage through client enrichment.
+  - Scope: agree the producer/consumer contract for `as_of_date`,
+    `provenance.fetched_at`, and dataset `generated_at`/`next_refresh_at`.
+    Distinguish underlying source age from collection and publication age;
+    document how dates follow fields if sources are combined. Reuse existing
+    fields where sufficient rather than introducing a second timestamp scheme.
+  - Acceptance criteria: a newly published profile built from an older filing
+    retains that older as-of date in the client; a missing date remains unknown.
+    Missing data and partial exposure cannot become zero exposure or complete
+    coverage. Define visible source age and the chosen stale-data policy.
+  - Validation: producer/consumer fixtures for an old filing in a new build,
+    an absent date, and incomplete country weights. Schema validation alone
+    cannot prove any of these UI outcomes.
+  - Dependencies: Phase 4 freshness checks and the client's W1/W2/W4. Keep the
+    client implementation in its P12B package and coordinate P9 consumers there.
 
 ## Candidate additions, not scoped
 
