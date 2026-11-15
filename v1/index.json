@@ -1,9 +1,9 @@
 {
   "counts": {
     "etfs": 47,
-    "stocks": 78959
+    "stocks": 78984
   },
-  "generated_at": "2026-11-08T12:57:51Z",
+  "generated_at": "2026-11-15T13:40:12Z",
   "isins": {
     "AE000A40HL14": "stocks/AE000A40HL14.json",
     "AEA002301017": "stocks/AEA002301017.json",
@@ -12722,7 +12722,13 @@
     "CNE100007ZM2": "stocks/CNE100007ZM2.json",
     "CNE100007ZN0": "stocks/CNE100007ZN0.json",
     "CNE1000080Q8": "stocks/CNE1000080Q8.json",
+    "CNE100008125": "stocks/CNE100008125.json",
+    "CNE100008133": "stocks/CNE100008133.json",
     "CNE1000081B8": "stocks/CNE1000081B8.json",
+    "CNE1000081J1": "stocks/CNE1000081J1.json",
+    "CNE1000081K9": "stocks/CNE1000081K9.json",
+    "CNE1000081L7": "stocks/CNE1000081L7.json",
+    "CNE1000081W4": "stocks/CNE1000081W4.json",
     "COB51PA00076": "stocks/COB51PA00076.json",
     "COC07PA00027": "stocks/COC07PA00027.json",
     "COE15PA00026": "stocks/COE15PA00026.json",
@@ -18665,6 +18671,7 @@
     "INE017P01014": "stocks/INE017P01014.json",
     "INE017W01010": "stocks/INE017W01010.json",
     "INE018401013": "stocks/INE018401013.json",
+    "INE018420013": "stocks/INE018420013.json",
     "INE018A01030": "stocks/INE018A01030.json",
     "INE018E01016": "stocks/INE018E01016.json",
     "INE018I01017": "stocks/INE018I01017.json",
@@ -30215,7 +30222,6 @@
     "KYG3730V1471": "stocks/KYG3730V1471.json",
     "KYG3731B1086": "stocks/KYG3731B1086.json",
     "KYG3770A1022": "stocks/KYG3770A1022.json",
-    "KYG3774A1085": "stocks/KYG3774A1085.json",
     "KYG3774X1088": "stocks/KYG3774X1088.json",
     "KYG377541019": "stocks/KYG377541019.json",
     "KYG3777B1032": "stocks/KYG3777B1032.json",
@@ -31101,6 +31107,7 @@
     "KYG6375X1043": "stocks/KYG6375X1043.json",
     "KYG6375X1209": "stocks/KYG6375X1209.json",
     "KYG6381M1006": "stocks/KYG6381M1006.json",
+    "KYG6381M1428": "stocks/KYG6381M1428.json",
     "KYG6382M1096": "stocks/KYG6382M1096.json",
     "KYG638361033": "stocks/KYG638361033.json",
     "KYG638361298": "stocks/KYG638361298.json",
@@ -32018,7 +32025,6 @@
     "KYG9365R1039": "stocks/KYG9365R1039.json",
     "KYG936691024": "stocks/KYG936691024.json",
     "KYG9367D1025": "stocks/KYG9367D1025.json",
-    "KYG9370R1552": "stocks/KYG9370R1552.json",
     "KYG937491028": "stocks/KYG937491028.json",
     "KYG9374E1199": "stocks/KYG9374E1199.json",
     "KYG9375G1626": "stocks/KYG9375G1626.json",
@@ -49619,6 +49625,7 @@
     "US82510E2090": "stocks/US82510E2090.json",
     "US82536T1079": "stocks/US82536T1079.json",
     "US82537G1040": "stocks/US82537G1040.json",
+    "US8253842095": "stocks/US8253842095.json",
     "US8255601051": "stocks/US8255601051.json",
     "US8256901005": "stocks/US8256901005.json",
     "US8256935003": "stocks/US8256935003.json",
@@ -52512,7 +52519,7 @@
     "ZM0000000037": "stocks/ZM0000000037.json",
     "ZM0000000201": "stocks/ZM0000000201.json"
   },
-  "next_refresh_at": "2026-11-15T12:57:51Z",
+  "next_refresh_at": "2026-11-22T13:40:12Z",
   "schema_version": "1.0.0",
   "symbols": {
     "000001.SZ": {
@@ -64287,6 +64294,10 @@
       "kind": "stock",
       "path": "stocks/KR7015360001.json"
     },
+    "0153R0.KQ": {
+      "kind": "stock",
+      "path": "stocks/0153R0.KQ.json"
+    },
     "0154.HK": {
       "isin": "HK0154000803",
       "kind": "stock",
@@ -64418,6 +64429,10 @@
     "016250.KQ": {
       "kind": "stock",
       "path": "stocks/016250.KQ.json"
+    },
+    "0162D0.KQ": {
+      "kind": "stock",
+      "path": "stocks/0162D0.KQ.json"
     },
     "0163.HK": {
       "isin": "BMG3036C2239",
@@ -92291,9 +92306,8 @@
       "path": "stocks/KYG1135C1024.json"
     },
     "1489.HK": {
-      "isin": "KYG3774A1085",
       "kind": "stock",
-      "path": "stocks/KYG3774A1085.json"
+      "path": "stocks/1489.HK.json"
     },
     "148930.KQ": {
       "kind": "stock",
@@ -102837,6 +102851,11 @@
       "kind": "stock",
       "path": "stocks/206400.KQ.json"
     },
+    "2065.HK": {
+      "isin": "CNE100008133",
+      "kind": "stock",
+      "path": "stocks/CNE100008133.json"
+    },
     "2065.TWO": {
       "isin": "TW0002065000",
       "kind": "stock",
@@ -104320,6 +104339,11 @@
       "isin": "KYG5224S1003",
       "kind": "stock",
       "path": "stocks/KYG5224S1003.json"
+    },
+    "2206.HK": {
+      "isin": "CNE1000081J1",
+      "kind": "stock",
+      "path": "stocks/CNE1000081J1.json"
     },
     "2206.T": {
       "isin": "JP3161200005",
@@ -109385,6 +109409,11 @@
       "isin": "KYG4790R1175",
       "kind": "stock",
       "path": "stocks/KYG4790R1175.json"
+    },
+    "2681.HK": {
+      "isin": "CNE1000081L7",
+      "kind": "stock",
+      "path": "stocks/CNE1000081L7.json"
     },
     "2681.T": {
       "isin": "JP3282400005",
@@ -140311,6 +140340,10 @@
       "kind": "stock",
       "path": "stocks/TW0004934005.json"
     },
+    "493410.KQ": {
+      "kind": "stock",
+      "path": "stocks/493410.KQ.json"
+    },
     "4935.T": {
       "isin": "JP3974810008",
       "kind": "stock",
@@ -169432,6 +169465,11 @@
       "kind": "stock",
       "path": "stocks/KYG0249M1050.json"
     },
+    "6935.HK": {
+      "isin": "CNE1000081W4",
+      "kind": "stock",
+      "path": "stocks/CNE1000081W4.json"
+    },
     "6935.TWO": {
       "isin": "TW0006935000",
       "kind": "stock",
@@ -175459,6 +175497,11 @@
       "isin": "JP3124460001",
       "kind": "stock",
       "path": "stocks/JP3124460001.json"
+    },
+    "7672.HK": {
+      "isin": "CNE1000081K9",
+      "kind": "stock",
+      "path": "stocks/CNE1000081K9.json"
     },
     "7673.T": {
       "isin": "JP3482700006",
@@ -182705,9 +182748,8 @@
       "path": "stocks/KYG631671032.json"
     },
     "8448.HK": {
-      "isin": "KYG9370R1552",
       "kind": "stock",
-      "path": "stocks/KYG9370R1552.json"
+      "path": "stocks/8448.HK.json"
     },
     "8450.HK": {
       "isin": "KYG3057A1067",
@@ -183279,6 +183321,11 @@
     "8560.F": {
       "kind": "stock",
       "path": "stocks/8560.F.json"
+    },
+    "8561.HK": {
+      "isin": "KYG6381M1428",
+      "kind": "stock",
+      "path": "stocks/KYG6381M1428.json"
     },
     "8562.T": {
       "isin": "JP3805100009",
@@ -190739,6 +190786,11 @@
       "isin": "KYG9831E1089",
       "kind": "stock",
       "path": "stocks/KYG9831E1089.json"
+    },
+    "9917.HK": {
+      "isin": "CNE100008125",
+      "kind": "stock",
+      "path": "stocks/CNE100008125.json"
     },
     "9917.TW": {
       "isin": "TW0009917005",
@@ -286716,6 +286768,10 @@
       "kind": "stock",
       "path": "stocks/IL0011476855.json"
     },
+    "CRMN": {
+      "kind": "stock",
+      "path": "stocks/CRMN.json"
+    },
     "CRMT": {
       "isin": "US03062T1051",
       "kind": "stock",
@@ -325594,6 +325650,10 @@
       "isin": "JP3130830007",
       "kind": "stock",
       "path": "stocks/JP3130830007.json"
+    },
+    "ERXY.V": {
+      "kind": "stock",
+      "path": "stocks/ERXY.V.json"
     },
     "ERYP": {
       "isin": "US29604W1080",
@@ -410138,6 +410198,10 @@
       "kind": "stock",
       "path": "stocks/KEON-H.V.json"
     },
+    "KEON.V": {
+      "kind": "stock",
+      "path": "stocks/KEON.V.json"
+    },
     "KEP": {
       "isin": "US5006311063",
       "kind": "stock",
@@ -411429,6 +411493,10 @@
       "isin": "US49446R1095",
       "kind": "stock",
       "path": "stocks/US49446R1095.json"
+    },
+    "KIC.V": {
+      "kind": "stock",
+      "path": "stocks/KIC.V.json"
     },
     "KICI.JK": {
       "isin": "ID1000083207",
@@ -422214,6 +422282,10 @@
       "kind": "stock",
       "path": "stocks/LEDOTEA.BO.json"
     },
+    "LEDR": {
+      "kind": "stock",
+      "path": "stocks/LEDR.json"
+    },
     "LEDRU": {
       "isin": "KYG540931287",
       "kind": "stock",
@@ -425402,6 +425474,10 @@
       "isin": "US5393193017",
       "kind": "stock",
       "path": "stocks/US5393193017.json"
+    },
+    "LIXX.V": {
+      "kind": "stock",
+      "path": "stocks/LIXX.V.json"
     },
     "LIZI": {
       "kind": "stock",
@@ -468379,6 +468455,10 @@
       "isin": "US65158N1028",
       "kind": "stock",
       "path": "stocks/US65158N1028.json"
+    },
+    "NMRK.V": {
+      "kind": "stock",
+      "path": "stocks/NMRK.V.json"
     },
     "NMRP.AQ": {
       "kind": "stock",
@@ -514884,6 +514964,10 @@
       "kind": "stock",
       "path": "stocks/GB00BLZH2C83.json"
     },
+    "QTX.V": {
+      "kind": "stock",
+      "path": "stocks/QTX.V.json"
+    },
     "QTXB": {
       "kind": "stock",
       "path": "stocks/QTXB.json"
@@ -515128,6 +515212,10 @@
       "isin": "CA74881G1037",
       "kind": "stock",
       "path": "stocks/CA74881G1037.json"
+    },
+    "QUIT": {
+      "kind": "stock",
+      "path": "stocks/QUIT.json"
     },
     "QUIZ.L": {
       "kind": "stock",
@@ -537351,6 +537439,10 @@
       "kind": "stock",
       "path": "stocks/CA78570Q1081.json"
     },
+    "SBK.AX": {
+      "kind": "stock",
+      "path": "stocks/SBK.AX.json"
+    },
     "SBK.BE": {
       "kind": "stock",
       "path": "stocks/SBK.BE.json"
@@ -539381,6 +539473,10 @@
       "isin": "US8101861065",
       "kind": "stock",
       "path": "stocks/US8101861065.json"
+    },
+    "SCQC": {
+      "kind": "stock",
+      "path": "stocks/SCQC.json"
     },
     "SCQCU": {
       "kind": "stock",
@@ -547388,8 +547484,9 @@
       "path": "stocks/JP3368000000.json"
     },
     "SHWDY": {
+      "isin": "US8253842095",
       "kind": "stock",
-      "path": "stocks/SHWDY.json"
+      "path": "stocks/US8253842095.json"
     },
     "SHWGF": {
       "isin": "CNE100000171",
@@ -552524,6 +552621,10 @@
       "isin": "US8101861065",
       "kind": "stock",
       "path": "stocks/US8101861065.json"
+    },
+    "SMG.AX": {
+      "kind": "stock",
+      "path": "stocks/SMG.AX.json"
     },
     "SMG.BE": {
       "isin": "US55933J2033",
@@ -565648,6 +565749,11 @@
     "SUVENPHAR.NS": {
       "kind": "stock",
       "path": "stocks/SUVENPHAR.NS.json"
+    },
+    "SUVID-RE.NS": {
+      "isin": "INE018420013",
+      "kind": "stock",
+      "path": "stocks/INE018420013.json"
     },
     "SUVIDHAA.BO": {
       "isin": "INE018401013",
@@ -624941,6 +625047,10 @@
       "kind": "stock",
       "path": "stocks/US30068X1037.json"
     },
+    "XGPU": {
+      "kind": "stock",
+      "path": "stocks/XGPU.json"
+    },
     "XGR.F": {
       "isin": "US20449X4016",
       "kind": "stock",
@@ -633979,6 +634089,10 @@
       "isin": "US98985Y1082",
       "kind": "stock",
       "path": "stocks/US98985Y1082.json"
+    },
+    "ZYN": {
+      "kind": "stock",
+      "path": "stocks/ZYN.json"
     },
     "ZYNE": {
       "isin": "US98986X1090",
