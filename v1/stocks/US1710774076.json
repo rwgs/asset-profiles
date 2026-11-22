@@ -2,9 +2,7 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG000BG1J71",
     "cusip": "171077407",
-    "figi": "BBG000BG1J71",
     "isin": "US1710774076"
   },
   "industry": "Biotechnology",
@@ -12,6 +10,11 @@
   "isin": "US1710774076",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "CDXC"
+    },
     {
       "currency": "USD",
       "exchange_mic": "XNAS",
@@ -43,17 +46,17 @@
       "symbol": "OCD1.SG"
     }
   ],
-  "market_cap_band": "Micro Cap",
-  "name": "Niagen Bioscience Inc.",
-  "primary_symbol": "NAGE",
+  "market_cap_band": "Small Cap",
+  "name": "ChromaDex Corporation",
+  "primary_symbol": "CDXC",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Health Care",
-  "summary": "Niagen Bioscience, Inc. operates as a bioscience company engages in developing healthy aging products. The company operates through Consumer products; Ingredients; and Pharmaceutical Segments. It provides finished dietary supplement products that contain its proprietary ingredients directly to consumers and distributors; nicotinamide adenine dinucleotide (NAD+), an essential coenzyme that regulates cellular metabolism; and develops and commercializes proprietary-based ingredient technologies, including food-grade, Niagen, and pharmaceutical-grade Niagen and supplies these ingredients as raw materials to the manufacturers of consumer products. In addition, it commercializes NAD+ precursor nicotinamide riboside as the flagship ingredient under NIAGEN brand name. The company distributes TRU NIAGEN products direct to consumers through its propriety e-commerce platform TRUNIAGEN.com, Amazon, and other internet marketplaces, as well as specialty retailers and authorized healthcare practitioners resellers. The company was formerly known as ChromaDex Corporation and changed its name to Niagen Bioscience, Inc. in March 2025. Niagen Bioscience, Inc. was founded in 1999 and is headquartered in Los Angeles, California.",
-  "website": "https://www.niagenbioscience.com"
+  "summary": "ChromaDex Corporation operates as a bioscience company focusing on healthy aging. The company operates through three segments: Consumer products; Ingredients; and Analytical Reference Standards and Services. It researches on nicotinamide adenine dinucleotide (NAD+); provides finished dietary supplement products that contain its proprietary ingredients directly to consumers, as well as to distributors; and develops and commercializes proprietary-based ingredient technologies and supplies these ingredients as raw materials to the manufacturers of consumer products. The company also commercializes NAD+ precursor nicotinamide riboside as the flagship ingredient NIAGEN; NIAGEN as an active ingredient in its consumer products under the TRU NIAGEN name; and IMMULINA, a Braun-type lipoproteins, including spirulina extracts and active compounds, which are used to support human immune function. It also offers analytical reference standards and services comprising supply of products to conduct quality control of raw materials and consumer products in dietary supplements, cosmetics, food and beverages, life sciences, and pharmaceutical industries. The company distributes TRU NIAGEN products direct to consumers through its propriety ecommerce platform TRUNIAGEN.com, Amazon, and other internet marketplaces, as well as specialty retailers and direct healthcare practitioners in the United States. ChromaDex Corporation is headquartered in Los Angeles, California.",
+  "website": "http://www.chromadex.com"
 }

@@ -5,22 +5,48 @@
     "cusip": "62856X102",
     "isin": "US62856X1028"
   },
+  "industry": "Biotechnology",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "US62856X1028",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "MYMD"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "DQS.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "DQS.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "DQS.MU"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "US62856X1028.SG"
     }
   ],
-  "name": "MYMD PHARMACEUTICALS INC",
-  "primary_symbol": "US62856X1028.SG",
+  "market_cap_band": "Nano Cap",
+  "name": "MyMD Pharmaceuticals, Inc.",
+  "primary_symbol": "MYMD",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "sector": "Health Care",
+  "summary": "MyMD Pharmaceuticals, Inc., a clinical-stage pharmaceutical company, engages in the development of drug products in the targeting of aging and age-related diseases; autoimmune diseases; and chronic pain, anxiety, and sleep disorders. It commercializes MYMD-1, a novel therapeutic to impact conditions related to immunometabolic dysregulation; and SUPERA-1R, a synthetic cannabidiol that offers bioavailability and potency than botanicals. The company was incorporated in 2014 and is based in Tampa, Florida.",
+  "website": "http://www.mymd.com"
 }

@@ -2,8 +2,8 @@
   "country": "Netherlands",
   "country_code": "NL",
   "identifiers": {
-    "composite_figi": "BBG00BGYJMW9",
-    "figi": "BBG00BGYJN20",
+    "composite_figi": "BBG00BS98QC6",
+    "figi": "BBG00BS98QF3",
     "isin": "NL0011540547"
   },
   "industry": "Banks",
@@ -11,6 +11,11 @@
   "isin": "NL0011540547",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0RDM.IL"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XBER",
@@ -53,16 +58,16 @@
     }
   ],
   "market_cap_band": "Large Cap",
-  "name": "ABN AMRO Bank N.V. Depositary receipts",
-  "primary_symbol": "AB2.BE",
+  "name": "ABN AMRO GROUP NV ABN AMRO GROU",
+  "primary_symbol": "0RDM.IL",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "ABN AMRO Bank is a Dutch bank providing a range of financial services to retail, private, and corporate clients. Services include banking, asset management, and insurance. The bank is headquartered in Amsterdam, Netherlands.",
+  "summary": "ABN AMRO GROUP NV is a Dutch banking group providing a range of financial services to retail, commercial, and private banking clients. The bank operates primarily in the Netherlands and Northwestern Europe. ABN AMRO GROUP NV is headquartered in Amsterdam, Netherlands.",
   "website": "http://www.abnamro.nl"
 }

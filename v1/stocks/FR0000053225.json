@@ -2,8 +2,8 @@
   "country": "France",
   "country_code": "FR",
   "identifiers": {
-    "composite_figi": "BBG000FMSNK1",
-    "figi": "BBG000FMSRR5",
+    "composite_figi": "BBG000S9B6H5",
+    "figi": "BBG000S9B738",
     "isin": "FR0000053225"
   },
   "industry": "Media",
@@ -11,6 +11,11 @@
   "isin": "FR0000053225",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0MGL.IL"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XBER",
@@ -43,16 +48,16 @@
     }
   ],
   "market_cap_band": "Small Cap",
-  "name": "Metropole Television S.A.",
-  "primary_symbol": "MMT.BE",
+  "name": "METROPOLE TELEVISION SA METROPO",
+  "primary_symbol": "0MGL.IL",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Communications",
-  "summary": "Métropole Télévision S.A. (M6 Group) is a French media company. The company operates several television channels, radio stations, and digital platforms. The company is headquartered in Neuilly-sur-Seine, France.",
+  "summary": "Métropole Télévision S.A. is a French media company that operates television channels and digital platforms. Its flagship channel is M6, and it owns other channels such as W9 and 6ter. Métropole Télévision is headquartered in Neuilly-sur-Seine, France.",
   "website": "http://www.groupem6.fr"
 }

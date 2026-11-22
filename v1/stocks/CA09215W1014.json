@@ -2,9 +2,8 @@
   "country": "Canada",
   "country_code": "CA",
   "identifiers": {
-    "composite_figi": "BBG000BCJZV8",
-    "cusip": "09215W101",
-    "figi": "BBG000BCK0V3",
+    "composite_figi": "BBG000V888H3",
+    "figi": "BBG000V888H3",
     "isin": "CA09215W1014"
   },
   "industry": "Mining & Metals",
@@ -12,6 +11,11 @@
   "isin": "CA09215W1014",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "BMMX"
+    },
     {
       "currency": "CAD",
       "exchange_mic": "XTSX",
@@ -30,9 +34,9 @@
   ],
   "market_cap_band": "Micro Cap",
   "name": "Black Mammoth Metals Corporation",
-  "primary_symbol": "BMM.V",
+  "primary_symbol": "BMMX",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -5,22 +5,32 @@
     "cusip": "826598500",
     "isin": "US8265985007"
   },
+  "industry": "Software",
+  "industry_group": "Software & IT Services",
   "isin": "US8265985007",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "SASI"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "US8265985007.SG"
     }
   ],
-  "name": "Sigma Additive Solutions Inc",
-  "primary_symbol": "US8265985007.SG",
+  "market_cap_band": "Nano Cap",
+  "name": "Sigma Additive Solutions Inc.",
+  "primary_symbol": "SASI",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "sector": "Information Technology",
+  "summary": "Sigma Additive Solutions Inc. develops and sells quality assurance software to the additive manufacturing industry. Their solutions focus on real-time monitoring and analysis of the 3D printing process. Sigma Additive Solutions is headquartered in Santa Fe, New Mexico."
 }

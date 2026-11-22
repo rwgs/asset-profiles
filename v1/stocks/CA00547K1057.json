@@ -2,9 +2,7 @@
   "country": "Canada",
   "country_code": "CA",
   "identifiers": {
-    "composite_figi": "BBG00JGB34P7",
     "cusip": "00547K105",
-    "figi": "BBG00JGB34P7",
     "isin": "CA00547K1057"
   },
   "industry": "Fixed & Integrated Telecom",
@@ -13,22 +11,27 @@
   "kind": "stock",
   "listings": [
     {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "U06.SG"
+    },
+    {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "UCCPF"
     }
   ],
   "market_cap_band": "Nano Cap",
-  "name": "Adamant Holdings Inc.",
-  "primary_symbol": "UCCPF",
+  "name": "Upco International Inc.",
+  "primary_symbol": "U06.SG",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Communications",
-  "summary": "Adamant Holdings Inc. operates as a telecom carrier in the United States, Europe, Asia, Canada, and internationally. The company is involved in the international voice over IP (VoIP) wholesale business with a focus on wholesale international long distance traffic termination. It provides wholesale voice and SMS, retail voice, and data roaming solutions. The company also offers digital services, including over-the-top, blockchain, remittances, and push payment solutions. The company is headquartered in Surrey, Canada.",
-  "website": "https://www.adamantglobal.com"
+  "summary": "Upco International Inc. operates as a telecom carrier in the United States, Europe, Asia, Canada, and internationally. The company is involved in the international voice over IP (VoIP) wholesale business with a focus on wholesale international long distance traffic termination. It provides wholesale voice and SMS, retail voice, and data roaming solutions. The company also offers digital services, including over-the-top, blockchain, remittances, and push payment solutions. The company is headquartered in Surrey, Canada.",
+  "website": "http://www.upcointernational.com"
 }

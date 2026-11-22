@@ -2,8 +2,8 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
-    "composite_figi": "BBG000BSWRS0",
-    "figi": "BBG000BSWRS0",
+    "composite_figi": "BBG007R9HN60",
+    "figi": "BBG007R9HN88",
     "isin": "SE0000190126"
   },
   "industry": "Capital Markets",
@@ -11,6 +11,11 @@
   "isin": "SE0000190126",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "SEK",
+      "exchange_mic": "XLON",
+      "symbol": "0H13.IL"
+    },
     {
       "currency": "USD",
       "exchange_mic": "OTCM",
@@ -43,16 +48,16 @@
     }
   ],
   "market_cap_band": "Large Cap",
-  "name": "AB Industrivärden (publ)",
-  "primary_symbol": "IDTVF",
+  "name": "Industrivarden AB",
+  "primary_symbol": "0H13.IL",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "Industrivarden AB is a Swedish investment company that manages a portfolio of listed companies, primarily in the Nordic region. The company aims to generate long-term value growth through active ownership in its portfolio companies. Industrivarden is headquartered in Stockholm, Sweden.",
+  "summary": "Industrivärden AB is a Swedish investment company that manages a portfolio of listed Nordic companies. The company's investment strategy focuses on long-term ownership and active participation in its portfolio companies. Industrivärden is headquartered in Stockholm, Sweden.",
   "website": "https://www.industrivarden.se/en-GB"
 }

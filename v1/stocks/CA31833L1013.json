@@ -3,7 +3,6 @@
   "country_code": "CA",
   "identifiers": {
     "composite_figi": "BBG00GTR70S5",
-    "cusip": "31833L101",
     "figi": "BBG00GTR70W0",
     "isin": "CA31833L1013"
   },
@@ -12,6 +11,11 @@
   "isin": "CA31833L1013",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "USD",
+      "exchange_mic": "XTSX",
+      "symbol": "FCA-U.V"
+    },
     {
       "currency": "CAD",
       "exchange_mic": "XTSX",
@@ -24,16 +28,16 @@
     }
   ],
   "market_cap_band": "Nano Cap",
-  "name": "Firm Capital Apartment Real Estate Investment Trust Units (FCA.UN)",
-  "primary_symbol": "FCA-UN.V",
+  "name": "Firm Capital Apartment",
+  "primary_symbol": "FCA-U.V",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Real Estate",
-  "summary": "Firm Capital Apartment Real Estate Investment Trust is a US-focused trust that invests in income-producing multi-residential real estate and related debt, either wholly owned or through joint ventures. It holds apartment units in Florida, Connecticut, Texas, New York, Georgia and Maryland. It trades on the TSX Venture Exchange, has its head office in Toronto and was incorporated in Canada.",
+  "summary": "Firm Capital Apartment is a company listed on the TSX Venture Exchange under the ticker FCA-U and traded in USD. It is classified in the Real Estate sector (Residential REITs). Its country is Canada.",
   "website": "http://www.firmcapital.com/fcareit"
 }

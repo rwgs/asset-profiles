@@ -2,8 +2,8 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
-    "composite_figi": "BBG000BPRRW7",
-    "figi": "BBG000BPRTZ0",
+    "composite_figi": "BBG000KP20S8",
+    "figi": "BBG000KP22K2",
     "isin": "IT0004810054"
   },
   "industry": "Insurance",
@@ -11,6 +11,11 @@
   "isin": "IT0004810054",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0Q6M.IL"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XDUS",
@@ -43,16 +48,16 @@
     }
   ],
   "market_cap_band": "Large Cap",
-  "name": "Unipol Gruppo S.p.A.",
-  "primary_symbol": "UIPN.DU",
+  "name": "UNIPOL GRUPPO FINANZIARIO SPA U",
+  "primary_symbol": "0Q6M.IL",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "Unipol Gruppo S.p.A. is an Italian financial services company headquartered in Bologna, Italy. It operates primarily in the insurance sector, offering a range of life and non-life insurance products to individuals and businesses. The company also has interests in banking, real estate, and other financial activities.",
+  "summary": "UNIPOL GRUPPO FINANZIARIO SPA is an Italian financial holding company with a focus on insurance and banking. The company operates through its subsidiaries, providing life and non-life insurance products, as well as banking services. Its headquarters are located in Bologna, Italy.",
   "website": "http://www.unipol.it"
 }

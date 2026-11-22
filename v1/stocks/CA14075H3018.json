@@ -1,34 +1,42 @@
 {
-  "country": "Canada",
-  "country_code": "CA",
+  "country": "United States",
+  "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG000MMR3T9",
     "cusip": "14075H301",
-    "figi": "BBG000MMR8L6",
     "isin": "CA14075H3018"
   },
-  "industry": "Pharmaceuticals",
-  "industry_group": "Pharma, Biotech & Life Sciences",
+  "industry": "Capital Markets",
+  "industry_group": "Investing, Lending & Payments",
   "isin": "CA14075H3018",
   "kind": "stock",
   "listings": [
     {
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "HCAP"
+    },
+    {
       "currency": "CAD",
       "exchange_mic": "XCNQ",
       "symbol": "CPTR.CN"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "NCAP"
     }
   ],
   "market_cap_band": "Micro Cap",
-  "name": "Captor Capital Corp.",
-  "primary_symbol": "CPTR.CN",
+  "name": "Harvest Capital Credit Corporat",
+  "primary_symbol": "HCAP",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Health Care",
-  "summary": "Captor Capital Corp. engages in the manufacture and retail sale of cannabis products in the United States. It operates two dispensaries under the CHAI Cannabis Co. brand in Santa Cruz and Monterey, California, as well as operates an e-commerce site under the CHAI-brand. The company was formerly known as NWT Uranium Corp. and changed its name to Captor Capital Corp. in June 2017. Captor Capital Corp. was incorporated in 2003 and is based in Toronto, Canada.",
-  "website": "http://captorcapital.com"
+  "sector": "Financials",
+  "summary": "Harvest Capital Credit Corporation is a business development company providing structured credit to small businesses and specializing in leveraged buyouts, add-on acquisitions, recapitalizations, growth financings and debt refinancing investments. It prefers to invest in North America-based companies. The firm invest in multiple layers of a company's capital structure, from senior secured debt to subordinated debt and minority equity capital. The firm typically invests in companies with target equity size of $250k to $1 million and target loan size of $2 million to $15 million, having revenue between $10 million and $100 million with at least $1.5 million of annual EBITDA. Harvest Capital Credit Corporation was founded in 2012 and is based in New York, New York.",
+  "website": "http://www.harvestcapitalcredit.com"
 }

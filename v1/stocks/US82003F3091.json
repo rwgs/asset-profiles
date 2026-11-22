@@ -3,11 +3,10 @@
   "country_code": "US",
   "identifiers": {
     "composite_figi": "BBG016P8XW30",
-    "cusip": "82003F309",
     "figi": "BBG016P8XW30",
     "isin": "US82003F3091"
   },
-  "industry": "Health Care Technology",
+  "industry": "Medical Devices & Supplies",
   "industry_group": "Health Care Equipment & Providers",
   "isin": "US82003F3091",
   "kind": "stock",
@@ -15,14 +14,19 @@
     {
       "currency": "USD",
       "exchange_mic": "XNAS",
+      "symbol": "SKYA"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XNAS",
       "symbol": "STSS"
     }
   ],
   "market_cap_band": "Micro Cap",
-  "name": "SkyAI, Inc.",
-  "primary_symbol": "STSS",
+  "name": "SkyAI Inc.",
+  "primary_symbol": "SKYA",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

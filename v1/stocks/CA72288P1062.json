@@ -3,15 +3,19 @@
   "country_code": "CA",
   "identifiers": {
     "composite_figi": "BBG00K2NYL26",
-    "cusip": "72288P106",
     "figi": "BBG00K2NYL53",
     "isin": "CA72288P1062"
   },
-  "industry": "Diversified REITs",
+  "industry": "Retail REITs",
   "industry_group": "REITs",
   "isin": "CA72288P1062",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "USD",
+      "exchange_mic": "XTSX",
+      "symbol": "PINE-U.V"
+    },
     {
       "currency": "CAD",
       "exchange_mic": "XTSX",
@@ -19,16 +23,16 @@
     }
   ],
   "market_cap_band": "Nano Cap",
-  "name": "Pine Trail Real Estate Investment Trust Units (PINE.UN)",
-  "primary_symbol": "PINE-UN.V",
+  "name": "Pine Trail Real Estate Investment Trust USD (PINE.U)",
+  "primary_symbol": "PINE-U.V",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Real Estate",
-  "summary": "Pine Trail Real Estate Investment Trust is a Canadian REIT concentrating mostly on real estate related to healthcare, in particular medical office buildings in Ontario. It was founded in 2017 and has its head office in Toronto, Canada.",
+  "summary": "Pine Trail Real Estate Investment Trust USD (PINE.U) is a company listed on the TSX Venture Exchange under the ticker PINE-U and traded in USD.",
   "website": "https://pinereit.com"
 }

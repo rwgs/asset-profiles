@@ -2,8 +2,8 @@
   "country": "Bermuda",
   "country_code": "BM",
   "identifiers": {
-    "composite_figi": "BBG000NCTJG7",
-    "figi": "BBG000NCTJM0",
+    "composite_figi": "BBG000R646P1",
+    "figi": "BBG000R646Z0",
     "isin": "BMG763301022"
   },
   "industry": "Real Estate Development & Services",
@@ -12,6 +12,16 @@
   "kind": "stock",
   "listings": [
     {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "3RR.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "3RR.MU"
+    },
+    {
       "currency": "NOK",
       "exchange_mic": "XOSL",
       "symbol": "ROM.OL"
@@ -19,9 +29,9 @@
   ],
   "market_cap_band": "Nano Cap",
   "name": "RomReal Limited",
-  "primary_symbol": "ROM.OL",
+  "primary_symbol": "3RR.F",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -1,6 +1,10 @@
 {
   "country": "Germany",
   "country_code": "DE",
+  "identifiers": {
+    "composite_figi": "BBG000KN4671",
+    "figi": "BBG000KN49N7"
+  },
   "industry": "Banks",
   "industry_group": "Banking",
   "kind": "stock",
@@ -11,14 +15,17 @@
       "symbol": "RTML.SG"
     }
   ],
+  "market_cap_band": "Nano Cap",
   "name": "Camerit AG",
   "primary_symbol": "RTML.SG",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Financials"
+  "sector": "Financials",
+  "summary": "Hesse Newman Capital AG provides financial investment services in Germany. It primarily offers funds, and invests in a single or diversified and managed portfolio of real estate properties. The company is based in Hamburg, Germany. Hesse Newman Capital AG operates as a subsidiary of SBW Schweizer Beteiligungs-Werte AG.",
+  "website": "http://www.hesse-newman.de"
 }

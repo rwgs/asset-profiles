@@ -2,9 +2,7 @@
   "country": "Canada",
   "country_code": "CA",
   "identifiers": {
-    "composite_figi": "BBG00HZZLFW4",
     "cusip": "58504D100",
-    "figi": "BBG00K17KRQ8",
     "isin": "CA58504D1006"
   },
   "industry": "Pharmaceuticals",
@@ -12,6 +10,11 @@
   "isin": "CA58504D1006",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "CAD",
+      "exchange_mic": "XTSX",
+      "symbol": "LABS.P.V"
+    },
     {
       "currency": "CAD",
       "exchange_mic": "XTSE",
@@ -49,10 +52,10 @@
     }
   ],
   "market_cap_band": "Nano Cap",
-  "name": "MediPharm Labs Corp.",
-  "primary_symbol": "LABS.TO",
+  "name": "A-Labs Capital Ii Corp",
+  "primary_symbol": "LABS.P.V",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

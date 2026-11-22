@@ -11,19 +11,37 @@
   "kind": "stock",
   "listings": [
     {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0A7K.L"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "8H6H.BE"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XASE",
+      "symbol": "HUSA"
+    },
+    {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "US44183U2096.SG"
     }
   ],
-  "name": "Houston American Energy Corp",
-  "primary_symbol": "US44183U2096.SG",
+  "market_cap_band": "Nano Cap",
+  "name": "Houston American Energy Corp.",
+  "primary_symbol": "0A7K.L",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Energy"
+  "sector": "Energy",
+  "summary": "Houston American Energy Corp., an independent energy company, acquires, explores for, develops, and produces natural gas, crude oil, and condensate. Its oil and gas properties are located primarily in the Texas Permian Basin, the onshore Texas and Louisiana Gulf Coast region, and in the South American country of Colombia. As of December 31, 2020, the company owned interests in four gross wells. Houston American Energy Corp. was incorporated in 2001 and is based in Houston, Texas.",
+  "website": "http://www.houstonamerican.com"
 }

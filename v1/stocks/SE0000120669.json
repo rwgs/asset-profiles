@@ -2,8 +2,8 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
-    "composite_figi": "BBG00LNC0TY0",
-    "figi": "BBG00LNC0TZ9",
+    "composite_figi": "BBG00G4XBRL2",
+    "figi": "BBG00G4XBRN0",
     "isin": "SE0000120669"
   },
   "industry": "Mining & Metals",
@@ -11,6 +11,11 @@
   "isin": "SE0000120669",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "SEK",
+      "exchange_mic": "XLON",
+      "symbol": "0MHZ.IL"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XFRA",
@@ -33,16 +38,16 @@
     }
   ],
   "market_cap_band": "Large Cap",
-  "name": "SSAB AB (publ)",
-  "primary_symbol": "SKWC.F",
+  "name": "SSAB AB SSAB ORD SHS",
+  "primary_symbol": "0MHZ.IL",
   "provenance": {
-    "fetched_at": "2026-11-15T13:40:12Z",
+    "fetched_at": "2026-11-22T14:17:38Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Materials",
-  "summary": "SSAB AB is a Swedish steel company that produces high-strength steels. The company's products are used in various industries, including construction, automotive, and heavy transport. SSAB AB is headquartered in Stockholm, Sweden.",
+  "summary": "SSAB AB is a steel company that produces high-strength steels, including quenched and tempered steels, and other steel products. It serves various industries, including construction, automotive, and engineering. The company is headquartered in Stockholm, Sweden.",
   "website": "http://www.ssab.com"
 }
