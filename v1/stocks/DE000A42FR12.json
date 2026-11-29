@@ -3,7 +3,7 @@
   "country_code": "DE",
   "identifiers": {
     "composite_figi": "BBG009DFTY51",
-    "figi": "BBG023B32QY5",
+    "figi": "BBG023B32R00",
     "isin": "DE000A42FR12"
   },
   "industry": "Aerospace & Defense",
@@ -13,15 +13,20 @@
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "1SMA.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "1SMA.F"
     }
   ],
   "market_cap_band": "Micro Cap",
   "name": "SMAG Mobile Antenna Masts AG",
-  "primary_symbol": "1SMA.F",
+  "primary_symbol": "1SMA.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

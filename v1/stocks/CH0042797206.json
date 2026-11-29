@@ -1,12 +1,17 @@
 {
   "identifiers": {
-    "composite_figi": "BBG00KX4G3Z8",
-    "figi": "BBG00KX4G413",
+    "composite_figi": "BBG000GFFM03",
+    "figi": "BBG000GFFQ59",
     "isin": "CH0042797206"
   },
   "isin": "CH0042797206",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "SQL.DE"
+    },
     {
       "currency": "CHF",
       "exchange_mic": "XSWX",
@@ -14,13 +19,13 @@
     }
   ],
   "name": "Matador Secondary Private Equity AG",
-  "primary_symbol": "SQL.SW",
+  "primary_symbol": "SQL.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "summary": "Matador Secondary Private Equity AG is a company listed on the SIX Swiss Exchange under the ticker SQL and traded in CHF."
+  "summary": "Matador Secondary Private Equity AG is a company listed on the Xetra under the ticker SQL and traded in EUR."
 }

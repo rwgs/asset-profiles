@@ -2,8 +2,8 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
-    "composite_figi": "BBG007B25X18",
-    "figi": "BBG007B25X18",
+    "composite_figi": "BBG000BQ6JK9",
+    "figi": "BBG000BQ6L33",
     "isin": "SE0017486889"
   },
   "industry": "Machinery",
@@ -11,6 +11,11 @@
   "isin": "SE0017486889",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "ACO4.DE"
+    },
     {
       "currency": "MXN",
       "exchange_mic": "XMEX",
@@ -29,9 +34,9 @@
   ],
   "market_cap_band": "Large Cap",
   "name": "Atlas Copco AB",
-  "primary_symbol": "ACOFN.MX",
+  "primary_symbol": "ACO4.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

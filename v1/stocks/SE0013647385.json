@@ -2,8 +2,6 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
-    "composite_figi": "BBG00F0SJZN1",
-    "figi": "BBG00F0SJZP9",
     "isin": "SE0013647385"
   },
   "industry": "Life Science Tools",
@@ -11,6 +9,11 @@
   "isin": "SE0013647385",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "49Z.DE"
+    },
     {
       "currency": "SEK",
       "exchange_mic": "XSTO",
@@ -29,9 +32,9 @@
   ],
   "market_cap_band": "Micro Cap",
   "name": "BICO Group AB (publ)",
-  "primary_symbol": "BICO.ST",
+  "primary_symbol": "49Z.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

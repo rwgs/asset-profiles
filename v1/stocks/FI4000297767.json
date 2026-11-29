@@ -2,8 +2,8 @@
   "country": "Finland",
   "country_code": "FI",
   "identifiers": {
-    "composite_figi": "BBG00M7TC7B9",
-    "figi": "BBG00M7TC7B9",
+    "composite_figi": "BBG00M4TYXM9",
+    "figi": "BBG00M4TYXQ5",
     "isin": "FI4000297767"
   },
   "industry": "Banks",
@@ -11,6 +11,11 @@
   "isin": "FI4000297767",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "04Q.DE"
+    },
     {
       "currency": "USD",
       "exchange_mic": "OTCM",
@@ -39,9 +44,9 @@
   ],
   "market_cap_band": "Large Cap",
   "name": "Nordea Bank Abp",
-  "primary_symbol": "NBNKF",
+  "primary_symbol": "04Q.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

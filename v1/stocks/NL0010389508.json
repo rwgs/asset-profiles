@@ -2,7 +2,8 @@
   "country": "Netherlands",
   "country_code": "NL",
   "identifiers": {
-    "composite_figi": "BBG000BQZYS6",
+    "composite_figi": "BBG000CVJN24",
+    "figi": "BBG000CVJN88",
     "isin": "NL0010389508"
   },
   "industry": "Software",
@@ -10,6 +11,11 @@
   "isin": "NL0010389508",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XAMS",
+      "symbol": "ERC.AS"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XSWX",
@@ -22,10 +28,10 @@
     }
   ],
   "market_cap_band": "Nano Cap",
-  "name": "TIE KINETIX",
-  "primary_symbol": "NL0010389508.SW",
+  "name": "ER CAPITAL NV",
+  "primary_symbol": "ERC.AS",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

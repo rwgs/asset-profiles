@@ -2,6 +2,8 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
+    "composite_figi": "BBG000BHRV47",
+    "figi": "BBG000BHRWB7",
     "isin": "SE0000122657"
   },
   "industry": "Conglomerates",
@@ -12,14 +14,19 @@
     {
       "currency": "SEK",
       "exchange_mic": "XSTO",
+      "symbol": "HAKI-A.ST"
+    },
+    {
+      "currency": "SEK",
+      "exchange_mic": "XSTO",
       "symbol": "MIDW-A.ST"
     }
   ],
   "market_cap_band": "Micro Cap",
-  "name": "Midway Holding AB (publ)",
-  "primary_symbol": "MIDW-A.ST",
+  "name": "HAKI Safety A",
+  "primary_symbol": "HAKI-A.ST",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

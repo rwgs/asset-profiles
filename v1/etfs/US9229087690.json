@@ -3,25 +3,25 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.993061
+      "weight": 0.996944
     },
     {
       "asset_class": "Cash",
-      "weight": 0.00697
+      "weight": 0.003084
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": -3.1e-05
+      "weight": -2.8e-05
     }
   ],
-  "aum_usd": 2299997814240.02,
+  "aum_usd": 2323671110555.52,
   "category": "Developed Markets",
   "category_group": "Equities",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 1.000031
+      "weight": 1.000028
     },
     {
       "country": "Denmark",
@@ -30,10 +30,10 @@
     },
     {
       "country": "Unknown",
-      "weight": -3.1e-05
+      "weight": -2.8e-05
     }
   ],
-  "holdings_count": 3546,
+  "holdings_count": 3534,
   "identifiers": {
     "isin": "US9229087690"
   },
@@ -49,7 +49,7 @@
   "name": "Vanguard Total Stock Market ETF",
   "primary_symbol": "VTI",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036405"
@@ -58,51 +58,51 @@
   "sector_weights": [
     {
       "sector": "Information Technology",
-      "weight": 0.356558
+      "weight": 0.377298
     },
     {
       "sector": "Financials",
-      "weight": 0.118809
-    },
-    {
-      "sector": "Industrials",
-      "weight": 0.102135
+      "weight": 0.1172
     },
     {
       "sector": "Health Care",
-      "weight": 0.095445
-    },
-    {
-      "sector": "Consumer Discretionary",
-      "weight": 0.091287
+      "weight": 0.099473
     },
     {
       "sector": "Communications",
-      "weight": 0.089426
+      "weight": 0.091543
+    },
+    {
+      "sector": "Industrials",
+      "weight": 0.088686
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "weight": 0.085254
     },
     {
       "sector": "Consumer Staples",
-      "weight": 0.041332
+      "weight": 0.040124
     },
     {
       "sector": "Energy",
-      "weight": 0.031291
+      "weight": 0.035471
     },
     {
       "sector": "Real Estate",
-      "weight": 0.022366
-    },
-    {
-      "sector": "Utilities",
-      "weight": 0.021601
+      "weight": 0.020864
     },
     {
       "sector": "Materials",
-      "weight": 0.020924
+      "weight": 0.01975
+    },
+    {
+      "sector": "Utilities",
+      "weight": 0.018833
     },
     {
       "sector": "Unknown",
-      "weight": 0.008826
+      "weight": 0.005505
     }
   ],
   "top_holdings": [
@@ -110,61 +110,61 @@
       "cusip": "67066G104",
       "isin": "US67066G1040",
       "name": "NVIDIA Corp",
-      "weight": 0.063494
+      "weight": 0.071412
     },
     {
       "cusip": "037833100",
       "isin": "US0378331005",
       "name": "Apple Inc",
-      "weight": 0.058661
+      "weight": 0.066378
     },
     {
       "cusip": "594918104",
       "isin": "US5949181045",
       "name": "Microsoft Corp",
-      "weight": 0.038247
+      "weight": 0.052016
     },
     {
       "cusip": "023135106",
       "isin": "US0231351067",
       "name": "Amazon.com Inc",
-      "weight": 0.03185
+      "weight": 0.033033
     },
     {
       "cusip": "02079K305",
       "isin": "US02079K3059",
       "name": "Alphabet Inc",
-      "weight": 0.028928
+      "weight": 0.027631
     },
     {
       "cusip": "11135F101",
       "isin": "US11135F1012",
       "name": "Broadcom Inc",
-      "weight": 0.024687
-    },
-    {
-      "cusip": "02079K107",
-      "isin": "US02079K1079",
-      "name": "Alphabet Inc",
-      "weight": 0.022779
-    },
-    {
-      "cusip": "595112103",
-      "isin": "US5951121038",
-      "name": "Micron Technology Inc",
-      "weight": 0.017968
+      "weight": 0.022819
     },
     {
       "cusip": "30303M102",
       "isin": "US30303M1027",
       "name": "Meta Platforms Inc",
-      "weight": 0.017074
+      "weight": 0.02184
+    },
+    {
+      "cusip": "02079K107",
+      "isin": "US02079K1079",
+      "name": "Alphabet Inc",
+      "weight": 0.021807
+    },
+    {
+      "cusip": "595112103",
+      "isin": "US5951121038",
+      "name": "Micron Technology Inc",
+      "weight": 0.016429
     },
     {
       "cusip": "88160R101",
       "isin": "US88160R1014",
       "name": "Tesla Inc",
-      "weight": 0.016353
+      "weight": 0.013668
     }
   ]
 }

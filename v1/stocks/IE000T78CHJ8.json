@@ -2,8 +2,8 @@
   "country": "Ireland",
   "country_code": "IE",
   "identifiers": {
-    "composite_figi": "BBG00204J283",
-    "figi": "BBG00204J292",
+    "composite_figi": "BBG00265V1Q2",
+    "figi": "BBG00265V1R1",
     "isin": "IE000T78CHJ8"
   },
   "industry": "Mining & Metals",
@@ -12,6 +12,11 @@
   "kind": "stock",
   "listings": [
     {
+      "currency": "EUR",
+      "exchange_mic": "XDUB",
+      "symbol": "8GW.IR"
+    },
+    {
       "currency": "GBP",
       "exchange_mic": "XLON",
       "symbol": "GWMO.L"
@@ -19,9 +24,9 @@
   ],
   "market_cap_band": "Nano Cap",
   "name": "Great Western Mining Corporation PLC",
-  "primary_symbol": "GWMO.L",
+  "primary_symbol": "8GW.IR",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

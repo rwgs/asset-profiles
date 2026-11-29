@@ -2,9 +2,9 @@
   "country": "Canada",
   "country_code": "CA",
   "identifiers": {
-    "composite_figi": "BBG00WBNTP81",
+    "composite_figi": "BBG01YH08F30",
     "cusip": "02311U103",
-    "figi": "BBG00WBNTP90",
+    "figi": "BBG01YH08F49",
     "isin": "CA02311U1030"
   },
   "industry": "Mining & Metals",
@@ -13,16 +13,21 @@
   "kind": "stock",
   "listings": [
     {
+      "currency": "ISK",
+      "exchange_mic": "XICE",
+      "symbol": "AMRQ.IC"
+    },
+    {
       "currency": "GBP",
       "exchange_mic": "XLON",
       "symbol": "AMRQ.L"
     }
   ],
   "market_cap_band": "Small Cap",
-  "name": "Amaroq Minerals Ltd.",
-  "primary_symbol": "AMRQ.L",
+  "name": "Amaroq Ltd.",
+  "primary_symbol": "AMRQ.IC",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -2,6 +2,8 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
+    "composite_figi": "BBG00D3JM2C4",
+    "figi": "BBG00D780NB3",
     "isin": "SE0009697212"
   },
   "industry": "Real Estate Development & Services",
@@ -12,14 +14,19 @@
     {
       "currency": "SEK",
       "exchange_mic": "XSTO",
+      "symbol": "BOHO-PREF.ST"
+    },
+    {
+      "currency": "SEK",
+      "exchange_mic": "XSTO",
       "symbol": "QUART-PREF.ST"
     }
   ],
   "market_cap_band": "Nano Cap",
-  "name": "Quartiers Properties AB (publ)",
-  "primary_symbol": "QUART-PREF.ST",
+  "name": "Boho Group Pref",
+  "primary_symbol": "BOHO-PREF.ST",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -2,8 +2,6 @@
   "country": "United Kingdom",
   "country_code": "GB",
   "identifiers": {
-    "composite_figi": "BBG00Y3LL2X1",
-    "figi": "BBG00Y3LL2Y0",
     "isin": "GB0009390070"
   },
   "industry": "Electronic Components & Instruments",
@@ -11,6 +9,11 @@
   "isin": "GB0009390070",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "64K.DE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XFRA",
@@ -34,9 +37,9 @@
   ],
   "market_cap_band": "Small Cap",
   "name": "Volex plc",
-  "primary_symbol": "64K.F",
+  "primary_symbol": "64K.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

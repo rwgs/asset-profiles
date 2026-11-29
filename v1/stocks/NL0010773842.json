@@ -2,8 +2,8 @@
   "country": "Netherlands",
   "country_code": "NL",
   "identifiers": {
-    "composite_figi": "BBG0067S6N55",
-    "figi": "BBG006LJBQS1",
+    "composite_figi": "BBG006QVL7L7",
+    "figi": "BBG006QVL7P3",
     "isin": "NL0010773842"
   },
   "industry": "Insurance",
@@ -11,6 +11,11 @@
   "isin": "NL0010773842",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "2NN.DE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XAMS",
@@ -29,9 +34,9 @@
   ],
   "market_cap_band": "Large Cap",
   "name": "NN Group N.V.",
-  "primary_symbol": "NN.AS",
+  "primary_symbol": "2NN.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

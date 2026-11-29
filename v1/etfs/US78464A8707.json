@@ -1,60 +1,65 @@
 {
-  "as_of_date": "2026-06-30",
+  "as_of_date": "2027-06-30",
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.943104
+      "weight": 0.917463
     },
     {
       "asset_class": "Cash",
-      "weight": 0.055861
+      "weight": 0.081494
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": 0.001035
+      "weight": 0.001043
     }
   ],
-  "aum_usd": 11368075741.95,
+  "aum_usd": 11274720898.79,
   "category": "Developed Markets",
   "category_group": "Health Care",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 0.951478
-    },
-    {
-      "country": "Ireland",
-      "country_code": "IE",
-      "weight": 0.011722
-    },
-    {
-      "country": "Bermuda",
-      "country_code": "BM",
-      "weight": 0.010912
-    },
-    {
-      "country": "Netherlands",
-      "country_code": "NL",
-      "weight": 0.00971
+      "weight": 0.950801
     },
     {
       "country": "Switzerland",
       "country_code": "CH",
-      "weight": 0.009663
+      "weight": 0.013416
+    },
+    {
+      "country": "Ireland",
+      "country_code": "IE",
+      "weight": 0.012451
+    },
+    {
+      "country": "Bermuda",
+      "country_code": "BM",
+      "weight": 0.01154
     },
     {
       "country": "Virgin Islands, British",
       "country_code": "VG",
-      "weight": 0.004963
+      "weight": 0.004409
+    },
+    {
+      "country": "Netherlands",
+      "country_code": "NL",
+      "weight": 0.004382
+    },
+    {
+      "country": "Cayman Islands",
+      "country_code": "KY",
+      "weight": 0.001808
     },
     {
       "country": "Canada",
       "country_code": "CA",
-      "weight": 0.001552
+      "weight": 0.001192
     }
   ],
-  "holdings_count": 161,
+  "holdings_count": 168,
   "identifiers": {
     "isin": "US78464A8707"
   },
@@ -70,7 +75,7 @@
   "name": "SPDR S&P Biotech ETF",
   "primary_symbol": "XBI",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001064642"
@@ -79,15 +84,15 @@
   "sector_weights": [
     {
       "sector": "Health Care",
-      "weight": 0.928653
+      "weight": 0.903129
     },
     {
       "sector": "Unknown",
-      "weight": 0.066965
+      "weight": 0.090307
     },
     {
       "sector": "Financials",
-      "weight": 0.004383
+      "weight": 0.006565
     }
   ],
   "top_holdings": [
@@ -95,61 +100,61 @@
       "cusip": "857492706",
       "isin": "US8574927062",
       "name": "State Street Global Advisors",
-      "weight": 0.055475
-    },
-    {
-      "cusip": "03770N101",
-      "isin": "US03770N1019",
-      "name": "Apogee Therapeutics Inc",
-      "weight": 0.014054
-    },
-    {
-      "cusip": "60770K107",
-      "isin": "US60770K1079",
-      "name": "Moderna Inc",
-      "weight": 0.013336
+      "weight": 0.081076
     },
     {
       "cusip": "90184D100",
       "isin": "US90184D1000",
       "name": "Twist Bioscience Corp",
-      "weight": 0.013295
+      "weight": 0.020309
     },
     {
-      "cusip": "687604108",
-      "isin": "US6876041087",
-      "name": "Oruka Therapeutics Inc",
-      "weight": 0.013018
+      "cusip": "60770K107",
+      "isin": "US60770K1079",
+      "name": "Moderna Inc",
+      "weight": 0.018732
     },
     {
-      "cusip": "501575104",
-      "isin": "US5015751044",
-      "name": "Kymera Therapeutics Inc",
-      "weight": 0.012838
+      "cusip": "632307104",
+      "isin": "US6323071042",
+      "name": "Natera Inc",
+      "weight": 0.016508
     },
     {
-      "cusip": "92686J106",
-      "isin": "US92686J1060",
-      "name": "Viking Therapeutics Inc",
-      "weight": 0.012312
+      "cusip": "462260100",
+      "isin": "US4622601007",
+      "name": "Iovance Biotherapeutics Inc",
+      "weight": 0.014885
     },
     {
-      "cusip": "74006W207",
-      "isin": "US74006W2070",
-      "name": "Praxis Precision Medicines Inc",
-      "weight": 0.012185
+      "cusip": "031162100",
+      "isin": "US0311621009",
+      "name": "Amgen Inc",
+      "weight": 0.014212
     },
     {
-      "cusip": "29479A108",
-      "isin": "US29479A1088",
-      "name": "Erasca Inc",
-      "weight": 0.012001
+      "cusip": "09062X103",
+      "isin": "US09062X1037",
+      "name": "Biogen Inc",
+      "weight": 0.01414
     },
     {
-      "cusip": "76155X100",
-      "isin": "US76155X1000",
-      "name": "Revolution Medicines Inc",
-      "weight": 0.011375
+      "cusip": "91307C102",
+      "isin": "US91307C1027",
+      "name": "United Therapeutics Corp",
+      "weight": 0.014105
+    },
+    {
+      "cusip": "00287Y109",
+      "isin": "US00287Y1091",
+      "name": "AbbVie Inc",
+      "weight": 0.013754
+    },
+    {
+      "cusip": "40637H109",
+      "isin": "US40637H1095",
+      "name": "Halozyme Therapeutics Inc",
+      "weight": 0.013561
     }
   ]
 }

@@ -2,9 +2,9 @@
   "country": "Canada",
   "country_code": "CA",
   "identifiers": {
-    "composite_figi": "BBG000CDMG98",
+    "composite_figi": "BBG000DWHGZ2",
     "cusip": "81752F106",
-    "figi": "BBG000CDMHF9",
+    "figi": "BBG000DWHJX8",
     "isin": "CA81752F1062"
   },
   "industry": "Health Care Technology",
@@ -13,6 +13,11 @@
   "kind": "stock",
   "listings": [
     {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "PSH0.DE"
+    },
+    {
       "currency": "CAD",
       "exchange_mic": "XTSE",
       "symbol": "SVA.TO"
@@ -20,9 +25,9 @@
   ],
   "market_cap_band": "Nano Cap",
   "name": "Sernova Biotherapeutics Inc.",
-  "primary_symbol": "SVA.TO",
+  "primary_symbol": "PSH0.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

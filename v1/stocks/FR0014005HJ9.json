@@ -2,8 +2,6 @@
   "country": "France",
   "country_code": "FR",
   "identifiers": {
-    "composite_figi": "BBG004LNYZK0",
-    "figi": "BBG012MWJHQ3",
     "isin": "FR0014005HJ9"
   },
   "industry": "IT Services",
@@ -11,6 +9,11 @@
   "isin": "FR0014005HJ9",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "7U7.DE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XPAR",
@@ -23,16 +26,16 @@
     }
   ],
   "market_cap_band": "Mid Cap",
-  "name": "OVH Groupe SA",
-  "primary_symbol": "OVH.PA",
+  "name": "OVH Groupe S.A.",
+  "primary_symbol": "7U7.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Information Technology",
-  "summary": "OVH Groupe S.A. is a worldwide provider of comprehensive digital infrastructure solutions, encompassing public and private cloud offerings, shared hosting, and dedicated server products. The company delivers Bare Metal Cloud, facilitating instant and automated provisioning of dedicated servers, alongside Hosted Private Cloud services, which leverage software-defined data center technology. Its portfolio also includes Public Cloud computing services, utilizing shared server resources, and various web cloud solutions aimed at assisting individuals and businesses with their digital transformation and growth. Furthermore, OVH extends its services to include domain name registration, telephony, and internet access. Operating approximately 400,000 servers across 33 data centers globally, OVH Groupe S.A. was established in 1999 and is headquartered in Roubaix, France.",
+  "summary": "OVH Groupe SAS is a global provider of various IT infrastructure solutions, encompassing public and private cloud services, shared web hosting, and specialized dedicated server products. The company's extensive offerings include Bare Metal Cloud, which provides instant provisioning and automated access to individual servers, and Hosted Private Cloud, focused on software-defined data center environments. It also delivers Public Cloud services, offering computing resources on shared infrastructure, as well as web cloud services designed to assist both individuals and businesses in initiating and advancing their digital presence. Additionally, OVH facilitates domain name registration, telecommunication services, and internet connectivity. The firm manages a substantial infrastructure, operating approximately 400,000 servers across 33 data centers worldwide. OVH Groupe SAS was established in 1999 and is headquartered in Roubaix, France.",
   "website": "https://www.ovhcloud.com"
 }

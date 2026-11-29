@@ -3,7 +3,7 @@
   "country_code": "DK",
   "identifiers": {
     "composite_figi": "BBG000BRLG17",
-    "figi": "BBG000BRLHJ6",
+    "figi": "BBG000BRLHT5",
     "isin": "DK0010307958"
   },
   "industry": "Banks",
@@ -11,6 +11,11 @@
   "isin": "DK0010307958",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "JYS1.DE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XDUS",
@@ -39,15 +44,15 @@
   ],
   "market_cap_band": "Mid Cap",
   "name": "Jyske Bank A/S",
-  "primary_symbol": "JYS1.DU",
+  "primary_symbol": "JYS1.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "Jyske Bank A/S is a Danish bank that provides a range of financial services to individuals and businesses. Its services include banking, mortgage financing, asset management, and insurance. The bank is headquartered in Silkeborg, Denmark.",
+  "summary": "Jyske Bank A/S provides a range of financial solutions to personal and corporate clients in Denmark, Gibraltar, and Germany. The company operates through Banking Activities, Mortgage Activities, and Leasing Activities segments. The Banking Activities segment engages in the provision of advisory services relating to traditional financial solutions to personal and private banking clients, as well as corporate clients; and trading of interest-rate products, currencies, equities, commodities, and derivatives. The Mortgage Activities segment offers financial solutions for the financing of real property to Danish personal clients, corporate clients, and subsidized rental housing. The Leasing Activities segment provides leasing and financing services for car, and equipment for the corporate sector to Danish personal and corporate clients, as well as dealer cooperation schemes and partnerships. The company was founded in 1967 and is based in Silkeborg, Denmark.",
   "website": "http://www.jyskebank.dk"
 }

@@ -3,93 +3,98 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.992569
+      "weight": 0.992594
     },
     {
       "asset_class": "Cash",
-      "weight": 0.007385
+      "weight": 0.007379
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": 4.6e-05
+      "weight": 2.7e-05
     }
   ],
-  "aum_usd": 129634020915.8,
+  "aum_usd": 128614970422.5,
   "category": "Growth",
   "category_group": "Equities",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 0.98415
+      "weight": 0.985509
     },
     {
       "country": "Ireland",
       "country_code": "IE",
-      "weight": 0.004453
+      "weight": 0.00415
     },
     {
       "country": "Cayman Islands",
       "country_code": "KY",
-      "weight": 0.00417
+      "weight": 0.003249
     },
     {
       "country": "Luxembourg",
       "country_code": "LU",
-      "weight": 0.002135
+      "weight": 0.002249
     },
     {
       "country": "United Kingdom",
       "country_code": "GB",
-      "weight": 0.001393
+      "weight": 0.001563
     },
     {
       "country": "Liberia",
       "country_code": "LR",
-      "weight": 0.001332
+      "weight": 0.001107
     },
     {
       "country": "Canada",
       "country_code": "CA",
-      "weight": 0.000987
+      "weight": 0.000935
     },
     {
       "country": "Bermuda",
       "country_code": "BM",
-      "weight": 0.000546
+      "weight": 0.000405
     },
     {
       "country": "Denmark",
       "country_code": "DK",
-      "weight": 0.00037
+      "weight": 0.000334
     },
     {
       "country": "Switzerland",
       "country_code": "CH",
-      "weight": 0.000236
+      "weight": 0.000195
     },
     {
       "country": "Netherlands",
       "country_code": "NL",
-      "weight": 7.7e-05
+      "weight": 0.000134
     },
     {
       "country": "Virgin Islands, British",
       "country_code": "VG",
-      "weight": 7.6e-05
+      "weight": 9.4e-05
     },
     {
       "country": "Australia",
       "country_code": "AU",
-      "weight": 5.2e-05
+      "weight": 4.6e-05
     },
     {
       "country": "Puerto Rico",
       "country_code": "PR",
-      "weight": 2.3e-05
+      "weight": 2.2e-05
+    },
+    {
+      "country": "Jersey",
+      "country_code": "JE",
+      "weight": 7e-06
     }
   ],
-  "holdings_count": 371,
+  "holdings_count": 374,
   "identifiers": {
     "isin": "US4642876142"
   },
@@ -105,7 +110,7 @@
   "name": "iShares Russell 1000 Growth ETF",
   "primary_symbol": "IWF",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001100663"
@@ -114,51 +119,51 @@
   "sector_weights": [
     {
       "sector": "Information Technology",
-      "weight": 0.539882
+      "weight": 0.562624
     },
     {
       "sector": "Communications",
-      "weight": 0.159154
+      "weight": 0.161085
     },
     {
       "sector": "Industrials",
-      "weight": 0.089147
+      "weight": 0.073976
     },
     {
       "sector": "Consumer Discretionary",
-      "weight": 0.079414
+      "weight": 0.069521
     },
     {
       "sector": "Health Care",
-      "weight": 0.05358
+      "weight": 0.0538
     },
     {
       "sector": "Financials",
-      "weight": 0.043195
+      "weight": 0.044616
     },
     {
       "sector": "Consumer Staples",
-      "weight": 0.012278
+      "weight": 0.011506
     },
     {
       "sector": "Unknown",
-      "weight": 0.008026
+      "weight": 0.009324
     },
     {
       "sector": "Energy",
-      "weight": 0.004429
+      "weight": 0.005034
     },
     {
       "sector": "Real Estate",
-      "weight": 0.004191
-    },
-    {
-      "sector": "Materials",
-      "weight": 0.003744
+      "weight": 0.003884
     },
     {
       "sector": "Utilities",
-      "weight": 0.00296
+      "weight": 0.002378
+    },
+    {
+      "sector": "Materials",
+      "weight": 0.002252
     }
   ],
   "top_holdings": [
@@ -166,61 +171,61 @@
       "cusip": "67066G104",
       "isin": "US67066G1040",
       "name": "NVIDIA CORPORATION",
-      "weight": 0.137514
+      "weight": 0.155512
     },
     {
       "cusip": "037833100",
       "isin": "US0378331005",
       "name": "APPLE INC.",
-      "weight": 0.066774
+      "weight": 0.076142
     },
     {
       "cusip": "02079K305",
       "isin": "US02079K3059",
       "name": "ALPHABET INC.",
-      "weight": 0.061348
-    },
-    {
-      "cusip": "11135F101",
-      "isin": "US11135F1012",
-      "name": "BROADCOM INC.",
-      "weight": 0.051773
-    },
-    {
-      "cusip": "02079K107",
-      "isin": "US02079K1079",
-      "name": "ALPHABET INC.",
-      "weight": 0.049495
+      "weight": 0.058515
     },
     {
       "cusip": "594918104",
       "isin": "US5949181045",
       "name": "MICROSOFT CORPORATION",
-      "weight": 0.040823
+      "weight": 0.055607
     },
     {
-      "cusip": "595112103",
-      "isin": "US5951121038",
-      "name": "MICRON TECHNOLOGY, INC.",
-      "weight": 0.038334
+      "cusip": "11135F101",
+      "isin": "US11135F1012",
+      "name": "BROADCOM INC.",
+      "weight": 0.047685
     },
     {
-      "cusip": "88160R101",
-      "isin": "US88160R1014",
-      "name": "TESLA, INC.",
-      "weight": 0.036199
+      "cusip": "02079K107",
+      "isin": "US02079K1079",
+      "name": "ALPHABET INC.",
+      "weight": 0.047292
     },
     {
       "cusip": "30303M102",
       "isin": "US30303M1027",
       "name": "META PLATFORMS, INC.",
-      "weight": 0.029845
+      "weight": 0.038063
     },
     {
-      "cusip": "532457108",
-      "isin": "US5324571083",
-      "name": "ELI LILLY AND COMPANY",
-      "weight": 0.028212
+      "cusip": "595112103",
+      "isin": "US5951121038",
+      "name": "MICRON TECHNOLOGY, INC.",
+      "weight": 0.035052
+    },
+    {
+      "cusip": "88160R101",
+      "isin": "US88160R1014",
+      "name": "TESLA, INC.",
+      "weight": 0.030262
+    },
+    {
+      "cusip": "007903107",
+      "isin": "US0079031078",
+      "name": "ADVANCED MICRO DEVICES, INC.",
+      "weight": 0.029054
     }
   ]
 }

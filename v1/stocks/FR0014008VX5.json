@@ -2,8 +2,8 @@
   "country": "France",
   "country_code": "FR",
   "identifiers": {
-    "composite_figi": "BBG0166S1906",
-    "figi": "BBG016JF56K0",
+    "composite_figi": "BBG0175RNTT8",
+    "figi": "BBG0175RNTY2",
     "isin": "FR0014008VX5"
   },
   "industry": "Pharmaceuticals",
@@ -11,6 +11,11 @@
   "isin": "FR0014008VX5",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "940.DE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XPAR",
@@ -24,15 +29,15 @@
   ],
   "market_cap_band": "Micro Cap",
   "name": "Euroapi S.A.",
-  "primary_symbol": "EAPI.PA",
+  "primary_symbol": "940.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Health Care",
-  "summary": "Headquartered in Paris, France, Euroapi SA, founded in 2021, specializes in the research, production, promotion, and delivery of active pharmaceutical ingredients (APIs) and chemical intermediates. These vital components are utilized in the development of both human and animal medical treatments.",
+  "summary": "Established in 2021 and headquartered in Paris, France, Euroapi SA specializes in the end-to-end process, from development and manufacturing to marketing and distribution, of active pharmaceutical ingredients (APIs) and various intermediary compounds. These essential materials are then utilized in the formulation of a wide array of medicinal products for both human and veterinary applications.",
   "website": "https://www.euroapi.com/en"
 }

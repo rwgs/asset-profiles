@@ -2,8 +2,8 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
-    "composite_figi": "BBG00S2HG2M2",
-    "figi": "BBG00S2HG2M2",
+    "composite_figi": "BBG00JBZJ347",
+    "figi": "BBG00JBZJ383",
     "isin": "SE0010546911"
   },
   "industry": "Software",
@@ -12,16 +12,21 @@
   "kind": "stock",
   "listings": [
     {
+      "currency": "SEK",
+      "exchange_mic": "XSTO",
+      "symbol": "DONE.ST"
+    },
+    {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "TFSVF"
     }
   ],
   "market_cap_band": "Micro Cap",
-  "name": "Done.ai Group AB",
-  "primary_symbol": "TFSVF",
+  "name": "Done.ai Group",
+  "primary_symbol": "DONE.ST",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

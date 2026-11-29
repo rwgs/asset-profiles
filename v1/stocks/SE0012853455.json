@@ -2,8 +2,8 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
-    "composite_figi": "BBG00QHLRL10",
-    "figi": "BBG00QHLRL10",
+    "composite_figi": "BBG00Q9SQ7H9",
+    "figi": "BBG00Q9SQ7L4",
     "isin": "SE0012853455"
   },
   "industry": "Capital Markets",
@@ -11,6 +11,11 @@
   "isin": "SE0012853455",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "6EQ.DE"
+    },
     {
       "currency": "USD",
       "exchange_mic": "OTCM",
@@ -29,15 +34,15 @@
   ],
   "market_cap_band": "Large Cap",
   "name": "EQT AB (publ)",
-  "primary_symbol": "EQBBF",
+  "primary_symbol": "6EQ.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "EQT AB (publ) is a private equity firm specializing in buyout investments. It seeks to focus on investment opportunities in Australia and New Zealand. It seeks to take a majority stake. EQT AB (publ) was founded in 2012 and is based in Stockholm, Sweden and additional office in Sydney, Australia.",
+  "summary": "EQT AB is a global investment organization focused on private equity, infrastructure, real estate, growth equity, and venture capital. The firm invests in companies across various sectors and geographies, seeking to create long-term value through active ownership. EQT AB is headquartered in Stockholm, Sweden.",
   "website": "http://www.eqtgroup.com"
 }

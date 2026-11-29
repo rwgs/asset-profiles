@@ -2,6 +2,8 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG014GVFGZ4",
+    "figi": "BBG014GVFH00",
     "isin": "IT0005380602"
   },
   "industry": "Entertainment",
@@ -11,15 +13,20 @@
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XPAR",
+      "symbol": "ALIE.PA"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMIL",
       "symbol": "IE.MI"
     }
   ],
   "market_cap_band": "Micro Cap",
   "name": "Iervolino Entertainment S.p.A.",
-  "primary_symbol": "IE.MI",
+  "primary_symbol": "ALIE.PA",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

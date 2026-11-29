@@ -2,8 +2,6 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
-    "composite_figi": "BBG01XMJNCQ0",
-    "figi": "BBG01XMNJ8Q5",
     "isin": "GB00BVMN1558"
   },
   "industry": "Commercial Services",
@@ -13,15 +11,20 @@
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "6R9.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSTO",
       "symbol": "VSURE.ST"
     }
   ],
   "market_cap_band": "Mid Cap",
   "name": "Verisure PLC",
-  "primary_symbol": "VSURE.ST",
+  "primary_symbol": "6R9.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

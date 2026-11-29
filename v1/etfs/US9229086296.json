@@ -3,32 +3,32 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.994711
+      "weight": 0.995565
     },
     {
       "asset_class": "Cash",
-      "weight": 0.005272
+      "weight": 0.004491
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": 1.7e-05
+      "weight": -5.6e-05
     }
   ],
-  "aum_usd": 224310026980.58,
+  "aum_usd": 216828318429.9,
   "category": "Mid Cap",
   "category_group": "Equities",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 0.999983
+      "weight": 1.000056
     },
     {
       "country": "Unknown",
-      "weight": 1.7e-05
+      "weight": -5.6e-05
     }
   ],
-  "holdings_count": 295,
+  "holdings_count": 280,
   "identifiers": {
     "isin": "US9229086296"
   },
@@ -44,7 +44,7 @@
   "name": "Vanguard Mid-Cap ETF",
   "primary_symbol": "VO",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036405"
@@ -53,113 +53,113 @@
   "sector_weights": [
     {
       "sector": "Industrials",
-      "weight": 0.20087
+      "weight": 0.181668
     },
     {
       "sector": "Information Technology",
-      "weight": 0.165313
+      "weight": 0.1587
     },
     {
       "sector": "Financials",
-      "weight": 0.141542
-    },
-    {
-      "sector": "Consumer Discretionary",
-      "weight": 0.084681
-    },
-    {
-      "sector": "Utilities",
-      "weight": 0.083502
+      "weight": 0.149474
     },
     {
       "sector": "Health Care",
-      "weight": 0.077939
+      "weight": 0.092345
     },
     {
       "sector": "Energy",
-      "weight": 0.072944
+      "weight": 0.085803
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "weight": 0.084522
+    },
+    {
+      "sector": "Utilities",
+      "weight": 0.076752
     },
     {
       "sector": "Real Estate",
-      "weight": 0.051513
+      "weight": 0.047709
     },
     {
       "sector": "Materials",
-      "weight": 0.041974
+      "weight": 0.043268
     },
     {
       "sector": "Consumer Staples",
-      "weight": 0.035043
+      "weight": 0.036383
     },
     {
       "sector": "Communications",
-      "weight": 0.034258
+      "weight": 0.029259
     },
     {
       "sector": "Unknown",
-      "weight": 0.010421
+      "weight": 0.014119
     }
   ],
   "top_holdings": [
     {
-      "cusip": "92537N108",
-      "isin": "US92537N1081",
-      "name": "Vertiv Holdings Co",
-      "weight": 0.012207
+      "cusip": "18915M107",
+      "isin": "US18915M1071",
+      "name": "Cloudflare Inc",
+      "weight": 0.011063
     },
     {
-      "cusip": "958102105",
-      "isin": "US9581021055",
-      "name": "Western Digital Corp",
-      "weight": 0.010633
+      "cusip": "91913Y100",
+      "isin": "US91913Y1001",
+      "name": "Valero Energy Corp",
+      "weight": 0.01102
     },
     {
-      "cusip": "G7997R103",
-      "isin": "IE00BKVD2N49",
-      "name": "Seagate Technology Holdings PLC",
-      "weight": 0.010451
+      "cusip": "56585A102",
+      "isin": "US56585A1025",
+      "name": "Marathon Petroleum Corp",
+      "weight": 0.010965
+    },
+    {
+      "cusip": "718546104",
+      "isin": "US7185461040",
+      "name": "Phillips 66",
+      "weight": 0.010059
     },
     {
       "cusip": "74762E102",
       "isin": "US74762E1029",
       "name": "Quanta Services Inc",
-      "weight": 0.010437
+      "weight": 0.009538
     },
     {
-      "cusip": "443201108",
-      "isin": "US4432011082",
-      "name": "Howmet Aerospace Inc",
-      "weight": 0.010391
-    },
-    {
-      "cusip": "231021106",
-      "isin": "US2310211063",
-      "name": "Cummins Inc",
-      "weight": 0.009507
+      "cusip": "92537N108",
+      "isin": "US92537N1081",
+      "name": "Vertiv Holdings Co",
+      "weight": 0.009173
     },
     {
       "cusip": "23804L103",
       "isin": "US23804L1035",
       "name": "Datadog Inc",
-      "weight": 0.00832
+      "weight": 0.009056
     },
     {
-      "cusip": "093712107",
-      "isin": "US0937121079",
-      "name": "Bloom Energy Corp",
-      "weight": 0.007901
-    },
-    {
-      "cusip": "21037T109",
-      "isin": "US21037T1097",
-      "name": "Constellation Energy Corp",
-      "weight": 0.00778
+      "cusip": "443201108",
+      "isin": "US4432011082",
+      "name": "Howmet Aerospace Inc",
+      "weight": 0.008907
     },
     {
       "cusip": "770700102",
       "isin": "US7707001027",
       "name": "Robinhood Markets Inc",
-      "weight": 0.007664
+      "weight": 0.008783
+    },
+    {
+      "cusip": "55024U109",
+      "isin": "US55024U1097",
+      "name": "Lumentum Holdings Inc",
+      "weight": 0.008603
     }
   ]
 }

@@ -3,105 +3,105 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.993086
+      "weight": 0.991814
     },
     {
       "asset_class": "Cash",
-      "weight": 0.006894
+      "weight": 0.00822
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": 2e-05
+      "weight": -3.4e-05
     }
   ],
-  "aum_usd": 80207483588.27,
+  "aum_usd": 81549045118.89,
   "category": "Value",
   "category_group": "Equities",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 0.953228
+      "weight": 0.955139
     },
     {
       "country": "Ireland",
       "country_code": "IE",
-      "weight": 0.025892
+      "weight": 0.025254
     },
     {
       "country": "Switzerland",
       "country_code": "CH",
-      "weight": 0.004822
+      "weight": 0.004794
     },
     {
       "country": "Bermuda",
       "country_code": "BM",
-      "weight": 0.004604
+      "weight": 0.004397
     },
     {
       "country": "Curaçao",
       "country_code": "CW",
-      "weight": 0.001938
-    },
-    {
-      "country": "Singapore",
-      "country_code": "SG",
-      "weight": 0.001655
+      "weight": 0.001989
     },
     {
       "country": "United Kingdom",
       "country_code": "GB",
-      "weight": 0.001585
+      "weight": 0.00139
     },
     {
       "country": "Canada",
       "country_code": "CA",
-      "weight": 0.001331
+      "weight": 0.001235
     },
     {
       "country": "Netherlands",
       "country_code": "NL",
-      "weight": 0.001054
+      "weight": 0.001207
     },
     {
-      "country": "Liberia",
-      "country_code": "LR",
-      "weight": 0.000966
-    },
-    {
-      "country": "Jersey",
-      "country_code": "JE",
-      "weight": 0.000964
+      "country": "Singapore",
+      "country_code": "SG",
+      "weight": 0.001098
     },
     {
       "country": "Cayman Islands",
       "country_code": "KY",
-      "weight": 0.000932
+      "weight": 0.000875
+    },
+    {
+      "country": "Jersey",
+      "country_code": "JE",
+      "weight": 0.000846
+    },
+    {
+      "country": "Liberia",
+      "country_code": "LR",
+      "weight": 0.00079
     },
     {
       "country": "Australia",
       "country_code": "AU",
-      "weight": 0.000361
+      "weight": 0.00034
     },
     {
       "country": "Puerto Rico",
       "country_code": "PR",
-      "weight": 0.00027
+      "weight": 0.000249
     },
     {
       "country": "Luxembourg",
       "country_code": "LU",
-      "weight": 0.000229
+      "weight": 0.000215
     },
     {
       "country": "Guernsey",
       "country_code": "GG",
-      "weight": 0.000149
+      "weight": 0.000165
     },
     {
       "country": "Denmark",
       "country_code": "DK",
-      "weight": 2e-05
+      "weight": 1.7e-05
     }
   ],
   "holdings_count": 873,
@@ -120,7 +120,7 @@
   "name": "iShares Russell 1000 Value ETF",
   "primary_symbol": "IWD",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001100663"
@@ -129,51 +129,51 @@
   "sector_weights": [
     {
       "sector": "Information Technology",
-      "weight": 0.191736
+      "weight": 0.211229
     },
     {
       "sector": "Financials",
-      "weight": 0.189895
+      "weight": 0.181766
     },
     {
       "sector": "Health Care",
-      "weight": 0.125025
-    },
-    {
-      "sector": "Industrials",
-      "weight": 0.107198
+      "weight": 0.132058
     },
     {
       "sector": "Consumer Discretionary",
-      "weight": 0.10566
+      "weight": 0.101733
+    },
+    {
+      "sector": "Industrials",
+      "weight": 0.095956
     },
     {
       "sector": "Consumer Staples",
-      "weight": 0.071307
+      "weight": 0.068003
     },
     {
       "sector": "Energy",
-      "weight": 0.054715
-    },
-    {
-      "sector": "Utilities",
-      "weight": 0.038821
+      "weight": 0.061711
     },
     {
       "sector": "Materials",
-      "weight": 0.036826
+      "weight": 0.03473
     },
     {
       "sector": "Real Estate",
-      "weight": 0.036462
+      "weight": 0.033611
+    },
+    {
+      "sector": "Utilities",
+      "weight": 0.033377
     },
     {
       "sector": "Communications",
-      "weight": 0.032443
+      "weight": 0.033214
     },
     {
       "sector": "Unknown",
-      "weight": 0.009914
+      "weight": 0.012611
     }
   ],
   "top_holdings": [
@@ -181,61 +181,61 @@
       "cusip": "023135106",
       "isin": "US0231351067",
       "name": "AMAZON.COM, INC.",
-      "weight": 0.059
+      "weight": 0.060427
     },
     {
       "cusip": "037833100",
       "isin": "US0378331005",
       "name": "APPLE INC.",
-      "weight": 0.053383
+      "weight": 0.060194
     },
     {
       "cusip": "594918104",
       "isin": "US5949181045",
       "name": "MICROSOFT CORPORATION",
-      "weight": 0.038585
+      "weight": 0.05198
     },
     {
       "cusip": "084670702",
       "isin": "US0846707026",
       "name": "BERKSHIRE HATHAWAY INC.",
-      "weight": 0.025949
+      "weight": 0.025299
     },
     {
       "cusip": "46625H100",
       "isin": "US46625H1005",
       "name": "JPMORGAN CHASE & CO.",
-      "weight": 0.024371
+      "weight": 0.024133
     },
     {
-      "cusip": "458140100",
-      "isin": "US4581401001",
-      "name": "INTEL CORPORATION",
-      "weight": 0.01705
+      "cusip": "30233Q108",
+      "isin": "US30233Q1085",
+      "name": "EXXONMOBIL HOLDINGS CORPORATION",
+      "weight": 0.018281
     },
     {
       "cusip": "478160104",
       "isin": "US4781601046",
       "name": "JOHNSON & JOHNSON",
-      "weight": 0.017041
+      "weight": 0.017404
     },
     {
-      "cusip": "30231G102",
-      "isin": "US30231G1022",
-      "name": "EXXON MOBIL CORPORATION",
-      "weight": 0.015844
+      "cusip": "458140100",
+      "isin": "US4581401001",
+      "name": "INTEL CORPORATION",
+      "weight": 0.014987
+    },
+    {
+      "cusip": "00287Y109",
+      "isin": "US00287Y1091",
+      "name": "ABBVIE INC.",
+      "weight": 0.011627
     },
     {
       "cusip": "17275R102",
       "isin": "US17275R1023",
       "name": "CISCO SYSTEMS, INC.",
-      "weight": 0.012923
-    },
-    {
-      "cusip": "931142103",
-      "isin": "US9311421039",
-      "name": "WALMART INC.",
-      "weight": 0.012655
+      "weight": 0.011601
     }
   ]
 }

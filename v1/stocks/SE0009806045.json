@@ -2,6 +2,8 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
+    "composite_figi": "BBG00GTPRMW4",
+    "figi": "BBG00GTPRN07",
     "isin": "SE0009806045"
   },
   "industry": "Software",
@@ -12,14 +14,19 @@
     {
       "currency": "SEK",
       "exchange_mic": "XSTO",
+      "symbol": "BLINC-B.ST"
+    },
+    {
+      "currency": "SEK",
+      "exchange_mic": "XSTO",
       "symbol": "TERRNT-B.ST"
     }
   ],
   "market_cap_band": "Micro Cap",
-  "name": "TerraNet Holding AB (publ)",
-  "primary_symbol": "TERRNT-B.ST",
+  "name": "BlincVision AB B",
+  "primary_symbol": "BLINC-B.ST",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

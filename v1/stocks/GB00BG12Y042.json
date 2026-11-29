@@ -3,7 +3,7 @@
   "country_code": "GB",
   "identifiers": {
     "composite_figi": "BBG00KFMXDQ7",
-    "figi": "BBG00KFMXDR6",
+    "figi": "BBG00KFMXDT4",
     "isin": "GB00BG12Y042"
   },
   "industry": "Oil, Gas & Fuels",
@@ -11,6 +11,11 @@
   "isin": "GB00BG12Y042",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "1YE.DE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XFRA",
@@ -39,9 +44,9 @@
   ],
   "market_cap_band": "Small Cap",
   "name": "Energean plc",
-  "primary_symbol": "1YE.F",
+  "primary_symbol": "1YE.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

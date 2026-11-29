@@ -2,8 +2,8 @@
   "country": "Switzerland",
   "country_code": "CH",
   "identifiers": {
-    "composite_figi": "BBG000D3M9D0",
-    "figi": "BBG000D3M9D0",
+    "composite_figi": "BBG000D4WJF3",
+    "figi": "BBG000D4WKV2",
     "isin": "CH0011075394"
   },
   "industry": "Insurance",
@@ -11,6 +11,11 @@
   "isin": "CH0011075394",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "ZFIN.DE"
+    },
     {
       "currency": "USD",
       "exchange_mic": "OTCM",
@@ -29,9 +34,9 @@
   ],
   "market_cap_band": "Large Cap",
   "name": "Zurich Insurance Group AG",
-  "primary_symbol": "ZFSVF",
+  "primary_symbol": "ZFIN.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

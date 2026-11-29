@@ -2,8 +2,8 @@
   "country": "United Kingdom",
   "country_code": "GB",
   "identifiers": {
-    "composite_figi": "BBG0131553Q9",
-    "figi": "BBG01N605KK9",
+    "composite_figi": "BBG01NB2FWN9",
+    "figi": "BBG01NB2FWS4",
     "isin": "GB00BS3DYQ52"
   },
   "industry": "Computers & Hardware",
@@ -12,6 +12,11 @@
   "kind": "stock",
   "listings": [
     {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "0IK.DE"
+    },
+    {
       "currency": "GBP",
       "exchange_mic": "XLON",
       "symbol": "RPI.L"
@@ -19,9 +24,9 @@
   ],
   "market_cap_band": "Small Cap",
   "name": "Raspberry PI Holdings PLC",
-  "primary_symbol": "RPI.L",
+  "primary_symbol": "0IK.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

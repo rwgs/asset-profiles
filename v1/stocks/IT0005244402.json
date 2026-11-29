@@ -2,8 +2,6 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
-    "composite_figi": "BBG000CKPDQ7",
-    "figi": "BBG00G59STR6",
     "isin": "IT0005244402"
   },
   "industry": "Banks",
@@ -11,6 +9,11 @@
   "isin": "IT0005244402",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "2BF.DE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XMIL",
@@ -24,9 +27,9 @@
   ],
   "market_cap_band": "Small Cap",
   "name": "BFF Bank S.p.A.",
-  "primary_symbol": "BFF.MI",
+  "primary_symbol": "2BF.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

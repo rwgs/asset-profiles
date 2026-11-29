@@ -3,7 +3,7 @@
   "country_code": "GB",
   "identifiers": {
     "composite_figi": "BBG009PV3T52",
-    "figi": "BBG009PV3T98",
+    "figi": "BBG009PV3T89",
     "isin": "GB00BVGBY890"
   },
   "industry": "Fixed & Integrated Telecom",
@@ -11,6 +11,11 @@
   "isin": "GB00BVGBY890",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "1ZG.DE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XSTU",
@@ -24,9 +29,9 @@
   ],
   "market_cap_band": "Mid Cap",
   "name": "Zegona Communications plc",
-  "primary_symbol": "1ZG.SG",
+  "primary_symbol": "1ZG.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

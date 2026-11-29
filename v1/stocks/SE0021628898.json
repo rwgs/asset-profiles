@@ -2,8 +2,8 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
-    "composite_figi": "BBG013B719Q5",
-    "figi": "BBG013B719Q5",
+    "composite_figi": "BBG0135199N0",
+    "figi": "BBG0135199R6",
     "isin": "SE0021628898"
   },
   "industry": "Automobiles",
@@ -11,6 +11,11 @@
   "isin": "SE0021628898",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "8JO1.DE"
+    },
     {
       "currency": "USD",
       "exchange_mic": "OTCM",
@@ -23,16 +28,16 @@
     }
   ],
   "market_cap_band": "Mid Cap",
-  "name": "Volvo Car AB (publ.)",
-  "primary_symbol": "VLVOF",
+  "name": "Volvo Car AB",
+  "primary_symbol": "8JO1.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "Volvo Car AB (publ.) is an automotive company primarily engaged in the design, development, manufacturing, marketing, assembly, and sale of passenger vehicles. Its operations span global markets, including significant presences in Europe, China, and the United States. The company's product portfolio encompasses sedans and sport utility vehicles (SUVs) marketed under its flagship Volvo brand. Additionally, Volvo Car offers electric automobiles through both the Volvo marque and its distinct Polestar brand. Complementing its vehicle sales, it also provides vehicle components and accessories, alongside a robust online retail channel. Established in 1927 and headquartered in Gothenburg, Sweden, Volvo Car AB (publ.) functions as a subsidiary of Geely Sweden Holdings AB.",
+  "summary": "Volvo Car AB (publ.) is an automotive firm engaged in the engineering, production, marketing, and sale of passenger vehicles worldwide, with a strong presence in Europe, China, and the United States. Its diverse offerings encompass sedans and SUVs marketed under the Volvo brand, as well as electric vehicles available through both the Volvo and Polestar marques. In addition to automobiles, the company supplies vehicle components and accessories, and conducts sales via its online platform. Founded in 1927, its corporate headquarters are situated in Gothenburg, Sweden. Volvo Car AB (publ.) operates as a subsidiary of Geely Sweden Holdings AB.",
   "website": "https://www.volvocars.com/se"
 }

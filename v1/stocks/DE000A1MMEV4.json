@@ -3,7 +3,7 @@
   "country_code": "DE",
   "identifiers": {
     "composite_figi": "BBG009DQC816",
-    "figi": "BBG009DQCGZ1",
+    "figi": "BBG009DQCGW4",
     "isin": "DE000A1MMEV4"
   },
   "industry": "Capital Markets",
@@ -11,6 +11,11 @@
   "isin": "DE000A1MMEV4",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "GTH.DE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XBER",
@@ -38,10 +43,10 @@
     }
   ],
   "market_cap_band": "Micro Cap",
-  "name": "SGT German Private Equity GmbH & Co. KGaA",
-  "primary_symbol": "SGF.BE",
+  "name": "GERMAN TECH HOLDING GMBH &",
+  "primary_symbol": "GTH.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

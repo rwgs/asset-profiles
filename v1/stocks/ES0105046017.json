@@ -2,8 +2,8 @@
   "country": "Spain",
   "country_code": "ES",
   "identifiers": {
-    "composite_figi": "BBG003T4Y470",
-    "figi": "BBG003T4Y470",
+    "composite_figi": "BBG00825F7J6",
+    "figi": "BBG00825F7M2",
     "isin": "ES0105046017"
   },
   "industry": "Transport Infrastructure",
@@ -11,6 +11,11 @@
   "isin": "ES0105046017",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "A441.DE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XMAD",
@@ -29,9 +34,9 @@
   ],
   "market_cap_band": "Large Cap",
   "name": "Aena S.M.E., S.A.",
-  "primary_symbol": "AENA.MC",
+  "primary_symbol": "A441.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

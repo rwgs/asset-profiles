@@ -3,7 +3,7 @@
   "country_code": "NL",
   "identifiers": {
     "composite_figi": "BBG012M74HG5",
-    "figi": "BBG012M74HH4",
+    "figi": "BBG012M74HL9",
     "isin": "NL0015000IY2"
   },
   "industry": "Entertainment",
@@ -11,6 +11,11 @@
   "isin": "NL0015000IY2",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "0VD.DE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XFRA",
@@ -34,9 +39,9 @@
   ],
   "market_cap_band": "Large Cap",
   "name": "Universal Music Group NV",
-  "primary_symbol": "0VD.F",
+  "primary_symbol": "0VD.DE",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

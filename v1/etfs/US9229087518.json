@@ -3,32 +3,32 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.982955
+      "weight": 0.986287
     },
     {
       "asset_class": "Cash",
-      "weight": 0.017003
+      "weight": 0.013744
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": 4.1e-05
+      "weight": -3.2e-05
     }
   ],
-  "aum_usd": 188886421960.87,
+  "aum_usd": 175983300081.04,
   "category": "Small Cap",
   "category_group": "Equities",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 0.999959
+      "weight": 1.000032
     },
     {
       "country": "Unknown",
-      "weight": 4.1e-05
+      "weight": -3.2e-05
     }
   ],
-  "holdings_count": 1317,
+  "holdings_count": 1307,
   "identifiers": {
     "isin": "US9229087518"
   },
@@ -44,7 +44,7 @@
   "name": "Vanguard Small-Cap ETF",
   "primary_symbol": "VB",
   "provenance": {
-    "fetched_at": "2026-11-22T14:17:38Z",
+    "fetched_at": "2026-11-29T15:16:57Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036405"
@@ -52,112 +52,112 @@
   "schema_version": "1.0.0",
   "sector_weights": [
     {
-      "sector": "Industrials",
-      "weight": 0.193291
-    },
-    {
       "sector": "Information Technology",
-      "weight": 0.175473
+      "weight": 0.182734
     },
     {
-      "sector": "Financials",
-      "weight": 0.124796
+      "sector": "Industrials",
+      "weight": 0.171146
     },
     {
       "sector": "Health Care",
-      "weight": 0.119793
+      "weight": 0.138381
+    },
+    {
+      "sector": "Financials",
+      "weight": 0.124659
     },
     {
       "sector": "Consumer Discretionary",
-      "weight": 0.10063
+      "weight": 0.098726
     },
     {
       "sector": "Real Estate",
-      "weight": 0.071702
+      "weight": 0.070064
     },
     {
       "sector": "Materials",
-      "weight": 0.058124
+      "weight": 0.056874
     },
     {
       "sector": "Energy",
-      "weight": 0.038093
+      "weight": 0.04212
     },
     {
       "sector": "Consumer Staples",
-      "weight": 0.034699
+      "weight": 0.035169
     },
     {
       "sector": "Utilities",
-      "weight": 0.032133
-    },
-    {
-      "sector": "Unknown",
-      "weight": 0.025692
+      "weight": 0.031875
     },
     {
       "sector": "Communications",
-      "weight": 0.025576
+      "weight": 0.02555
+    },
+    {
+      "sector": "Unknown",
+      "weight": 0.022702
     }
   ],
   "top_holdings": [
     {
       "name": "Vanguard Cmt Funds-Vanguard Market Liquidity Fund",
-      "weight": 0.01499
-    },
-    {
-      "cusip": "G25457105",
-      "isin": "KYG254571055",
-      "name": "Credo Technology Group Holding Ltd",
-      "weight": 0.005481
-    },
-    {
-      "cusip": "466313103",
-      "isin": "US4663131039",
-      "name": "Jabil Inc",
-      "weight": 0.004938
-    },
-    {
-      "cusip": "76155X100",
-      "isin": "US76155X1000",
-      "name": "REVOLUTION Medicines Inc",
-      "weight": 0.004592
-    },
-    {
-      "cusip": "04626A103",
-      "isin": "US04626A1034",
-      "name": "Astera Labs Inc",
-      "weight": 0.004523
+      "weight": 0.012515
     },
     {
       "cusip": "632307104",
       "isin": "US6323071042",
       "name": "Natera Inc",
-      "weight": 0.004483
-    },
-    {
-      "cusip": "29084Q100",
-      "isin": "US29084Q1004",
-      "name": "EMCOR Group Inc",
-      "weight": 0.004477
+      "weight": 0.007235
     },
     {
       "cusip": "90138F102",
       "isin": "US90138F1021",
       "name": "Twilio Inc",
-      "weight": 0.003802
+      "weight": 0.005742
     },
     {
-      "cusip": "629377508",
-      "isin": "US6293775085",
-      "name": "NRG Energy Inc",
-      "weight": 0.003742
+      "cusip": "76155X100",
+      "isin": "US76155X1000",
+      "name": "REVOLUTION Medicines Inc",
+      "weight": 0.005343
     },
     {
-      "cusip": "55306N104",
-      "isin": "US55306N1046",
-      "name": "MKS Instruments Inc",
-      "weight": 0.003647
+      "cusip": "452327109",
+      "isin": "US4523271090",
+      "name": "Illumina Inc",
+      "weight": 0.005283
+    },
+    {
+      "cusip": "74624M102",
+      "isin": "US74624M1027",
+      "name": "Everpure Inc",
+      "weight": 0.005279
+    },
+    {
+      "cusip": "679295105",
+      "isin": "US6792951054",
+      "name": "Okta Inc",
+      "weight": 0.004468
+    },
+    {
+      "cusip": "60770K107",
+      "isin": "US60770K1079",
+      "name": "Moderna Inc",
+      "weight": 0.004423
+    },
+    {
+      "cusip": "29084Q100",
+      "isin": "US29084Q1004",
+      "name": "EMCOR Group Inc",
+      "weight": 0.004255
+    },
+    {
+      "cusip": "G25457105",
+      "isin": "KYG254571055",
+      "name": "Credo Technology Group Holding Ltd",
+      "weight": 0.004212
     }
   ]
 }
