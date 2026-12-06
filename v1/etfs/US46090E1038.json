@@ -3,57 +3,53 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.996458
+      "weight": 0.993686
     },
     {
       "asset_class": "Cash",
-      "weight": 0.003525
+      "weight": 0.006257
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": 1.7e-05
+      "weight": 5.7e-05
     }
   ],
-  "aum_usd": 492478331786.57,
+  "aum_usd": 502657960504.76,
   "category": "Developed Markets",
   "category_group": "Information Technology",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 0.946597
+      "weight": 0.950326
     },
     {
       "country": "Ireland",
       "country_code": "IE",
-      "weight": 0.019709
+      "weight": 0.017825
     },
     {
       "country": "Netherlands",
       "country_code": "NL",
-      "weight": 0.0157
-    },
-    {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "weight": 0.00842
+      "weight": 0.013579
     },
     {
       "country": "Canada",
       "country_code": "CA",
-      "weight": 0.007358
+      "weight": 0.008995
+    },
+    {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "weight": 0.007105
     },
     {
       "country": "Cayman Islands",
       "country_code": "KY",
-      "weight": 0.0022
-    },
-    {
-      "country": "Unknown",
-      "weight": 1.7e-05
+      "weight": 0.002169
     }
   ],
-  "holdings_count": 105,
+  "holdings_count": 104,
   "identifiers": {
     "isin": "US46090E1038"
   },
@@ -69,7 +65,7 @@
   "name": "Invesco QQQ Trust",
   "primary_symbol": "QQQ",
   "provenance": {
-    "fetched_at": "2026-11-29T15:16:57Z",
+    "fetched_at": "2026-12-06T15:24:50Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067839"
@@ -78,47 +74,47 @@
   "sector_weights": [
     {
       "sector": "Information Technology",
-      "weight": 0.609937
+      "weight": 0.598842
     },
     {
       "sector": "Communications",
-      "weight": 0.12381
+      "weight": 0.121981
     },
     {
       "sector": "Consumer Discretionary",
-      "weight": 0.102955
-    },
-    {
-      "sector": "Consumer Staples",
-      "weight": 0.062106
-    },
-    {
-      "sector": "Health Care",
-      "weight": 0.035427
+      "weight": 0.096737
     },
     {
       "sector": "Industrials",
-      "weight": 0.034386
+      "weight": 0.058032
+    },
+    {
+      "sector": "Consumer Staples",
+      "weight": 0.05511
+    },
+    {
+      "sector": "Health Care",
+      "weight": 0.037569
     },
     {
       "sector": "Utilities",
-      "weight": 0.011316
+      "weight": 0.010011
     },
     {
       "sector": "Materials",
-      "weight": 0.010363
-    },
-    {
-      "sector": "Energy",
-      "weight": 0.004513
+      "weight": 0.009116
     },
     {
       "sector": "Unknown",
-      "weight": 0.003542
+      "weight": 0.006314
+    },
+    {
+      "sector": "Energy",
+      "weight": 0.004415
     },
     {
       "sector": "Financials",
-      "weight": 0.001645
+      "weight": 0.001872
     }
   ],
   "top_holdings": [
@@ -126,61 +122,61 @@
       "cusip": "67066G104",
       "isin": "US67066G1040",
       "name": "NVIDIA Corp.",
-      "weight": 0.075601
+      "weight": 0.082846
     },
     {
       "cusip": "037833100",
       "isin": "US0378331005",
       "name": "Apple Inc.",
-      "weight": 0.066354
-    },
-    {
-      "cusip": "595112103",
-      "isin": "US5951121038",
-      "name": "Micron Technology, Inc.",
-      "weight": 0.056108
+      "weight": 0.073156
     },
     {
       "cusip": "594918104",
       "isin": "US5949181045",
       "name": "Microsoft Corp.",
-      "weight": 0.043263
+      "weight": 0.057327
+    },
+    {
+      "cusip": "595112103",
+      "isin": "US5951121038",
+      "name": "Micron Technology, Inc.",
+      "weight": 0.049987
     },
     {
       "cusip": "007903107",
       "isin": "US0079031078",
       "name": "Advanced Micro Devices, Inc.",
-      "weight": 0.040828
+      "weight": 0.041499
     },
     {
       "cusip": "023135106",
       "isin": "US0231351067",
       "name": "Amazon.com, Inc.",
-      "weight": 0.04003
+      "weight": 0.040451
     },
     {
-      "cusip": "88160R101",
-      "isin": "US88160R1014",
-      "name": "Tesla, Inc.",
-      "weight": 0.032805
+      "cusip": "30303M102",
+      "isin": "US30303M1027",
+      "name": "Meta Platforms, Inc.",
+      "weight": 0.032458
     },
     {
       "cusip": "02079K305",
       "isin": "US02079K3059",
       "name": "Alphabet Inc.",
-      "weight": 0.032496
-    },
-    {
-      "cusip": "458140100",
-      "isin": "US4581401001",
-      "name": "Intel Corp.",
-      "weight": 0.030249
+      "weight": 0.030391
     },
     {
       "cusip": "02079K107",
       "isin": "US02079K1079",
       "name": "Alphabet Inc.",
-      "weight": 0.030098
+      "weight": 0.028347
+    },
+    {
+      "cusip": "88160R101",
+      "isin": "US88160R1014",
+      "name": "Tesla, Inc.",
+      "weight": 0.028056
     }
   ]
 }
