@@ -3,7 +3,7 @@
   "country_code": "IN",
   "identifiers": {
     "composite_figi": "BBG000GX3X12",
-    "figi": "BBG000GX3XL0",
+    "figi": "BBG000GX3Y83",
     "isin": "INE294G01026"
   },
   "industry": "Food Products",
@@ -11,6 +11,11 @@
   "isin": "INE294G01026",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "INR",
+      "exchange_mic": "XNSE",
+      "symbol": "RAJCC.NS"
+    },
     {
       "currency": "INR",
       "exchange_mic": "XBOM",
@@ -23,10 +28,10 @@
     }
   ],
   "market_cap_band": "Nano Cap",
-  "name": "Raj Oil Mills Ltd.",
-  "primary_symbol": "ROML.BO",
+  "name": "Raj Consumer Care Limited",
+  "primary_symbol": "RAJCC.NS",
   "provenance": {
-    "fetched_at": "2026-12-06T15:24:50Z",
+    "fetched_at": "2026-12-13T21:04:18Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
