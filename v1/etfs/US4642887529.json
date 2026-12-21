@@ -3,19 +3,19 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.951529
+      "weight": 0.995047
     },
     {
       "asset_class": "Cash",
-      "weight": 0.048464
+      "weight": 0.005008
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": 7e-06
+      "weight": -5.5e-05
     }
   ],
-  "aum_usd": 2733530710.83,
-  "category": "Value",
+  "aum_usd": 2393494586.48,
+  "category": "Developed Markets",
   "category_group": "Consumer Discretionary",
   "country_weights": [
     {
@@ -24,7 +24,7 @@
       "weight": 1.0
     }
   ],
-  "holdings_count": 48,
+  "holdings_count": 46,
   "identifiers": {
     "isin": "US4642887529"
   },
@@ -40,7 +40,7 @@
   "name": "iShares U.S. Home Construction ETF",
   "primary_symbol": "ITB",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001100663"
@@ -48,20 +48,28 @@
   "schema_version": "1.0.0",
   "sector_weights": [
     {
-      "sector": "Industrials",
-      "weight": 0.675301
-    },
-    {
       "sector": "Consumer Discretionary",
-      "weight": 0.186936
+      "weight": 0.66723
     },
     {
-      "sector": "Unknown",
-      "weight": 0.072953
+      "sector": "Industrials",
+      "weight": 0.170327
+    },
+    {
+      "sector": "Real Estate",
+      "weight": 0.07937
     },
     {
       "sector": "Materials",
-      "weight": 0.064811
+      "weight": 0.076168
+    },
+    {
+      "sector": "Unknown",
+      "weight": 0.004953
+    },
+    {
+      "sector": "Information Technology",
+      "weight": 0.001951
     }
   ],
   "top_holdings": [
@@ -69,61 +77,61 @@
       "cusip": "23331A109",
       "isin": "US23331A1097",
       "name": "D.R. HORTON, INC.",
-      "weight": 0.149473
+      "weight": 0.17711
     },
     {
       "cusip": "745867101",
       "isin": "US7458671010",
       "name": "PULTEGROUP, INC.",
-      "weight": 0.090946
+      "weight": 0.110798
     },
     {
       "cusip": "526057104",
       "isin": "US5260571048",
       "name": "LENNAR CORPORATION",
-      "weight": 0.067777
+      "weight": 0.08042
     },
     {
       "cusip": "62944T105",
       "isin": "US62944T1051",
       "name": "NVR, Inc.",
-      "weight": 0.063993
+      "weight": 0.079319
     },
     {
       "cusip": "889478103",
       "isin": "US8894781033",
       "name": "TOLL BROTHERS, INC.",
-      "weight": 0.047821
-    },
-    {
-      "cusip": "066922519",
-      "isin": "US0669225197",
-      "name": "BlackRock Funds III: BlackRock Cash Funds: Institutional; SL Agency Shares",
-      "weight": 0.047389
+      "weight": 0.045914
     },
     {
       "cusip": "824348106",
       "isin": "US8243481061",
       "name": "THE SHERWIN-WILLIAMS COMPANY",
-      "weight": 0.043122
-    },
-    {
-      "cusip": "437076102",
-      "isin": "US4370761029",
-      "name": "THE HOME DEPOT, INC.",
-      "weight": 0.042098
+      "weight": 0.045098
     },
     {
       "cusip": "548661107",
       "isin": "US5486611073",
       "name": "LOWE'S COMPANIES, INC.",
-      "weight": 0.038817
+      "weight": 0.041557
     },
     {
-      "cusip": "89055F103",
-      "isin": "US89055F1030",
-      "name": "TOPBUILD CORP.",
-      "weight": 0.034301
+      "cusip": "437076102",
+      "isin": "US4370761029",
+      "name": "THE HOME DEPOT, INC.",
+      "weight": 0.04102
+    },
+    {
+      "cusip": "574599106",
+      "isin": "US5745991068",
+      "name": "MASCO CORPORATION",
+      "weight": 0.030184
+    },
+    {
+      "cusip": "526107107",
+      "isin": "US5261071071",
+      "name": "LENNOX INTERNATIONAL INC.",
+      "weight": 0.025361
     }
   ]
 }

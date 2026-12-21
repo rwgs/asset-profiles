@@ -7,8 +7,8 @@
     "figi": "BBG000BNDGF0",
     "isin": "NL0009538784"
   },
-  "industry": "Semiconductors & Semiconductor Equipment",
-  "industry_group": "Semiconductors & Semiconductor Equipment",
+  "industry": "Semiconductors & Chip Equipment",
+  "industry_group": "Semiconductors",
   "isin": "NL0009538784",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,11 @@
       "currency": "USD",
       "exchange_mic": "XNAS",
       "symbol": "NXPI"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0EDE.L"
     },
     {
       "currency": "BRL",
@@ -73,6 +78,8 @@
       "symbol": "VNX.SG"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "VNX.TI"
     }
   ],
@@ -80,7 +87,7 @@
   "name": "NXP Semiconductors NV",
   "primary_symbol": "NXPI",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

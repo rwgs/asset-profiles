@@ -7,8 +7,8 @@
     "figi": "BBG000CH7YK4",
     "isin": "CA32076V1031"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "CA32076V1031",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,11 @@
       "currency": "USD",
       "exchange_mic": "XNYS",
       "symbol": "AG"
+    },
+    {
+      "currency": "CAD",
+      "exchange_mic": "XTSE",
+      "symbol": "AG.TO"
     },
     {
       "currency": "EUR",
@@ -56,18 +61,13 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "FMV.SG"
-    },
-    {
-      "currency": "CAD",
-      "exchange_mic": "XTSE",
-      "symbol": "FR.TO"
     }
   ],
-  "market_cap_band": "Large Cap",
+  "market_cap_band": "Mid Cap",
   "name": "First Majestic Silver Corp.",
   "primary_symbol": "AG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

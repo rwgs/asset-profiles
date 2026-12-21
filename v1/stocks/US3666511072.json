@@ -8,7 +8,7 @@
     "isin": "US3666511072"
   },
   "industry": "IT Services",
-  "industry_group": "Software & Services",
+  "industry_group": "Software & IT Services",
   "isin": "US3666511072",
   "kind": "stock",
   "listings": [
@@ -34,6 +34,11 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "GGRA.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "GGRA.F"
     },
@@ -41,13 +46,18 @@
       "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "GGRA.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "GGRA.SG"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "Gartner, Inc.",
   "primary_symbol": "IT",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

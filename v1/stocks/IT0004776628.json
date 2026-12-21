@@ -2,10 +2,12 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG00BR8N1F4",
+    "figi": "BBG00BR8N1H2",
     "isin": "IT0004776628"
   },
   "industry": "Banks",
-  "industry_group": "Banks",
+  "industry_group": "Banking",
   "isin": "IT0004776628",
   "kind": "stock",
   "listings": [
@@ -23,11 +25,6 @@
       "currency": "EUR",
       "exchange_mic": "XWBO",
       "symbol": "BMED.VI"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "BNCDY"
     },
     {
       "currency": "USD",
@@ -55,17 +52,17 @@
       "symbol": "ME1.SG"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Large Cap",
   "name": "Banca Mediolanum SpA",
   "primary_symbol": "0RDO.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "BANCA MEDIOLANUM SPA is an Italian bank focused on providing financial planning and wealth management services. The bank offers a range of products and services, including investment advice, insurance, and banking products, through a network of financial advisors. BANCA MEDIOLANUM SPA is headquartered in Basiglio, Italy.",
+  "summary": "Banca Mediolanum SpA is an Italian bank focused on providing financial planning and wealth management services. The bank offers a range of products and services, including investment advice, insurance, and banking products, through a network of financial advisors. BANCA MEDIOLANUM SPA is headquartered in Basiglio, Italy.",
   "website": "http://www.bancamediolanum.it"
 }

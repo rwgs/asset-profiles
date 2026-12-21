@@ -2,21 +2,16 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
-    "composite_figi": "BBG000QTSD26",
+    "composite_figi": "BBG001DFRGF8",
     "cusip": "516557105",
-    "figi": "BBG000QTSD26",
+    "figi": "BBG001DFRGF8",
     "isin": "US5165571051"
   },
   "industry": "Chemicals",
-  "industry_group": "Materials",
+  "industry_group": "Basic Materials",
   "isin": "US5165571051",
   "kind": "stock",
   "listings": [
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "LNXSF"
-    },
     {
       "currency": "USD",
       "exchange_mic": "OTCM",
@@ -26,31 +21,13 @@
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "LX9B.F"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XETR",
-      "symbol": "LXS.DE"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "LXS.F"
-    },
-    {
-      "symbol": "LXS.TI"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XWBO",
-      "symbol": "LXS.VI"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Small Cap",
   "name": "LANXESS Aktiengesellschaft",
-  "primary_symbol": "LNXSF",
+  "primary_symbol": "LNXSY",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

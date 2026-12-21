@@ -8,7 +8,7 @@
     "isin": "KYG6525F1028"
   },
   "industry": "Automobiles",
-  "industry_group": "Automobiles & Components",
+  "industry_group": "Automotive",
   "isin": "KYG6525F1028",
   "kind": "stock",
   "listings": [
@@ -18,9 +18,18 @@
       "symbol": "NIO"
     },
     {
+      "currency": "HKD",
+      "exchange_mic": "XHKG",
+      "symbol": "9866.HK"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "I43385.TI"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "JYRNB8.TI"
     },
     {
@@ -59,16 +68,21 @@
       "symbol": "N3IA.SG"
     },
     {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "NIOIF"
+    },
+    {
       "currency": "MXN",
       "exchange_mic": "XMEX",
       "symbol": "NION.MX"
     }
   ],
-  "market_cap_band": "Large Cap",
+  "market_cap_band": "Mid Cap",
   "name": "NIO Inc.",
   "primary_symbol": "NIO",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

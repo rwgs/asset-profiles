@@ -1,13 +1,13 @@
 {
-  "country": "Spain",
-  "country_code": "ES",
+  "country": "Germany",
+  "country_code": "DE",
   "identifiers": {
     "composite_figi": "BBG000QQTZ40",
     "figi": "BBG000QQV1L3",
     "isin": "DE000A0DNAY5"
   },
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "industry": "Hospitality & Leisure",
+  "industry_group": "Leisure & Consumer Services",
   "isin": "DE000A0DNAY5",
   "kind": "stock",
   "listings": [
@@ -33,6 +33,11 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "ACX.HM"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "ACX.MU"
     },
@@ -47,17 +52,17 @@
       "symbol": "BAH.VI"
     }
   ],
-  "market_cap_band": "Small Cap",
+  "market_cap_band": "Nano Cap",
   "name": "bet-at-home.com AG",
   "primary_symbol": "ACX.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "bet-at-home.com AG is an online gambling company that offers sports betting, casino games, poker, and virtual games through its website and mobile platforms, headquartered in Düsseldorf, Germany",
+  "summary": "bet-at-home.com AG is an online gambling company that offers sports betting, casino games, poker, and virtual games through its website and mobile platforms, headquartered in Düsseldorf, Germany.",
   "website": "http://www.bet-at-home.ag"
 }

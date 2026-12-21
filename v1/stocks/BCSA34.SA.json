@@ -1,7 +1,12 @@
 {
   "country": "Spain",
   "country_code": "ES",
-  "industry_group": "Banks",
+  "identifiers": {
+    "composite_figi": "BBG00Q8J08Z6",
+    "figi": "BBG00Q8J0902"
+  },
+  "industry": "Banks",
+  "industry_group": "Banking",
   "kind": "stock",
   "listings": [
     {
@@ -10,10 +15,10 @@
       "symbol": "BCSA34.SA"
     }
   ],
-  "name": "SANTANDER   DRN",
+  "name": "SANTANDER DRN",
   "primary_symbol": "BCSA34.SA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -1,8 +1,12 @@
 {
   "country": "United States",
   "country_code": "US",
-  "industry": "Textiles, Apparel & Luxury Goods",
-  "industry_group": "Consumer Durables & Apparel",
+  "identifiers": {
+    "composite_figi": "BBG000BBX0Q7",
+    "figi": "BBG000BBX1J3"
+  },
+  "industry": "Apparel & Luxury Goods",
+  "industry_group": "Consumer Goods & Apparel",
   "kind": "stock",
   "listings": [
     {
@@ -15,7 +19,7 @@
   "name": "Skechers U.S.A., Inc.",
   "primary_symbol": "SKAA.F",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

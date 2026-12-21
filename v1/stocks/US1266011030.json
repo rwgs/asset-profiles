@@ -2,26 +2,37 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG000QKMYH9",
-    "figi": "BBG000QKMYZ9",
+    "composite_figi": "BBG000DVVTH0",
+    "cusip": "126601103",
+    "figi": "BBG000DVVTH0",
     "isin": "US1266011030"
   },
   "industry": "Machinery",
-  "industry_group": "Capital Goods",
+  "industry_group": "Industrial Goods",
   "isin": "US1266011030",
   "kind": "stock",
   "listings": [
     {
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "CVV"
+    },
+    {
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "0V3.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "0V3.SG"
     }
   ],
   "market_cap_band": "Nano Cap",
   "name": "CVD Equipment Corporation",
-  "primary_symbol": "0V3.F",
+  "primary_symbol": "CVV",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

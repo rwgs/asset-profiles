@@ -2,9 +2,12 @@
   "country": "France",
   "country_code": "FR",
   "identifiers": {
+    "composite_figi": "BBG008H8VLQ7",
+    "figi": "BBG008H8VLS5",
     "isin": "FR0010417345"
   },
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry": "Biotechnology",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "FR0010417345",
   "kind": "stock",
   "listings": [
@@ -20,8 +23,23 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "DBV.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "DBV.F"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "DBV.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XPAR",
+      "symbol": "DBV.PA"
     },
     {
       "currency": "EUR",
@@ -33,12 +51,13 @@
   "name": "DBV Technologies SA",
   "primary_symbol": "0QAJ.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Health Care",
-  "summary": "DBV TECHNOLOGIES SA is a French biopharmaceutical company focused on developing and commercializing innovative immunotherapies for food allergies and other immunological diseases. The company is developing Viaskin, a novel epicutaneous immunotherapy (EPIT) platform. Its headquarters are located in Montrouge, France."
+  "summary": "DBV Technologies SA is a French biopharmaceutical company focused on developing and commercializing innovative immunotherapies for food allergies and other immunological diseases. The company is developing Viaskin, a novel epicutaneous immunotherapy (EPIT) platform. Its headquarters are located in Montrouge, France.",
+  "website": "http://www.dbv-technologies.com"
 }

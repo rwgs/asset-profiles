@@ -2,9 +2,12 @@
   "country": "France",
   "country_code": "FR",
   "identifiers": {
+    "composite_figi": "BBG008H2F869",
+    "figi": "BBG008H2F887",
     "isin": "FR0011726835"
   },
-  "industry_group": "Transportation",
+  "industry": "Oilfield Services & Equipment",
+  "industry_group": "Energy Production & Services",
   "isin": "FR0011726835",
   "kind": "stock",
   "listings": [
@@ -15,19 +18,51 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "9TG.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "9TG.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "9TG.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "9TG.MU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "9TG.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XPAR",
+      "symbol": "GTT.PA"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "GZPZF"
     }
   ],
+  "market_cap_band": "Mid Cap",
   "name": "Gaztransport & Technigaz SA",
   "primary_symbol": "0QT5.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Industrials",
-  "summary": "Gaztransport et Technigaz SA (GTT) is a French engineering company specializing in membrane containment systems for the maritime transportation and storage of liquefied natural gas (LNG). The company designs and licenses its technologies for use in LNG carriers, onshore storage tanks, and other related applications. GTT is headquartered in Saint-Rémy-lès-Chevreuse, France."
+  "sector": "Energy",
+  "summary": "Gaztransport et Technigaz SA (GTT) is a French engineering company specializing in membrane containment systems for the maritime transportation and storage of liquefied natural gas (LNG). The company designs and licenses its technologies for use in LNG carriers, onshore storage tanks, and other related applications. GTT is headquartered in Saint-Rémy-lès-Chevreuse, France.",
+  "website": "http://www.gtt.fr"
 }

@@ -3,14 +3,19 @@
   "country_code": "CA",
   "identifiers": {
     "composite_figi": "BBG01FYN8NX2",
-    "cusip": "73933V100",
     "figi": "BBG01FYN8NX2",
     "isin": "CA73933V1004"
   },
-  "industry_group": "Energy",
+  "industry": "Power Producers & Renewables",
+  "industry_group": "Utilities",
   "isin": "CA73933V1004",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "PBK"
+    },
     {
       "currency": "USD",
       "exchange_mic": "XNAS",
@@ -19,14 +24,15 @@
   ],
   "market_cap_band": "Nano Cap",
   "name": "PowerBank Corporation",
-  "primary_symbol": "SUUN",
+  "primary_symbol": "PBK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Energy",
-  "summary": "SolarBank Corporation is a renewable energy company focused on developing and acquiring solar power projects. The company aims to provide clean energy solutions. Its headquarters are located in Toronto, Ontario, Canada."
+  "sector": "Utilities",
+  "summary": "PowerBank Corporation focuses on developing and managing solar energy generation facilities. Its operations extend throughout the province of Ontario in Canada and New York state in the United States. The company's activities encompass the entire process, from securing necessary permits and engineering designs to constructing various types of solar projects: these include on-site, behind-the-meter (BTM) installations for power generation, as well as grid-tied community solar farms and extensive utility-scale solar arrays. Founded by Richard Lü on September 23, 2013, the firm maintains its headquarters in Toronto, Canada.",
+  "website": "https://www.powerbankcorp.com"
 }

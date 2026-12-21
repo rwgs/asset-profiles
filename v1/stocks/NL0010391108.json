@@ -2,11 +2,12 @@
   "country": "Netherlands",
   "country_code": "NL",
   "identifiers": {
-    "composite_figi": "BBG004HKJY94",
+    "composite_figi": "BBG00WBMPP23",
+    "figi": "BBG00WBMPP69",
     "isin": "NL0010391108"
   },
-  "industry": "Technology Hardware, Storage & Peripherals",
-  "industry_group": "Energy",
+  "industry": "Power Producers & Renewables",
+  "industry_group": "Utilities",
   "isin": "NL0010391108",
   "kind": "stock",
   "listings": [
@@ -22,6 +23,11 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "P7V.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "P7V.F"
     },
@@ -34,19 +40,24 @@
       "currency": "CZK",
       "exchange_mic": "XPRA",
       "symbol": "PEN.PR"
+    },
+    {
+      "currency": "PLN",
+      "exchange_mic": "XWAR",
+      "symbol": "PEN.WA"
     }
   ],
   "market_cap_band": "Micro Cap",
   "name": "Photon Energy NV",
   "primary_symbol": "NL0010391108.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Energy",
+  "sector": "Utilities",
   "summary": "Photon Energy N.V. is a global solar energy solutions and services company. The company develops, builds, and operates solar power plants and provides operations and maintenance services. Photon Energy is headquartered in Amsterdam, Netherlands.",
   "website": "http://www.photonenergy.com"
 }

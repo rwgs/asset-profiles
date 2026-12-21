@@ -7,8 +7,8 @@
     "figi": "BBG000CC8YY9",
     "isin": "US9892071054"
   },
-  "industry": "Communications Equipment",
-  "industry_group": "Technology Hardware & Equipment",
+  "industry": "Networking & Communications Equipment",
+  "industry_group": "Hardware & Electronics",
   "isin": "US9892071054",
   "kind": "stock",
   "listings": [
@@ -29,13 +29,28 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "ZT1A.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XETR",
       "symbol": "ZT1A.DE"
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "ZT1A.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "ZT1A.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "ZT1A.MU"
     },
     {
       "currency": "EUR",
@@ -47,7 +62,7 @@
   "name": "Zebra Technologies Corporation Class A",
   "primary_symbol": "ZBRA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

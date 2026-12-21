@@ -6,7 +6,7 @@
     "isin": "IT0003153415"
   },
   "industry": "Gas Utilities",
-  "industry_group": "Energy",
+  "industry_group": "Utilities",
   "isin": "IT0003153415",
   "kind": "stock",
   "listings": [
@@ -17,21 +17,71 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "SNM.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "SNM.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "SNM.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "SNM.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAN",
+      "symbol": "SNM.HA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "SNM.HM"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "SNM.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "SNM.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "SNMRF"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMIL",
       "symbol": "SRG.MI"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XWBO",
+      "symbol": "SRG.VI"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "Snam S.p.A.",
   "primary_symbol": "IT0003153415.SW",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Energy",
+  "sector": "Utilities",
   "summary": "Snam S.p.A. is an Italian natural gas infrastructure company. The company operates natural gas transmission, storage, and regasification facilities. Snam is headquartered in San Donato Milanese, Italy.",
   "website": "http://www.snam.it"
 }

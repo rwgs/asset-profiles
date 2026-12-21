@@ -2,8 +2,11 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
-    "cusip": "84790A105"
+    "composite_figi": "BBG000BXRYC7",
+    "figi": "BBG000BXS0S3"
   },
+  "industry": "Real Estate Development & Services",
+  "industry_group": "Real Estate Development & Services",
   "kind": "stock",
   "listings": [
     {
@@ -16,10 +19,12 @@
   "name": "SEDLMAYR GRD+IMMOB.ON",
   "primary_symbol": "SPB.MU",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "sector": "Real Estate",
+  "website": "http://www.sedlmayr-ag.de"
 }

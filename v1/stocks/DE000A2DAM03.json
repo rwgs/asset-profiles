@@ -2,10 +2,12 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
+    "composite_figi": "BBG00JQ4LKC0",
+    "figi": "BBG00JQ4LKF7",
     "isin": "DE000A2DAM03"
   },
   "industry": "Machinery",
-  "industry_group": "Capital Goods",
+  "industry_group": "Industrial Goods",
   "isin": "DE000A2DAM03",
   "kind": "stock",
   "listings": [
@@ -55,6 +57,8 @@
       "symbol": "AAG.SG"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "AAG.TI"
     },
     {
@@ -67,7 +71,7 @@
   "name": "Aumann AG",
   "primary_symbol": "0RO8.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

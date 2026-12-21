@@ -6,8 +6,8 @@
     "figi": "BBG000BGVWB4",
     "isin": "JP3271400008"
   },
-  "industry": "Consumer Finance",
-  "industry_group": "Diversified Financials",
+  "industry": "Consumer Lending",
+  "industry_group": "Investing, Lending & Payments",
   "isin": "JP3271400008",
   "kind": "stock",
   "listings": [
@@ -15,6 +15,11 @@
       "currency": "JPY",
       "exchange_mic": "XJPX",
       "symbol": "8253.T"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "CSASF"
     },
     {
       "currency": "EUR",
@@ -32,11 +37,11 @@
       "symbol": "QC9.MU"
     }
   ],
-  "market_cap_band": "Small Cap",
+  "market_cap_band": "Mid Cap",
   "name": "Credit Saison Co., Ltd.",
   "primary_symbol": "8253.T",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

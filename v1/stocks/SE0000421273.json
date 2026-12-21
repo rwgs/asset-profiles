@@ -2,28 +2,47 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
-    "composite_figi": "BBG000CVKRD1",
+    "composite_figi": "BBG00JHVVBJ2",
+    "figi": "BBG00SY7YS88",
     "isin": "SE0000421273"
   },
-  "industry_group": "Software & Services",
+  "industry": "IT Services",
+  "industry_group": "Software & IT Services",
   "isin": "SE0000421273",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "SEK",
+      "exchange_mic": "XLON",
+      "symbol": "0GNK.IL"
+    },
+    {
+      "currency": "SEK",
+      "exchange_mic": "XSTO",
+      "symbol": "KNOW.ST"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "KOW.SG"
+    },
     {
       "currency": "SEK",
       "exchange_mic": "XSWX",
       "symbol": "SE0000421273.SW"
     }
   ],
-  "name": "KNOW IT AB",
-  "primary_symbol": "SE0000421273.SW",
+  "market_cap_band": "Micro Cap",
+  "name": "KNOWIT AB (PUBL) KNOW IT ORD SH",
+  "primary_symbol": "0GNK.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Information Technology",
-  "summary": "KNOW IT AB is an IT consulting company that provides services in areas such as system development, IT infrastructure, and digital transformation. They work with clients across various industries to improve their IT capabilities. Know IT is headquartered in Stockholm, Sweden."
+  "summary": "Knowit AB (publ) is a Swedish IT consulting company. The company provides services in IT strategy, digitalization, and application development. Knowit is headquartered in Stockholm, Sweden.",
+  "website": "http://www.knowit.se"
 }

@@ -1,8 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry": "Household Products",
-  "industry_group": "Household & Personal Products",
+  "identifiers": {
+    "composite_figi": "BBG00JM87LB0",
+    "figi": "BBG00JM87LC9"
+  },
+  "industry": "Food Products",
+  "industry_group": "Food, Drinks & Tobacco",
   "kind": "stock",
   "listings": [
     {
@@ -11,11 +15,11 @@
       "symbol": "SUN-R.BK"
     }
   ],
-  "market_cap_band": "Micro Cap",
+  "market_cap_band": "Nano Cap",
   "name": "Sunsweet Public Company Limited",
   "primary_symbol": "SUN-R.BK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

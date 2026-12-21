@@ -3,36 +3,41 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.999965
+      "weight": 0.998092
     },
     {
       "asset_class": "Cash",
-      "weight": 3.5e-05
+      "weight": 0.001908
     }
   ],
-  "aum_usd": 77435569643.22,
-  "category": "Technology",
+  "aum_usd": 75043336017.25,
+  "category": "Developed Markets",
   "category_group": "Information Technology",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 0.820888
+      "weight": 0.788684
     },
     {
       "country": "Taiwan, Province of China",
       "country_code": "TW",
-      "weight": 0.092936
+      "weight": 0.092307
     },
     {
       "country": "Netherlands",
       "country_code": "NL",
-      "weight": 0.074515
+      "weight": 0.06386
+    },
+    {
+      "country": "Korea, Republic of",
+      "country_code": "KR",
+      "weight": 0.0439
     },
     {
       "country": "United Kingdom",
       "country_code": "GB",
-      "weight": 0.011661
+      "weight": 0.01125
     }
   ],
   "holdings_count": 26,
@@ -51,7 +56,7 @@
   "name": "VanEck Semiconductor ETF",
   "primary_symbol": "SMH",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000868368"
@@ -60,11 +65,11 @@
   "sector_weights": [
     {
       "sector": "Information Technology",
-      "weight": 0.718408
+      "weight": 0.998092
     },
     {
       "sector": "Unknown",
-      "weight": 0.281592
+      "weight": 0.001908
     }
   ],
   "top_holdings": [
@@ -72,60 +77,60 @@
       "cusip": "67066G104",
       "isin": "US67066G1040",
       "name": "NVIDIA Corp",
-      "weight": 0.174948
+      "weight": 0.19323
     },
     {
       "cusip": "874039100",
       "isin": "US8740391003",
       "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.092606
-    },
-    {
-      "cusip": "038222105",
-      "isin": "US0382221051",
-      "name": "Applied Materials Inc",
-      "weight": 0.05722
-    },
-    {
-      "cusip": "595112103",
-      "isin": "US5951121038",
-      "name": "Micron Technology Inc",
-      "weight": 0.056564
+      "weight": 0.092228
     },
     {
       "cusip": "007903107",
       "isin": "US0079031078",
       "name": "Advanced Micro Devices Inc",
-      "weight": 0.05612
-    },
-    {
-      "cusip": "482480100",
-      "isin": "US4824801009",
-      "name": "KLA Corp",
-      "weight": 0.055569
-    },
-    {
-      "cusip": "512807306",
-      "isin": "US5128073062",
-      "name": "Lam Research Corp",
-      "weight": 0.052967
+      "weight": 0.055543
     },
     {
       "cusip": "11135F101",
       "isin": "US11135F1012",
       "name": "Broadcom Inc",
-      "weight": 0.052642
+      "weight": 0.051844
+    },
+    {
+      "cusip": "595112103",
+      "isin": "US5951121038",
+      "name": "Micron Technology Inc",
+      "weight": 0.04903
     },
     {
       "cusip": "458140100",
       "isin": "US4581401001",
       "name": "Intel Corp",
-      "weight": 0.05131
+      "weight": 0.048076
+    },
+    {
+      "cusip": "038222105",
+      "isin": "US0382221051",
+      "name": "Applied Materials Inc",
+      "weight": 0.046335
+    },
+    {
+      "cusip": "882508104",
+      "isin": "US8825081040",
+      "name": "Texas Instruments Inc",
+      "weight": 0.045486
+    },
+    {
+      "cusip": "482480100",
+      "isin": "US4824801009",
+      "name": "KLA Corp",
+      "weight": 0.045273
     },
     {
       "isin": "USN070592100",
       "name": "ASML Holding NV",
-      "weight": 0.050257
+      "weight": 0.044602
     }
   ]
 }

@@ -7,8 +7,8 @@
     "figi": "BBG000NSF0Z7",
     "isin": "US74251V1026"
   },
-  "industry": "Insurance",
-  "industry_group": "Insurance",
+  "industry": "Capital Markets",
+  "industry_group": "Investing, Lending & Payments",
   "isin": "US74251V1026",
   "kind": "stock",
   "listings": [
@@ -18,19 +18,39 @@
       "symbol": "PFG"
     },
     {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0KO5.L"
+    },
+    {
       "currency": "BRL",
       "exchange_mic": "BVMF",
       "symbol": "P1FG34.SA"
     },
     {
-      "currency": "AUD",
-      "exchange_mic": "XASX",
-      "symbol": "PFG.AX"
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "PG4.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "PG4.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "PG4.DU"
     },
     {
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "PG4.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "PG4.MU"
     },
     {
       "currency": "EUR",
@@ -42,7 +62,7 @@
   "name": "Principal Financial Group, Inc.",
   "primary_symbol": "PFG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -2,21 +2,16 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
-    "composite_figi": "BBG000BZQRH3",
+    "composite_figi": "BBG000PK4PR8",
     "cusip": "07724U103",
-    "figi": "BBG000BZQRH3",
+    "figi": "BBG000PK4PR8",
     "isin": "US07724U1034"
   },
-  "industry": "Household Products",
-  "industry_group": "Household & Personal Products",
+  "industry": "Personal Care",
+  "industry_group": "Household & Personal Care",
   "isin": "US07724U1034",
   "kind": "stock",
   "listings": [
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "BDRFF"
-    },
     {
       "currency": "USD",
       "exchange_mic": "OTCM",
@@ -24,40 +19,20 @@
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XETR",
-      "symbol": "BEI.DE"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "BEI.F"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XMIL",
-      "symbol": "BEI.MI"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XWBO",
-      "symbol": "BEI.VI"
-    },
-    {
-      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "BEIA.F"
     },
     {
-      "currency": "MXN",
-      "exchange_mic": "XMEX",
-      "symbol": "BEIN.MX"
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "BEIA.SG"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "Beiersdorf Aktiengesellschaft",
-  "primary_symbol": "BDRFF",
+  "primary_symbol": "BDRFY",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

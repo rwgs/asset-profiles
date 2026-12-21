@@ -5,7 +5,7 @@
     "isin": "DK0010181759"
   },
   "industry": "Beverages",
-  "industry_group": "Food, Beverage & Tobacco",
+  "industry_group": "Food, Drinks & Tobacco",
   "isin": "DK0010181759",
   "kind": "stock",
   "listings": [
@@ -22,17 +22,7 @@
     {
       "currency": "USD",
       "exchange_mic": "OTCM",
-      "symbol": "CABGY"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
       "symbol": "CABJF"
-    },
-    {
-      "currency": "DKK",
-      "exchange_mic": "XCSE",
-      "symbol": "CARL-A.CO"
     },
     {
       "currency": "DKK",
@@ -51,13 +41,13 @@
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "CBGA.F"
+      "exchange_mic": "XBER",
+      "symbol": "CBGB.BE"
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XBER",
-      "symbol": "CBGB.BE"
+      "exchange_mic": "XETR",
+      "symbol": "CBGB.DE"
     },
     {
       "currency": "EUR",
@@ -73,13 +63,18 @@
       "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "CBGB.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "CBGB.SG"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "Carlsberg A/S",
   "primary_symbol": "0AI3.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

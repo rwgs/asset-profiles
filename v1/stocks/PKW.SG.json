@@ -1,7 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry_group": "Materials",
+  "identifiers": {
+    "composite_figi": "BBG000KC7GX1",
+    "figi": "BBG000KC7KR9"
+  },
+  "industry": "Chemicals",
+  "industry_group": "Basic Materials",
   "kind": "stock",
   "listings": [
     {
@@ -10,15 +15,17 @@
       "symbol": "PKW.SG"
     }
   ],
-  "name": "Polyplex (Thailand) PCL Reg. Sh",
+  "market_cap_band": "Small Cap",
+  "name": "Polyplex (Thailand) Public Company Limited",
   "primary_symbol": "PKW.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Materials",
-  "summary": "Polyplex (Thailand) Public Company Limited is a manufacturer of polyester films (PET) used for packaging, industrial, and other applications. The company, headquartered in Thailand, exports its products globally. They produce a wide range of PET films, including thin, thick, and specialty films."
+  "summary": "Polyplex (Thailand) Public Company Limited is a manufacturer of polyester films (PET) used for packaging, industrial, and other applications. The company, headquartered in Thailand, exports its products globally. They produce a wide range of PET films, including thin, thick, and specialty films.",
+  "website": "http://www.polyplexthailand.com"
 }

@@ -5,8 +5,8 @@
     "cusip": "889905204",
     "isin": "US8899052042"
   },
-  "industry": "Transportation Infrastructure",
-  "industry_group": "Transportation",
+  "industry": "Commercial Services",
+  "industry_group": "Business Services",
   "isin": "US8899052042",
   "kind": "stock",
   "listings": [
@@ -17,11 +17,6 @@
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XBER",
-      "symbol": "TMR.BE"
-    },
-    {
-      "currency": "EUR",
       "exchange_mic": "XDUS",
       "symbol": "TMR.DU"
     },
@@ -29,11 +24,6 @@
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "TMR.F"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XHAN",
-      "symbol": "TMR.HA"
     },
     {
       "currency": "EUR",
@@ -51,26 +41,36 @@
       "symbol": "TMR.SG"
     },
     {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "TMRAF"
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "TMR0.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "TMR0.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "TMR0.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "TMR0.SG"
     },
     {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "TMRAY"
-    },
-    {
-      "currency": "NOK",
-      "exchange_mic": "XOSL",
-      "symbol": "TOM.OL"
     }
   ],
   "market_cap_band": "Mid Cap",
   "name": "Tomra Systems ASA",
   "primary_symbol": "0KV7.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

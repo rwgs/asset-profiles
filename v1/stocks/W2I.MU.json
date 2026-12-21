@@ -1,8 +1,12 @@
 {
   "country": "Latvia",
   "country_code": "LV",
-  "industry": "Household Products",
-  "industry_group": "Household & Personal Products",
+  "identifiers": {
+    "composite_figi": "BBG001BGWF28",
+    "figi": "BBG001BGWF73"
+  },
+  "industry": "Food Products",
+  "industry_group": "Food, Drinks & Tobacco",
   "kind": "stock",
   "listings": [
     {
@@ -15,7 +19,7 @@
   "name": "AS Siguldas Ciltslietu Un Maksligas Apseklosanas Stacija",
   "primary_symbol": "W2I.MU",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

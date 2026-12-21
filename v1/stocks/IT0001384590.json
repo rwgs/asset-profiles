@@ -2,10 +2,12 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG00JHVVLZ2",
+    "figi": "BBG00JHVVM08",
     "isin": "IT0001384590"
   },
-  "industry": "Textiles, Apparel & Luxury Goods",
-  "industry_group": "Consumer Durables & Apparel",
+  "industry": "Apparel & Luxury Goods",
+  "industry_group": "Consumer Goods & Apparel",
   "isin": "IT0001384590",
   "kind": "stock",
   "listings": [
@@ -31,15 +33,20 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "3A1.SG"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMIL",
       "symbol": "AEF.MI"
     }
   ],
-  "market_cap_band": "Micro Cap",
+  "market_cap_band": "Nano Cap",
   "name": "Aeffe S.p.A.",
   "primary_symbol": "0GY8.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

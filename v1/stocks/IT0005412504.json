@@ -2,13 +2,20 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG00Z9245X6",
+    "figi": "BBG00Z9245Z4",
     "isin": "IT0005412504"
   },
   "industry": "Software",
-  "industry_group": "Software & Services",
+  "industry_group": "Software & IT Services",
   "isin": "IT0005412504",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "68H.F"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XMIL",
@@ -17,9 +24,9 @@
   ],
   "market_cap_band": "Micro Cap",
   "name": "Cy4gate S.p.A.",
-  "primary_symbol": "CY4.MI",
+  "primary_symbol": "68H.F",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

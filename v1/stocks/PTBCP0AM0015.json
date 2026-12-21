@@ -2,15 +2,20 @@
   "country": "Portugal",
   "country_code": "PT",
   "identifiers": {
-    "composite_figi": "BBG000CYXPX3",
-    "figi": "BBG000CYXQY0",
+    "composite_figi": "BBG000QBLXL7",
+    "figi": "BBG000QBLYL5",
     "isin": "PTBCP0AM0015"
   },
   "industry": "Banks",
-  "industry_group": "Banks",
+  "industry_group": "Banking",
   "isin": "PTBCP0AM0015",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0RJN.IL"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XLIS",
@@ -18,8 +23,28 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "BCPN.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "BCPN.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "BCPN.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "BCPN.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "BCPN.SG"
     },
     {
       "currency": "USD",
@@ -27,17 +52,17 @@
       "symbol": "BPCGF"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Large Cap",
   "name": "Banco Comercial Portugues, S.A.",
-  "primary_symbol": "BCP.LS",
+  "primary_symbol": "0RJN.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "Banco Comercial Português, S.A., together with its subsidiaries, provides various banking and financial products and services under the Millennium bcp brand. It operates through Retail Banking; Companies, Corporate & Investment Banking; Private Banking; Foreign Business; and Other segments. The company offers a range of financial products and services, including current accounts, payment systems, savings and investment products, and private banking services; and asset management and investment banking services, such as mortgage loans, consumer credit, commercial banking, leasing, factoring and insurance, and others. It also provides venture capital, real-estate management, e-commerce, brokerage, real estate investment fund, consulting, investment fund management, trade finance, and trust, as well as Internet, telephone, and mobile banking services. As of December 31, 2020, the company operated through 1,380 branches, including 478 branches in Portugal and 902 branches internationally. Banco Comercial Português, S.A. was incorporated in 1985 and is based in Porto, Portugal.",
+  "summary": "BANCO COMERCIAL PORTUGUES SA is a Portuguese bank providing a range of financial services to individuals, businesses, and institutions. The bank operates primarily in Portugal and Poland. BANCO COMERCIAL PORTUGUES SA is headquartered in Porto, Portugal.",
   "website": "http://ind.millenniumbcp.pt"
 }

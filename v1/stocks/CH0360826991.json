@@ -2,13 +2,20 @@
   "country": "Switzerland",
   "country_code": "CH",
   "identifiers": {
+    "composite_figi": "BBG00JYV63P2",
+    "figi": "BBG00JYV63Q1",
     "isin": "CH0360826991"
   },
-  "industry": "Electronic Equipment, Instruments & Components",
-  "industry_group": "Technology Hardware & Equipment",
+  "industry": "Electronic Components & Instruments",
+  "industry_group": "Hardware & Electronics",
   "isin": "CH0360826991",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "CHF",
+      "exchange_mic": "XLON",
+      "symbol": "0ROQ.L"
+    },
     {
       "currency": "CHF",
       "exchange_mic": "XSWX",
@@ -17,9 +24,9 @@
   ],
   "market_cap_band": "Mid Cap",
   "name": "Comet Holding AG",
-  "primary_symbol": "COTN.SW",
+  "primary_symbol": "0ROQ.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

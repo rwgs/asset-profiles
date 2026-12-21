@@ -7,8 +7,8 @@
     "figi": "BBG000C30VQ2",
     "isin": "US6098391054"
   },
-  "industry": "Semiconductors & Semiconductor Equipment",
-  "industry_group": "Semiconductors & Semiconductor Equipment",
+  "industry": "Semiconductors & Chip Equipment",
+  "industry_group": "Semiconductors",
   "isin": "US6098391054",
   "kind": "stock",
   "listings": [
@@ -26,6 +26,11 @@
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "NQG.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "NQG.DE"
     },
     {
       "currency": "EUR",
@@ -47,7 +52,7 @@
   "name": "Monolithic Power Systems, Inc.",
   "primary_symbol": "MPWR",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

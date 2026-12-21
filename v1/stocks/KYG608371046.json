@@ -6,8 +6,8 @@
     "figi": "BBG0015NVM80",
     "isin": "KYG608371046"
   },
-  "industry": "Health Care Technology",
-  "industry_group": "Health Care Equipment & Services",
+  "industry": "Medical Devices & Supplies",
+  "industry_group": "Health Care Equipment & Providers",
   "isin": "KYG608371046",
   "kind": "stock",
   "listings": [
@@ -23,15 +23,20 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "MSK.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "MSK.F"
     }
   ],
-  "market_cap_band": "Large Cap",
+  "market_cap_band": "Small Cap",
   "name": "MicroPort Scientific Corporation",
   "primary_symbol": "0853.HK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

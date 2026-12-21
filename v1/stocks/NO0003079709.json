@@ -2,10 +2,12 @@
   "country": "Norway",
   "country_code": "NO",
   "identifiers": {
+    "composite_figi": "BBG00JHVTGG7",
+    "figi": "BBG00JHVTGH6",
     "isin": "NO0003079709"
   },
-  "industry": "Electrical Equipment",
-  "industry_group": "Technology Hardware & Equipment",
+  "industry": "Electronic Components & Instruments",
+  "industry_group": "Hardware & Electronics",
   "isin": "NO0003079709",
   "kind": "stock",
   "listings": [
@@ -20,11 +22,6 @@
       "symbol": "KIT.OL"
     },
     {
-      "currency": "NOK",
-      "exchange_mic": "XOSL",
-      "symbol": "KITO.OL"
-    },
-    {
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "KP5.BE"
@@ -35,11 +32,11 @@
       "symbol": "KP5.F"
     }
   ],
-  "market_cap_band": "Small Cap",
+  "market_cap_band": "Mid Cap",
   "name": "Kitron ASA",
   "primary_symbol": "0F0J.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

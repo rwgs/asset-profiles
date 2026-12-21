@@ -2,11 +2,13 @@
   "country": "Canada",
   "country_code": "CA",
   "identifiers": {
+    "composite_figi": "BBG00M1CK466",
     "cusip": "55026L305",
+    "figi": "BBG00M1CK466",
     "isin": "CA55026L3056"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "CA55026L3056",
   "kind": "stock",
   "listings": [
@@ -14,21 +16,6 @@
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "LMGDF"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XDUS",
-      "symbol": "LUM.DU"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XMUN",
-      "symbol": "LUM.MU"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XSTU",
-      "symbol": "LUM.SG"
     },
     {
       "currency": "CAD",
@@ -65,7 +52,7 @@
   "name": "Lumina Gold Corp.",
   "primary_symbol": "LMGDF",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

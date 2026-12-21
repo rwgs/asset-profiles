@@ -4,8 +4,8 @@
   "identifiers": {
     "isin": "FR0010221234"
   },
-  "industry": "Communications Equipment",
-  "industry_group": "Telecommunication Services",
+  "industry": "Fixed & Integrated Telecom",
+  "industry_group": "Telecommunications",
   "isin": "FR0010221234",
   "kind": "stock",
   "listings": [
@@ -16,8 +16,28 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "E3B.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "E3B.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "E3B.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "E3B.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "E3B.MU"
     },
     {
       "currency": "EUR",
@@ -25,9 +45,9 @@
       "symbol": "E3B.SG"
     },
     {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "ETCMY"
+      "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "ETL.L"
     },
     {
       "currency": "EUR",
@@ -44,13 +64,13 @@
   "name": "Eutelsat Communications",
   "primary_symbol": "0JNI.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Communications",
-  "summary": "Eutelsat Communications SA is a global satellite operator providing video, data, and government services to customers around the world. The company operates a fleet of geostationary satellites covering Europe, the Middle East, Africa, Asia, and the Americas, delivering services to broadcasters, telecom operators, businesses, and public agencies. Eutelsat is headquartered in Paris, France",
+  "summary": "Eutelsat Communications SA is a global satellite operator providing video, data, and government services to customers around the world. The company operates a fleet of geostationary satellites covering Europe, the Middle East, Africa, Asia, and the Americas, delivering services to broadcasters, telecom operators, businesses, and public agencies. Eutelsat is headquartered in Paris, France.",
   "website": "http://www.eutelsat.com"
 }

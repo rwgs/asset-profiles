@@ -1,8 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry": "Air Freight & Logistics",
-  "industry_group": "Transportation",
+  "identifiers": {
+    "composite_figi": "BBG00M6GHJP2",
+    "figi": "BBG00M6GHJQ1"
+  },
+  "industry": "Freight & Logistics",
+  "industry_group": "Transport & Logistics",
   "kind": "stock",
   "listings": [
     {
@@ -11,11 +15,11 @@
       "symbol": "SONIC-R.BK"
     }
   ],
-  "market_cap_band": "Micro Cap",
+  "market_cap_band": "Nano Cap",
   "name": "Sonic Interfreight Public Company Limited",
   "primary_symbol": "SONIC-R.BK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

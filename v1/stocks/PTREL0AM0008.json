@@ -2,6 +2,8 @@
   "country": "Portugal",
   "country_code": "PT",
   "identifiers": {
+    "composite_figi": "BBG00G417535",
+    "figi": "BBG00G417553",
     "isin": "PTREL0AM0008"
   },
   "industry": "Multi-Utilities",
@@ -21,8 +23,23 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "RN4.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "RN4.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "RN4.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "RN4.MU"
     },
     {
       "currency": "EUR",
@@ -30,17 +47,17 @@
       "symbol": "RN4.SG"
     }
   ],
-  "market_cap_band": "Small Cap",
+  "market_cap_band": "Mid Cap",
   "name": "Redes Energeticas Nacionais SA",
   "primary_symbol": "0KBT.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Utilities",
-  "summary": "REN - Redes Energéticas Nacionais, SGPS, S.A. is a Portuguese company that operates the national electricity and natural gas transmission networks. It is responsible for ensuring the reliable and secure transportation of energy throughout Portugal. REN is headquartered in Lisbon, Portugal",
+  "summary": "REN - Redes Energéticas Nacionais, SGPS, S.A. is a Portuguese company that operates the national electricity and natural gas transmission networks. It is responsible for ensuring the reliable and secure transportation of energy throughout Portugal. REN is headquartered in Lisbon, Portugal.",
   "website": "http://www.ren.pt"
 }

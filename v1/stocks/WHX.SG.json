@@ -1,7 +1,12 @@
 {
   "country": "Lithuania",
   "country_code": "LT",
-  "industry_group": "Retailing",
+  "identifiers": {
+    "composite_figi": "BBG001DQ5M29",
+    "figi": "BBG001DQ5M65"
+  },
+  "industry": "Apparel & Luxury Goods",
+  "industry_group": "Consumer Goods & Apparel",
   "kind": "stock",
   "listings": [
     {
@@ -10,15 +15,17 @@
       "symbol": "WHX.SG"
     }
   ],
-  "name": "Apranga AB Registered Shares EO",
+  "market_cap_band": "Micro Cap",
+  "name": "APB Apranga",
   "primary_symbol": "WHX.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "Apranga APB is a fashion retailer operating a chain of stores in the Baltic states. The company sells clothing, footwear, and accessories from a variety of international brands. Apranga APB is headquartered in Vilnius, Lithuania."
+  "summary": "Apranga APB is a fashion retailer operating a chain of stores in the Baltic states. The company sells clothing, footwear, and accessories from a variety of international brands. Apranga APB is headquartered in Vilnius, Lithuania.",
+  "website": "http://aprangagroup.lt"
 }

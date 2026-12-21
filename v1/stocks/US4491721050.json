@@ -2,15 +2,21 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG00MCDNJ93",
-    "figi": "BBG00MCDNJB0",
+    "composite_figi": "BBG000BDS374",
+    "cusip": "449172105",
+    "figi": "BBG000BDS374",
     "isin": "US4491721050"
   },
   "industry": "Machinery",
-  "industry_group": "Capital Goods",
+  "industry_group": "Industrial Goods",
   "isin": "US4491721050",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "USD",
+      "exchange_mic": "XNYS",
+      "symbol": "HY"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XFRA",
@@ -19,9 +25,9 @@
   ],
   "market_cap_band": "Small Cap",
   "name": "Hyster-Yale Materials Handling, Inc.",
-  "primary_symbol": "HYEA.F",
+  "primary_symbol": "HY",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

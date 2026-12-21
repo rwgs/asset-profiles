@@ -3,53 +3,58 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.987483
+      "weight": 0.965408
     },
     {
       "asset_class": "Cash",
-      "weight": 0.012499
+      "weight": 0.034556
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": 1.8e-05
+      "weight": 3.6e-05
     }
   ],
-  "aum_usd": 48398391208.85,
-  "category": "Technology",
+  "aum_usd": 50117620995.15,
+  "category": "Developed Markets",
   "category_group": "Information Technology",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 0.83883
-    },
-    {
-      "country": "Taiwan, Province of China",
-      "country_code": "TW",
-      "weight": 0.064215
+      "weight": 0.847672
     },
     {
       "country": "Netherlands",
       "country_code": "NL",
-      "weight": 0.061641
+      "weight": 0.046688
+    },
+    {
+      "country": "Taiwan, Province of China",
+      "country_code": "TW",
+      "weight": 0.044173
+    },
+    {
+      "country": "Korea, Republic of",
+      "country_code": "KR",
+      "weight": 0.029558
     },
     {
       "country": "Cayman Islands",
       "country_code": "KY",
-      "weight": 0.019881
-    },
-    {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "weight": 0.007814
+      "weight": 0.015707
     },
     {
       "country": "Israel",
       "country_code": "IL",
-      "weight": 0.007618
+      "weight": 0.011402
+    },
+    {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "weight": 0.0048
     }
   ],
-  "holdings_count": 33,
+  "holdings_count": 34,
   "identifiers": {
     "isin": "US4642875235"
   },
@@ -65,7 +70,7 @@
   "name": "iShares Semiconductor ETF",
   "primary_symbol": "SOXX",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001100663"
@@ -74,73 +79,73 @@
   "sector_weights": [
     {
       "sector": "Information Technology",
-      "weight": 0.784211
+      "weight": 0.965408
     },
     {
       "sector": "Unknown",
-      "weight": 0.215789
+      "weight": 0.034592
     }
   ],
   "top_holdings": [
     {
-      "cusip": "595112103",
-      "isin": "US5951121038",
-      "name": "Micron Technology, Inc.",
-      "weight": 0.08443
+      "cusip": "458140100",
+      "isin": "US4581401001",
+      "name": "Intel Corp.",
+      "weight": 0.09269
     },
     {
       "cusip": "007903107",
       "isin": "US0079031078",
       "name": "Advanced Micro Devices, Inc.",
-      "weight": 0.079942
+      "weight": 0.089683
+    },
+    {
+      "cusip": "595112103",
+      "isin": "US5951121038",
+      "name": "Micron Technology, Inc.",
+      "weight": 0.076664
     },
     {
       "cusip": "67066G104",
       "isin": "US67066G1040",
       "name": "NVIDIA Corp.",
-      "weight": 0.067306
-    },
-    {
-      "cusip": "458140100",
-      "isin": "US4581401001",
-      "name": "Intel Corp.",
-      "weight": 0.062552
+      "weight": 0.071382
     },
     {
       "cusip": "11135F101",
       "isin": "US11135F1012",
       "name": "Broadcom, Inc.",
-      "weight": 0.060051
-    },
-    {
-      "cusip": "038222105",
-      "isin": "US0382221051",
-      "name": "Applied Materials, Inc.",
-      "weight": 0.057048
-    },
-    {
-      "cusip": "482480100",
-      "isin": "US4824801009",
-      "name": "KLA Corp.",
-      "weight": 0.055753
+      "weight": 0.065439
     },
     {
       "cusip": "573874104",
       "isin": "US5738741041",
       "name": "Marvell Technology, Inc.",
-      "weight": 0.051603
+      "weight": 0.04307
+    },
+    {
+      "cusip": "038222105",
+      "isin": "US0382221051",
+      "name": "Applied Materials, Inc.",
+      "weight": 0.038492
+    },
+    {
+      "cusip": "482480100",
+      "isin": "US4824801009",
+      "name": "KLA Corp.",
+      "weight": 0.038334
+    },
+    {
+      "cusip": "032654105",
+      "isin": "US0326541051",
+      "name": "Analog Devices, Inc.",
+      "weight": 0.037797
     },
     {
       "cusip": "512807306",
       "isin": "US5128073062",
       "name": "Lam Research Corp.",
-      "weight": 0.048363
-    },
-    {
-      "cusip": "874039100",
-      "isin": "US8740391003",
-      "name": "Taiwan Semiconductor Manufacturing Co. Ltd.",
-      "weight": 0.04213
+      "weight": 0.037596
     }
   ]
 }

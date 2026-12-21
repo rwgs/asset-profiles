@@ -7,8 +7,8 @@
     "figi": "BBG000C2W4K5",
     "isin": "GB0009223206"
   },
-  "industry": "Health Care Technology",
-  "industry_group": "Health Care Equipment & Services",
+  "industry": "Medical Devices & Supplies",
+  "industry_group": "Health Care Equipment & Providers",
   "isin": "GB0009223206",
   "kind": "stock",
   "listings": [
@@ -19,18 +19,33 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "NPW1.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "NPW1.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "NPW1.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "NPW1.F"
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XSTU",
-      "symbol": "NPW1.SG"
+      "exchange_mic": "XHAN",
+      "symbol": "NPW1.HA"
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "NPWA.F"
+      "exchange_mic": "XSTU",
+      "symbol": "NPW1.SG"
     },
     {
       "currency": "GBP",
@@ -47,7 +62,7 @@
   "name": "Smith & Nephew plc",
   "primary_symbol": "SNN",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

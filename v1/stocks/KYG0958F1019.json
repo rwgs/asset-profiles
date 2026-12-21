@@ -2,40 +2,37 @@
   "country": "Hong Kong",
   "country_code": "HK",
   "identifiers": {
-    "composite_figi": "BBG000C0J647",
-    "figi": "BBG000C0J9P8",
+    "composite_figi": "BBG00R86ZFW1",
+    "figi": "BBG00R86ZFX0",
     "isin": "KYG0958F1019"
   },
-  "industry": "Industrial Conglomerates",
-  "industry_group": "Capital Goods",
+  "industry": "Commercial Services",
+  "industry_group": "Business Services",
   "isin": "KYG0958F1019",
   "kind": "stock",
   "listings": [
     {
+      "currency": "HKD",
+      "exchange_mic": "XHKG",
+      "symbol": "3718.HK"
+    },
+    {
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "BJEB.BE"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XDUS",
-      "symbol": "BJEB.DU"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XMUN",
-      "symbol": "BJEB.MU"
     }
   ],
-  "market_cap_band": "Small Cap",
-  "name": "BEIJING ENTERPRISES",
-  "primary_symbol": "BJEB.BE",
+  "market_cap_band": "Micro Cap",
+  "name": "Beijing Enterprises Urban Resources Group Limited",
+  "primary_symbol": "3718.HK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Industrials"
+  "sector": "Industrials",
+  "summary": "Beijing Enterprises Urban Resources Group Limited is a waste management service provider operating in mainland China and Hong Kong, founded in 2013 and based in Wan Chai. Its urban services include road cleaning, garbage sorting, collection and transport, public toilet management, river cleaning and property management. It also treats hazardous waste and waste electrical and electronic equipment, and offers solid waste disposal.",
+  "website": "https://www.beur.net.cn"
 }

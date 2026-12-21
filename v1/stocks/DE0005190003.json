@@ -2,10 +2,12 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
+    "composite_figi": "BBG000R2FX97",
+    "figi": "BBG000R2FY59",
     "isin": "DE0005190003"
   },
   "industry": "Automobiles",
-  "industry_group": "Automobiles & Components",
+  "industry_group": "Automotive",
   "isin": "DE0005190003",
   "kind": "stock",
   "listings": [
@@ -23,6 +25,11 @@
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "BMW.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "BMW.DE"
     },
     {
       "currency": "EUR",
@@ -48,19 +55,29 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "BMW.SG"
+    },
+    {
+      "currency": "CHF",
+      "exchange_mic": "XSWX",
+      "symbol": "BMW.SW"
+    },
+    {
+      "currency": "PLN",
+      "exchange_mic": "XWAR",
+      "symbol": "BMW.WA"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "Bayerische Motoren Werke AG",
   "primary_symbol": "0O0U.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "BAYERISCHE MOTOREN WERKE AG (BMW) is a German multinational manufacturer of luxury vehicles and motorcycles. The company's product portfolio includes BMW, MINI, and Rolls-Royce brands. Its headquarters are located in Munich, Germany.",
+  "summary": "Bayerische Motoren Werke AG is a German multinational manufacturer of luxury vehicles and motorcycles. The company's product portfolio includes BMW, MINI, and Rolls-Royce brands. Its headquarters are located in Munich, Germany.",
   "website": "http://www.bmwgroup.com"
 }

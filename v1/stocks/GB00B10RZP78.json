@@ -2,60 +2,17 @@
   "country": "United Kingdom",
   "country_code": "GB",
   "identifiers": {
-    "composite_figi": "BBG000BW1442",
-    "cusip": "904767803",
-    "figi": "BBG000BW1674",
     "isin": "GB00B10RZP78"
   },
   "industry": "Household Products",
-  "industry_group": "Household & Personal Products",
+  "industry_group": "Household & Personal Care",
   "isin": "GB00B10RZP78",
   "kind": "stock",
   "listings": [
     {
       "currency": "USD",
-      "exchange_mic": "XNYS",
-      "symbol": "UL"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "XNYS",
-      "symbol": "UN"
-    },
-    {
-      "currency": "ARS",
-      "exchange_mic": "XBUE",
-      "symbol": "UL.BA"
-    },
-    {
-      "currency": "USD",
       "exchange_mic": "XBUE",
       "symbol": "ULC.BA"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "XBUE",
-      "symbol": "ULD.BA"
-    },
-    {
-      "currency": "BRL",
-      "exchange_mic": "BVMF",
-      "symbol": "ULEV34.SA"
-    },
-    {
-      "currency": "MXN",
-      "exchange_mic": "XMEX",
-      "symbol": "ULN.MX"
-    },
-    {
-      "currency": "GBP",
-      "exchange_mic": "XLON",
-      "symbol": "ULVR.L"
-    },
-    {
-      "currency": "CZK",
-      "exchange_mic": "XPRA",
-      "symbol": "ULVR.PR"
     },
     {
       "currency": "EUR",
@@ -63,19 +20,14 @@
       "symbol": "ULVR.VI"
     },
     {
-      "currency": "MXN",
-      "exchange_mic": "XMEX",
-      "symbol": "ULVRN.MX"
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "UNVA.BE"
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XAMS",
-      "symbol": "UNA.AS"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "UNLYF"
+      "exchange_mic": "XDUS",
+      "symbol": "UNVA.DU"
     },
     {
       "currency": "EUR",
@@ -84,23 +36,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "UNVA.MU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "UNVA.SG"
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XBER",
-      "symbol": "UNVB.BE"
-    },
-    {
-      "currency": "EUR",
       "exchange_mic": "XETR",
       "symbol": "UNVB.DE"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XDUS",
-      "symbol": "UNVB.DU"
     },
     {
       "currency": "EUR",
@@ -119,20 +66,15 @@
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XMUN",
-      "symbol": "UNVB.MU"
-    },
-    {
-      "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "UNVB.SG"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "Unilever PLC",
-  "primary_symbol": "UL",
+  "primary_symbol": "ULC.BA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

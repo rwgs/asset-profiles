@@ -1,8 +1,12 @@
 {
   "country": "United States",
   "country_code": "US",
-  "industry": "Equity Real Estate Investment Trusts (REITs)",
-  "industry_group": "Real Estate",
+  "identifiers": {
+    "composite_figi": "BBG00R4Z8P77",
+    "figi": "BBG00R4Z8P86"
+  },
+  "industry": "Retail REITs",
+  "industry_group": "REITs",
   "kind": "stock",
   "listings": [
     {
@@ -11,11 +15,11 @@
       "symbol": "K1IM34.SA"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Large Cap",
   "name": "Kimco Realty Corporation",
   "primary_symbol": "K1IM34.SA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

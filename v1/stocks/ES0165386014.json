@@ -2,9 +2,11 @@
   "country": "Spain",
   "country_code": "ES",
   "identifiers": {
+    "composite_figi": "BBG00JHVX8S7",
+    "figi": "BBG00NRVWGM6",
     "isin": "ES0165386014"
   },
-  "industry": "Independent Power and Renewable Electricity Producers",
+  "industry": "Power Producers & Renewables",
   "industry_group": "Utilities",
   "isin": "ES0165386014",
   "kind": "stock",
@@ -16,8 +18,23 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "AOR.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "AOR.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "AOR.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "AOR.MU"
     },
     {
       "currency": "EUR",
@@ -39,13 +56,13 @@
   "name": "Solaria Energia Y Medio Ambienete SA",
   "primary_symbol": "0KCD.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Utilities",
-  "summary": "Solaria Energía y Medio Ambiente SA is a Spanish company engaged in the development, construction, and operation of solar photovoltaic (PV) power plants. The company's business model centers on generating and selling electricity from its solar power assets. Solaria is headquartered in Madrid, Spain",
+  "summary": "Solaria Energía y Medio Ambiente SA is a Spanish company engaged in the development, construction, and operation of solar photovoltaic (PV) power plants. The company's business model centers on generating and selling electricity from its solar power assets. Solaria is headquartered in Madrid, Spain.",
   "website": "http://www.solariaenergia.com"
 }

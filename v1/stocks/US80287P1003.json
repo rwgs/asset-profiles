@@ -4,39 +4,25 @@
   "identifiers": {
     "composite_figi": "BBG0016504R1",
     "cusip": "80287P100",
+    "figi": "BBG0016504R1",
     "isin": "US80287P1003"
   },
   "industry": "Pharmaceuticals",
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "US80287P1003",
   "kind": "stock",
   "listings": [
     {
-      "currency": "JPY",
-      "exchange_mic": "XJPX",
-      "symbol": "4536.T"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "SNPHF"
-    },
-    {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "SNPHY"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "SZD.F"
     }
   ],
   "market_cap_band": "Mid Cap",
   "name": "Santen Pharmaceutical Co., Ltd.",
-  "primary_symbol": "4536.T",
+  "primary_symbol": "SNPHY",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

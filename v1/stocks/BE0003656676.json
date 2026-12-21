@@ -2,10 +2,12 @@
   "country": "Belgium",
   "country_code": "BE",
   "identifiers": {
+    "composite_figi": "BBG00YRWW9W5",
+    "figi": "BBG00YRWW9Y3",
     "isin": "BE0003656676"
   },
-  "industry": "Chemicals",
-  "industry_group": "Capital Goods",
+  "industry": "Building Products",
+  "industry_group": "Industrial Goods",
   "isin": "BE0003656676",
   "kind": "stock",
   "listings": [
@@ -23,13 +25,23 @@
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "RCZ.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "RCZ.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBRU",
+      "symbol": "RECT.BR"
     }
   ],
   "market_cap_band": "Small Cap",
   "name": "Recticel SA",
   "primary_symbol": "0NHV.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

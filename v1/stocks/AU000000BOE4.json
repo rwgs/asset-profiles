@@ -6,7 +6,8 @@
     "figi": "BBG000VMJRH8",
     "isin": "AU000000BOE4"
   },
-  "industry_group": "Energy",
+  "industry": "Oil, Gas & Fuels",
+  "industry_group": "Energy Production & Services",
   "isin": "AU000000BOE4",
   "kind": "stock",
   "listings": [
@@ -16,20 +17,27 @@
       "symbol": "B8Y.BE"
     },
     {
+      "currency": "AUD",
+      "exchange_mic": "XASX",
+      "symbol": "BOE.AX"
+    },
+    {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "BQSSF"
     }
   ],
+  "market_cap_band": "Small Cap",
   "name": "Boss Energy Limited",
   "primary_symbol": "B8Y.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Energy",
-  "summary": "BOSS ENERGY LTD. is an Australian uranium mining company. The company is focused on the development of its Honeymoon Uranium Project in South Australia."
+  "summary": "Boss Energy Limited is an Australian uranium mining company. The company is focused on the development of its Honeymoon Uranium Project in South Australia.",
+  "website": "http://www.bossenergy.com.au"
 }

@@ -2,10 +2,12 @@
   "country": "Netherlands",
   "country_code": "NL",
   "identifiers": {
+    "composite_figi": "BBG00JGBR328",
+    "figi": "BBG00JGBR337",
     "isin": "NL0000018034"
   },
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "industry": "Entertainment",
+  "industry_group": "Media, Entertainment & Internet",
   "isin": "NL0000018034",
   "kind": "stock",
   "listings": [
@@ -13,6 +15,11 @@
       "currency": "EUR",
       "exchange_mic": "XLON",
       "symbol": "0DI7.L"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "AFCJF"
     },
     {
       "currency": "EUR",
@@ -41,6 +48,11 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "AJXA.SG"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSWX",
       "symbol": "NL0000018034.SW"
     }
@@ -49,13 +61,13 @@
   "name": "AFC Ajax N.V.",
   "primary_symbol": "0DI7.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Consumer Discretionary",
+  "sector": "Communications",
   "summary": "AFC Ajax NV operates a football club primarily in the Netherlands. The company also operates a stadium and an youth academy. In addition, it sells tickets online. The company was founded in 1900 and is based in Amsterdam, the Netherlands.",
   "website": "http://www.ajax.nl"
 }

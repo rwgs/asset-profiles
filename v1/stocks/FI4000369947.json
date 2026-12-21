@@ -2,10 +2,12 @@
   "country": "Finland",
   "country_code": "FI",
   "identifiers": {
+    "composite_figi": "BBG00NXB9JR8",
+    "figi": "BBG00NXB9JT6",
     "isin": "FI4000369947"
   },
-  "industry": "Real Estate Management & Development",
-  "industry_group": "Real Estate",
+  "industry": "Real Estate Development & Services",
+  "industry_group": "Real Estate Development & Services",
   "isin": "FI4000369947",
   "kind": "stock",
   "listings": [
@@ -13,6 +15,11 @@
       "currency": "EUR",
       "exchange_mic": "XLON",
       "symbol": "0A0F.IL"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "COYJF"
     },
     {
       "currency": "EUR",
@@ -44,7 +51,7 @@
   "name": "Citycon Oyj",
   "primary_symbol": "0A0F.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

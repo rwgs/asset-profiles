@@ -2,10 +2,12 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
+    "composite_figi": "BBG00JVJSNF5",
+    "figi": "BBG00PNPTPN1",
     "isin": "SE0008294953"
   },
-  "industry": "Interactive Media & Services",
-  "industry_group": "Software & Services",
+  "industry": "Entertainment",
+  "industry_group": "Media, Entertainment & Internet",
   "isin": "SE0008294953",
   "kind": "stock",
   "listings": [
@@ -16,8 +18,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "ETA.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "ETA.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "ETA.MU"
     },
     {
       "currency": "EUR",
@@ -39,13 +51,13 @@
   "name": "Paradox Interactive AB",
   "primary_symbol": "0GDU.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Information Technology",
+  "sector": "Communications",
   "summary": "Paradox Interactive AB (publ) is a Swedish video game publisher and developer. The company is known for its strategy games such as Crusader Kings, Europa Universalis, and Hearts of Iron. Paradox Interactive is headquartered in Stockholm, Sweden.",
   "website": "http://www.paradoxinteractive.com"
 }

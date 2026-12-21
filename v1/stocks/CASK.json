@@ -1,7 +1,12 @@
 {
   "country": "United States",
   "country_code": "US",
-  "industry_group": "Food, Beverage & Tobacco",
+  "identifiers": {
+    "composite_figi": "BBG000BXK6C5",
+    "figi": "BBG000BXK6C5"
+  },
+  "industry": "Beverages",
+  "industry_group": "Food, Drinks & Tobacco",
   "kind": "stock",
   "listings": [
     {
@@ -10,16 +15,16 @@
       "symbol": "CASK"
     }
   ],
-  "market_cap_band": "Nano Cap",
-  "name": "Heritage Distilling Holding Company Inc. Common Stock",
+  "market_cap_band": "Small Cap",
+  "name": "Sempreon Inc.",
   "primary_symbol": "CASK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Staples",
-  "summary": "Heritage Distilling Holding Company Inc. produces and markets craft spirits. The Company produces vodka, gin, whiskey, and other distilled spirits, as well as provides distilling classes. Heritage Distilling Holding Company Inc. is headquartered in Gig Harbor, Washington."
+  "summary": "Sempreon Inc. is a company listed on the Nasdaq Global Select Market under the ticker CASK and traded in USD. It is classified in the Consumer Staples sector (Beverages). Its country is United States."
 }

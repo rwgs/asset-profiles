@@ -2,13 +2,20 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG00JWMXWZ9",
+    "figi": "BBG00JWMXX05",
     "isin": "IT0005275778"
   },
-  "industry": "Paper & Forest Products",
-  "industry_group": "Materials",
+  "industry": "Paper & Wood Products",
+  "industry_group": "Basic Materials",
   "isin": "IT0005275778",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0DEQ.L"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XMIL",
@@ -17,9 +24,9 @@
   ],
   "market_cap_band": "Micro Cap",
   "name": "Neodecortech S.p.A.",
-  "primary_symbol": "NDT.MI",
+  "primary_symbol": "0DEQ.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

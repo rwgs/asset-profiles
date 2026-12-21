@@ -1,7 +1,12 @@
 {
   "country": "Brazil",
   "country_code": "BR",
-  "industry_group": "Diversified Financials",
+  "identifiers": {
+    "composite_figi": "BBG0104NF471",
+    "figi": "BBG0104NF480"
+  },
+  "industry": "Capital Markets",
+  "industry_group": "Investing, Lending & Payments",
   "kind": "stock",
   "listings": [
     {
@@ -13,7 +18,7 @@
   "name": "XP FIC De Fundos Incentivados De Investimento Em Infraestrutura Renda Fixa",
   "primary_symbol": "XPID11.SA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

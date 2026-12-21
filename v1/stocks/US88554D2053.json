@@ -7,8 +7,8 @@
     "figi": "BBG000D42HN1",
     "isin": "US88554D2053"
   },
-  "industry": "Technology Hardware, Storage & Peripherals",
-  "industry_group": "Technology Hardware & Equipment",
+  "industry": "Computers & Hardware",
+  "industry_group": "Hardware & Electronics",
   "isin": "US88554D2053",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,11 @@
       "currency": "USD",
       "exchange_mic": "XNYS",
       "symbol": "DDD"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0QYH.L"
     },
     {
       "currency": "AUD",
@@ -34,8 +39,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "SYV.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XETR",
       "symbol": "SYV.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "SYV.DU"
     },
     {
       "currency": "EUR",
@@ -43,6 +58,28 @@
       "symbol": "SYV.F"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "XHAN",
+      "symbol": "SYV.HA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "SYV.HM"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "SYV.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "SYV.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "SYV.TI"
     }
   ],
@@ -50,7 +87,7 @@
   "name": "3D Systems Corporation",
   "primary_symbol": "DDD",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -2,10 +2,12 @@
   "country": "Switzerland",
   "country_code": "CH",
   "identifiers": {
+    "composite_figi": "BBG000J15714",
+    "figi": "BBG000J157Y8",
     "isin": "CH0008742519"
   },
-  "industry": "Diversified Telecommunication Services",
-  "industry_group": "Telecommunication Services",
+  "industry": "Fixed & Integrated Telecom",
+  "industry_group": "Telecommunications",
   "isin": "CH0008742519",
   "kind": "stock",
   "listings": [
@@ -20,9 +22,9 @@
       "symbol": "SCMN.SW"
     },
     {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "SCMWY"
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "SWJ.DE"
     },
     {
       "currency": "EUR",
@@ -49,7 +51,7 @@
   "name": "Swisscom AG",
   "primary_symbol": "0QKI.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

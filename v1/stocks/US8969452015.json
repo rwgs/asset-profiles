@@ -7,8 +7,8 @@
     "figi": "BBG0024CH3W4",
     "isin": "US8969452015"
   },
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "industry": "Hospitality & Leisure",
+  "industry_group": "Leisure & Consumer Services",
   "isin": "US8969452015",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,16 @@
       "currency": "USD",
       "exchange_mic": "XNAS",
       "symbol": "TRIP"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0QZS.L"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMIL",
+      "symbol": "1TRIP.MI"
     },
     {
       "currency": "BRL",
@@ -63,6 +73,8 @@
       "symbol": "T6A.SG"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "T6A.TI"
     },
     {
@@ -90,7 +102,7 @@
   "name": "TripAdvisor, Inc.",
   "primary_symbol": "TRIP",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

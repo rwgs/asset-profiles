@@ -2,10 +2,12 @@
   "country": "Austria",
   "country_code": "AT",
   "identifiers": {
+    "composite_figi": "BBG00GH36LW1",
+    "figi": "BBG00GH36LY9",
     "isin": "AT0000644505"
   },
   "industry": "Chemicals",
-  "industry_group": "Materials",
+  "industry_group": "Basic Materials",
   "isin": "AT0000644505",
   "kind": "stock",
   "listings": [
@@ -51,6 +53,11 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "LEN.SG"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XWBO",
       "symbol": "LNZ.VI"
     },
@@ -60,11 +67,11 @@
       "symbol": "LNZNF"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Small Cap",
   "name": "Lenzing AG",
   "primary_symbol": "0NCV.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

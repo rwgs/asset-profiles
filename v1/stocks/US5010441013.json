@@ -7,8 +7,8 @@
     "figi": "BBG000BMYBX0",
     "isin": "US5010441013"
   },
-  "industry": "Food & Staples Retailing",
-  "industry_group": "Food & Staples Retailing",
+  "industry": "Grocery & Drug Retail",
+  "industry_group": "Staples Retail",
   "isin": "US5010441013",
   "kind": "stock",
   "listings": [
@@ -29,8 +29,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "KOG.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XETR",
       "symbol": "KOG.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "KOG.DU"
     },
     {
       "currency": "EUR",
@@ -38,6 +48,18 @@
       "symbol": "KOG.F"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "KOG.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "KOG.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "KOG.TI"
     },
     {
@@ -50,7 +72,7 @@
   "name": "The Kroger Co.",
   "primary_symbol": "KR",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

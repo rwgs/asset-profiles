@@ -2,10 +2,12 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
+    "composite_figi": "BBG00GVK7114",
+    "figi": "BBG00GVK7132",
     "isin": "SE0007691613"
   },
-  "industry": "Electronic Equipment, Instruments & Components",
-  "industry_group": "Consumer Durables & Apparel",
+  "industry": "Household Durables",
+  "industry_group": "Consumer Goods & Apparel",
   "isin": "SE0007691613",
   "kind": "stock",
   "listings": [
@@ -38,19 +40,24 @@
       "currency": "SEK",
       "exchange_mic": "XSTO",
       "symbol": "DOM.ST"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "DTCGF"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Small Cap",
   "name": "Dometic Group AB",
   "primary_symbol": "0RCO.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "DOMETIC GROUP AB is a global provider of branded solutions for mobile living in the areas of Climate, Hygiene & Sanitation and Food & Beverage. The company manufactures and markets products for recreational vehicles, marine, and professional vehicles. DOMETIC GROUP AB is headquartered in Solna, Sweden.",
-  "website": "http://www.dometic.com"
+  "summary": "Dometic Group AB is a global provider of branded solutions for mobile living in the areas of Climate, Hygiene & Sanitation and Food & Beverage. The company manufactures and markets products for recreational vehicles, marine, and professional vehicles. DOMETIC GROUP AB is headquartered in Solna, Sweden.",
+  "website": "https://www.dometicgroup.com"
 }

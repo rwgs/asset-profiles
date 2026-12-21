@@ -2,10 +2,12 @@
   "country": "Spain",
   "country_code": "ES",
   "identifiers": {
+    "composite_figi": "BBG00GCMMB49",
+    "figi": "BBG00GCMMB67",
     "isin": "ES0105251005"
   },
-  "industry": "Construction & Engineering",
-  "industry_group": "Real Estate",
+  "industry": "Real Estate Development & Services",
+  "industry_group": "Real Estate Development & Services",
   "isin": "ES0105251005",
   "kind": "stock",
   "listings": [
@@ -21,21 +23,31 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "1NN.SG"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMAD",
       "symbol": "HOME.MC"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "NNRHF"
     }
   ],
   "market_cap_band": "Small Cap",
   "name": "Neinor Homes SA",
   "primary_symbol": "0RNU.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Real Estate",
-  "summary": "NEINOR HOMES SA is a Spanish real estate company focused on residential development. The company develops and sells homes primarily in Spain. NEINOR HOMES SA is headquartered in Madrid, Spain.",
+  "summary": "Neinor Homes SA is a Spanish real estate company focused on residential development. The company develops and sells homes primarily in Spain. NEINOR HOMES SA is headquartered in Madrid, Spain.",
   "website": "http://www.neinorhomes.com"
 }

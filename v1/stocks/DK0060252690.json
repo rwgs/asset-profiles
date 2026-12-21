@@ -2,10 +2,12 @@
   "country": "Denmark",
   "country_code": "DK",
   "identifiers": {
+    "composite_figi": "BBG007R9GJJ6",
+    "figi": "BBG007R9GJL3",
     "isin": "DK0060252690"
   },
-  "industry": "Textiles, Apparel & Luxury Goods",
-  "industry_group": "Consumer Durables & Apparel",
+  "industry": "Apparel & Luxury Goods",
+  "industry_group": "Consumer Goods & Apparel",
   "isin": "DK0060252690",
   "kind": "stock",
   "listings": [
@@ -18,6 +20,11 @@
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "3P7.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "3P7.DE"
     },
     {
       "currency": "EUR",
@@ -40,11 +47,6 @@
       "symbol": "3P7.SG"
     },
     {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "PANDY"
-    },
-    {
       "currency": "DKK",
       "exchange_mic": "XCSE",
       "symbol": "PNDORA.CO"
@@ -55,11 +57,11 @@
       "symbol": "PNDZF"
     }
   ],
-  "market_cap_band": "Large Cap",
+  "market_cap_band": "Mid Cap",
   "name": "Pandora A/S",
   "primary_symbol": "0NQC.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

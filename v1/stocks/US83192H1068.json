@@ -7,8 +7,8 @@
     "figi": "BBG00PZZ9589",
     "isin": "US83192H1068"
   },
-  "industry": "Health Care Technology",
-  "industry_group": "Health Care Equipment & Services",
+  "industry": "Medical Devices & Supplies",
+  "industry_group": "Health Care Equipment & Providers",
   "isin": "US83192H1068",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,16 @@
       "currency": "USD",
       "exchange_mic": "XNAS",
       "symbol": "SDC"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "0WF.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "0WF.DU"
     },
     {
       "currency": "EUR",
@@ -33,6 +43,11 @@
       "symbol": "SDC.MX"
     },
     {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "SDCCQ"
+    },
+    {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "US83192H1068.SG"
@@ -42,7 +57,7 @@
   "name": "SmileDirectClub, Inc.",
   "primary_symbol": "SDC",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

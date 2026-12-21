@@ -1,7 +1,11 @@
 {
   "country": "Ireland",
   "country_code": "IE",
-  "industry_group": "Transportation",
+  "identifiers": {
+    "composite_figi": "BBG00XX9KGF7",
+    "figi": "BBG00XX9KGG6"
+  },
+  "industry_group": "Transport & Logistics",
   "kind": "stock",
   "listings": [
     {
@@ -13,12 +17,11 @@
   "name": "RYANAIR HOLDDRN",
   "primary_symbol": "R1YA34.SA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Industrials",
-  "summary": "RYANAIR HOLDDRN likely represents the Brazilian Depositary Receipt (BDR) of Ryanair Holdings, a low-cost airline based in Europe. It allows investors in Brazil to invest in the shares of Ryanair Holdings. It is located in Brazil."
+  "sector": "Industrials"
 }

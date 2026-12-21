@@ -2,27 +2,42 @@
   "country": "Canada",
   "country_code": "CA",
   "identifiers": {
-    "composite_figi": "BBG000BP56V8",
+    "composite_figi": "BBG0093MWSL8",
     "cusip": "33767E202",
-    "figi": "BBG000BP5791",
+    "figi": "BBG0093MWSL8",
     "isin": "CA33767E2024"
   },
-  "industry": "Real Estate Management & Development",
-  "industry_group": "Real Estate",
+  "industry": "Real Estate Development & Services",
+  "industry_group": "Real Estate Development & Services",
   "isin": "CA33767E2024",
   "kind": "stock",
   "listings": [
     {
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "FSV"
+    },
+    {
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "1GIA.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "1GIA.SG"
+    },
+    {
+      "currency": "CAD",
+      "exchange_mic": "XTSE",
+      "symbol": "FSV.TO"
     }
   ],
   "market_cap_band": "Mid Cap",
   "name": "FirstService Corporation",
-  "primary_symbol": "1GIA.F",
+  "primary_symbol": "FSV",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

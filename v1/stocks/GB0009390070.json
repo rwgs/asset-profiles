@@ -2,28 +2,50 @@
   "country": "United Kingdom",
   "country_code": "GB",
   "identifiers": {
-    "composite_figi": "BBG000BF4ZM7",
     "isin": "GB0009390070"
   },
-  "industry_group": "Capital Goods",
+  "industry": "Electronic Components & Instruments",
+  "industry_group": "Hardware & Electronics",
   "isin": "GB0009390070",
   "kind": "stock",
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "64K.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "64K.F"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "GB0009390070.SG"
+    },
+    {
+      "currency": "GBP",
+      "exchange_mic": "XLON",
+      "symbol": "VLX.L"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "VLXGF"
     }
   ],
-  "name": "VOLEX PLC",
-  "primary_symbol": "GB0009390070.SG",
+  "market_cap_band": "Small Cap",
+  "name": "Volex plc",
+  "primary_symbol": "64K.DE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Industrials",
-  "summary": "Volex PLC manufactures and supplies power cords, cable assemblies, and data cables for various industries, including consumer electronics, medical, and telecommunications. The company's products are used in a wide range of applications. Volex PLC is headquartered in London, United Kingdom."
+  "sector": "Information Technology",
+  "summary": "Volex plc manufactures and supplies power products and cable assemblies in North America, Europe, and Asia. The company's Power Products division designs, manufactures, and sells power cords, duck heads, and related products to manufacturers of a range of electrical and electronic devices and appliances for use in laptops, PCs, tablets, printers, TVs, games consoles, power tools, kitchen appliances, and electric and autonomous vehicles. Its Integrated Manufacturing Services division designs, manufactures, and sells a range of assemblies and connectors comprising high-speed copper cables, and multi-branch high reliability systems that transfer electronic, radio-frequency, and optical data for use in various applications, such as medical equipment, data networking equipment, data centres, wireless base stations, mobile computing devices, factory automation, and vehicle telematics. It sells its products through its sales force and distributors to original equipment manufacturers and electronic manufacturing services companies. Volex plc was incorporated in 1919 and is headquartered in Basingstoke, the United Kingdom.",
+  "website": "http://www.volex.com"
 }

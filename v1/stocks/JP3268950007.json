@@ -6,7 +6,8 @@
     "figi": "BBG00W5FDM07",
     "isin": "JP3268950007"
   },
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry": "Health Care Providers",
+  "industry_group": "Health Care Equipment & Providers",
   "isin": "JP3268950007",
   "kind": "stock",
   "listings": [
@@ -17,19 +18,36 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "59Z.F"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "59Z.MU"
+    },
+    {
+      "currency": "JPY",
+      "exchange_mic": "XJPX",
+      "symbol": "7459.T"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "MEPDF"
     }
   ],
-  "name": "MEDIPAL HOLDINGS CORP.",
+  "market_cap_band": "Mid Cap",
+  "name": "MediPal Holdings Corporation",
   "primary_symbol": "59Z.DU",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Health Care",
-  "summary": "MEDIPAL HOLDINGS CORPORATION, headquartered in Tokyo, Japan, is a major pharmaceutical wholesaler. They distribute prescription drugs, ethical pharmaceuticals, diagnostic reagents, and medical devices to hospitals, clinics, and pharmacies. Their business model is focused on efficiently delivering healthcare products and services to support the medical industry."
+  "summary": "MEDIPAL HOLDINGS CORPORATION, headquartered in Tokyo, Japan, is a major pharmaceutical wholesaler. They distribute prescription drugs, ethical pharmaceuticals, diagnostic reagents, and medical devices to hospitals, clinics, and pharmacies. Their business model is focused on efficiently delivering healthcare products and services to support the medical industry.",
+  "website": "http://www.medipal.co.jp"
 }

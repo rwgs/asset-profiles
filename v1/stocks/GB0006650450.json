@@ -5,7 +5,8 @@
     "composite_figi": "BBG000BDWZ69",
     "isin": "GB0006650450"
   },
-  "industry_group": "Capital Goods",
+  "industry": "Electronic Components & Instruments",
+  "industry_group": "Hardware & Electronics",
   "isin": "GB0006650450",
   "kind": "stock",
   "listings": [
@@ -13,17 +14,39 @@
       "currency": "GBP",
       "exchange_mic": "XSWX",
       "symbol": "GB0006650450.SW"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "OX3.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "OX3.SG"
+    },
+    {
+      "currency": "GBP",
+      "exchange_mic": "XLON",
+      "symbol": "OXIG.L"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "OXINF"
     }
   ],
-  "name": "OXFORD INSTRUMENTS PLC",
+  "market_cap_band": "Mid Cap",
+  "name": "Oxford Instruments plc",
   "primary_symbol": "GB0006650450.SW",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Industrials",
-  "summary": "Oxford Instruments PLC designs, manufactures, and supports high-technology tools and systems with a focus on nanotechnology, advanced materials, and quantum technology. The company's products are used in research and industrial applications across a range of sectors. Oxford Instruments is headquartered in Abingdon, United Kingdom."
+  "sector": "Information Technology",
+  "summary": "Oxford Instruments PLC designs, manufactures, and supports high-technology tools and systems with a focus on nanotechnology, advanced materials, and quantum technology. The company's products are used in research and industrial applications across a range of sectors. Oxford Instruments is headquartered in Abingdon, United Kingdom.",
+  "website": "http://www.oxinst.com"
 }

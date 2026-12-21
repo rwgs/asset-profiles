@@ -7,8 +7,8 @@
     "figi": "BBG000BBCHL8",
     "isin": "US7739031091"
   },
-  "industry": "Machinery",
-  "industry_group": "Capital Goods",
+  "industry": "Electrical Equipment",
+  "industry_group": "Industrial Goods",
   "isin": "US7739031091",
   "kind": "stock",
   "listings": [
@@ -34,8 +34,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "RWL.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XETR",
       "symbol": "RWL.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "RWL.DU"
     },
     {
       "currency": "EUR",
@@ -44,10 +54,27 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XHAN",
+      "symbol": "RWL.HA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "RWL.HM"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "RWL.MU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "RWL.SG"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "RWL.TI"
     }
   ],
@@ -55,7 +82,7 @@
   "name": "Rockwell Automation, Inc.",
   "primary_symbol": "ROK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

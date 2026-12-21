@@ -1,10 +1,13 @@
 {
-  "country": "United Kingdom",
-  "country_code": "GB",
+  "country": "Luxembourg",
+  "country_code": "LU",
   "identifiers": {
+    "composite_figi": "BBG000KP2BK2",
+    "figi": "BBG000KP2CT1",
     "isin": "LU0075646355"
   },
-  "industry_group": "Energy",
+  "industry": "Oilfield Services & Equipment",
+  "industry_group": "Energy Production & Services",
   "isin": "LU0075646355",
   "kind": "stock",
   "listings": [
@@ -14,20 +17,52 @@
       "symbol": "0OGK.IL"
     },
     {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "ACGYF"
+    },
+    {
       "currency": "NOK",
       "exchange_mic": "XSWX",
       "symbol": "LU0075646355.SW"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "SOC.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "SOC.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "SOC.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "SOC.SG"
+    },
+    {
+      "currency": "NOK",
+      "exchange_mic": "XOSL",
+      "symbol": "SUBC.OL"
     }
   ],
+  "market_cap_band": "Large Cap",
   "name": "Subsea 7 S.A.",
   "primary_symbol": "0OGK.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Energy",
-  "summary": "SUBSEA 7 SA is a Luxembourg-based company that provides subsea engineering, construction, and services to the offshore energy industry. The company's services include project management, engineering, procurement, fabrication, installation, and commissioning of subsea infrastructure. Its headquarters are located in Luxembourg City, Luxembourg."
+  "summary": "Subsea 7 S.A. is a Luxembourg-based company that provides subsea engineering, construction, and services to the offshore energy industry. The company's services include project management, engineering, procurement, fabrication, installation, and commissioning of subsea infrastructure. Its headquarters are located in Luxembourg City, Luxembourg.",
+  "website": "http://www.subsea7.com"
 }

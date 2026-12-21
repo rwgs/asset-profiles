@@ -2,10 +2,12 @@
   "country": "Belgium",
   "country_code": "BE",
   "identifiers": {
+    "composite_figi": "BBG000KNS8C5",
+    "figi": "BBG000KNS9N1",
     "isin": "BE0974258874"
   },
-  "industry": "Building Products",
-  "industry_group": "Capital Goods",
+  "industry": "Machinery",
+  "industry_group": "Industrial Goods",
   "isin": "BE0974258874",
   "kind": "stock",
   "listings": [
@@ -43,13 +45,18 @@
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "BK8N.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "BK8N.SG"
     }
   ],
   "market_cap_band": "Mid Cap",
   "name": "Bekaert SA",
   "primary_symbol": "0OQJ.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -2,10 +2,12 @@
   "country": "China",
   "country_code": "CN",
   "identifiers": {
+    "composite_figi": "BBG000BN94X2",
+    "figi": "BBG000BN96N8",
     "isin": "CNE100000PP1"
   },
-  "industry": "Machinery",
-  "industry_group": "Capital Goods",
+  "industry": "Electrical Equipment",
+  "industry_group": "Industrial Goods",
   "isin": "CNE100000PP1",
   "kind": "stock",
   "listings": [
@@ -21,8 +23,28 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "CXGH.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "CXGH.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "CXGH.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "CXGH.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "CXGH.SG"
     },
     {
       "currency": "USD",
@@ -30,11 +52,11 @@
       "symbol": "XJNGF"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Large Cap",
   "name": "Xinjiang Goldwind Science & Technology Co., Ltd.",
   "primary_symbol": "002202.SZ",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

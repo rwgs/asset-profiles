@@ -5,7 +5,8 @@
     "composite_figi": "BBG000BFDT41",
     "isin": "DE0006208408"
   },
-  "industry_group": "Commercial & Professional Services",
+  "industry": "Conglomerates",
+  "industry_group": "Industrial Goods",
   "isin": "DE0006208408",
   "kind": "stock",
   "listings": [
@@ -13,17 +14,44 @@
       "currency": "EUR",
       "exchange_mic": "XSWX",
       "symbol": "DE0006208408.SW"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "IUR.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "IUR.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "IUR.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "IUR.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "IUR.SG"
     }
   ],
-  "name": "KAP AG",
+  "market_cap_band": "Nano Cap",
+  "name": "Kap AG",
   "primary_symbol": "DE0006208408.SW",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Industrials",
-  "summary": "KAP AG is an industrial holding company that acquires and develops medium-sized companies in different industrial sectors, headquartered in Fulda, Germany. The company focuses on businesses with operational improvement potential and long-term growth prospects. KAP AG aims to create value by implementing operational excellence and strategic development initiatives."
+  "summary": "KAP AG is an industrial holding company that acquires and develops medium-sized companies in different industrial sectors, headquartered in Fulda, Germany. The company focuses on businesses with operational improvement potential and long-term growth prospects. KAP AG aims to create value by implementing operational excellence and strategic development initiatives.",
+  "website": "http://www.kap.de"
 }

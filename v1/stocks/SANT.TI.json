@@ -1,27 +1,25 @@
 {
   "country": "United States",
   "country_code": "US",
-  "identifiers": {
-    "composite_figi": "BBG00HL2MZ02",
-    "figi": "BBG00HL2MZ11"
-  },
-  "industry_group": "Banks",
+  "industry": "Banks",
+  "industry_group": "Banking",
   "kind": "stock",
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "SANT.TI"
     }
   ],
-  "name": "BANCO SANTANDER",
+  "name": "Banco Santander",
   "primary_symbol": "SANT.TI",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "BANCO SANTANDER is a global financial services company offering a wide range of banking products and services to individuals, SMEs, and large corporations. It is headquartered in Madrid, Spain."
+  "summary": "Banco Santander is a global financial services company offering a wide range of banking products and services to individuals, SMEs, and large corporations. It is headquartered in Madrid, Spain."
 }

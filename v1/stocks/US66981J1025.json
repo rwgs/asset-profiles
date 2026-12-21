@@ -7,7 +7,8 @@
     "figi": "BBG00Y6S30J3",
     "isin": "US66981J1025"
   },
-  "industry_group": "Retailing",
+  "industry": "Specialty Retail",
+  "industry_group": "Retail",
   "isin": "US66981J1025",
   "kind": "stock",
   "listings": [
@@ -18,19 +19,26 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "MIF.MU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "US66981J1025.SG"
     }
   ],
-  "name": "MINISO GRP HLD.ADS/4 CL.A",
+  "market_cap_band": "Mid Cap",
+  "name": "MINISO Group Holding Limited",
   "primary_symbol": "MIF.F",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "MINISO GRP HLD.ADS/4 CL.A is a global retailer offering a variety of design-led lifestyle products. Headquartered in Guangzhou, China, the company operates a large network of stores worldwide. Miniso's product range includes household goods, cosmetics, toys, and electronics."
+  "summary": "MINISO GRP HLD.ADS/4 CL.A is a global retailer offering a variety of design-led lifestyle products. Headquartered in Guangzhou, China, the company operates a large network of stores worldwide. Miniso's product range includes household goods, cosmetics, toys, and electronics.",
+  "website": "http://www.miniso.com"
 }

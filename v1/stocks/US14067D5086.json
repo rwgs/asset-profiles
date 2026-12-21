@@ -2,24 +2,45 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG000BB0C78",
+    "composite_figi": "BBG000CRXGH6",
     "cusip": "14067D508",
+    "figi": "BBG000CRXKV1",
     "isin": "US14067D5086"
   },
-  "industry_group": "Energy",
+  "industry_group": "Energy Production & Services",
   "isin": "US14067D5086",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "TBN2.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "TBN2.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "TBN2.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "TBN2.MU"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "US14067D5086.SG"
     }
   ],
-  "name": "CAPSTONE GREEN ENERGY CORP",
-  "primary_symbol": "US14067D5086.SG",
+  "name": "Capstone Green Energy",
+  "primary_symbol": "TBN2.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

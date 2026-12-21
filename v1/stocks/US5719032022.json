@@ -7,8 +7,8 @@
     "figi": "BBG000BGDJN0",
     "isin": "US5719032022"
   },
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "industry": "Hospitality & Leisure",
+  "industry_group": "Leisure & Consumer Services",
   "isin": "US5719032022",
   "kind": "stock",
   "listings": [
@@ -18,9 +18,19 @@
       "symbol": "MAR"
     },
     {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0JYW.L"
+    },
+    {
       "currency": "BRL",
       "exchange_mic": "BVMF",
       "symbol": "M1TT34.SA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "MAQ.BE"
     },
     {
       "currency": "EUR",
@@ -29,8 +39,28 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "MAQ.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "MAQ.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAN",
+      "symbol": "MAQ.HA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "MAQ.HM"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "MAQ.MU"
     },
     {
       "currency": "EUR",
@@ -38,6 +68,8 @@
       "symbol": "MAQ.SG"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "MAQ.TI"
     },
     {
@@ -55,7 +87,7 @@
   "name": "Marriott International, Inc. Class A",
   "primary_symbol": "MAR",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

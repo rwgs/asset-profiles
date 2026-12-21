@@ -2,10 +2,12 @@
   "country": "Norway",
   "country_code": "NO",
   "identifiers": {
+    "composite_figi": "BBG00JHW13M7",
+    "figi": "BBG00JHW13N6",
     "isin": "NO0010159684"
   },
-  "industry": "Health Care Technology",
-  "industry_group": "Health Care Equipment & Services",
+  "industry": "Medical Devices & Supplies",
+  "industry_group": "Health Care Equipment & Providers",
   "isin": "NO0010159684",
   "kind": "stock",
   "listings": [
@@ -25,21 +27,16 @@
       "symbol": "MEDI.OL"
     },
     {
-      "currency": "NOK",
-      "exchange_mic": "XOSL",
-      "symbol": "MEDIO.OL"
-    },
-    {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "NO0010159684.SG"
     }
   ],
-  "market_cap_band": "Micro Cap",
+  "market_cap_band": "Small Cap",
   "name": "Medistim ASA",
   "primary_symbol": "0OCD.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

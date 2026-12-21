@@ -6,7 +6,8 @@
     "figi": "BBG00L8Q5JD6",
     "isin": "FI4000312251"
   },
-  "industry_group": "Real Estate",
+  "industry": "Real Estate Development & Services",
+  "industry_group": "Real Estate Development & Services",
   "isin": "FI4000312251",
   "kind": "stock",
   "listings": [
@@ -14,17 +15,34 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "FI4000312251.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHEL",
+      "symbol": "LUMO.HE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "V4OC.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "V4OC.F"
     }
   ],
-  "name": "KOJAMO OYJ",
+  "market_cap_band": "Mid Cap",
+  "name": "Lumo Kodit Oyj",
   "primary_symbol": "FI4000312251.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Real Estate",
-  "summary": "Kojamo Oyj is a Finnish real estate investment company that focuses on providing rental apartments in Finnish growth centers. The company owns and manages a portfolio of residential properties, primarily in the Helsinki Metropolitan Area and other major cities in Finland. Kojamo is headquartered in Helsinki, Finland."
+  "summary": "Operating within Finland's private housing market, Lumo Kodit Oyj delivers rental residences and related services. The organization leases and oversees its properties using the Lumo brand name. As of December 31, 2021, its holdings comprised 36,897 rental units. This enterprise, initially named VVO Group plc, underwent a name change to Kojamo Oyj in March 2017. Kojamo Oyj, which was established in 1969, maintains its corporate headquarters in Helsinki, Finland.",
+  "website": "https://yritys.lumo.fi"
 }

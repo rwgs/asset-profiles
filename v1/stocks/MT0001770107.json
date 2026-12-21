@@ -2,26 +2,87 @@
   "country": "Malta",
   "country_code": "MT",
   "identifiers": {
-    "composite_figi": "BBG00L5CWS31",
-    "figi": "BBG00TNPS3F2",
+    "composite_figi": "BBG00YD8T2J7",
+    "figi": "BBG00YD8T2J7",
     "isin": "MT0001770107"
   },
+  "industry": "Capital Markets",
+  "industry_group": "Investing, Lending & Payments",
   "isin": "MT0001770107",
   "kind": "stock",
   "listings": [
     {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "CAGPF"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "CAP.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "CAP.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "CAP.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "CAP.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "CAP.SG"
+    },
+    {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "MT0001770107.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "SRAG.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "SRAG.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "SRAG.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "SRAG.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "SRAG.SG"
     }
   ],
-  "name": "CRYPTOLOGY ASSET GROUP PLC",
-  "primary_symbol": "MT0001770107.SG",
+  "market_cap_band": "Large Cap",
+  "name": "Samara Asset Group plc",
+  "primary_symbol": "CAGPF",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "sector": "Financials",
+  "summary": "Samara Asset Group plc, an asset manager, invests in crypto assets and crypto companies, and advises blockchain based businesses. It also trades in crypto currencies and tokens. The company is based in Sliema, Malta.",
+  "website": "https://www.samara-ag.com"
 }

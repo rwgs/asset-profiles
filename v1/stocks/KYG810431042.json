@@ -6,8 +6,8 @@
     "figi": "BBG000C0T6W5",
     "isin": "KYG810431042"
   },
-  "industry": "Real Estate Management & Development",
-  "industry_group": "Real Estate",
+  "industry": "Real Estate Development & Services",
+  "industry_group": "Real Estate Development & Services",
   "isin": "KYG810431042",
   "kind": "stock",
   "listings": [
@@ -22,9 +22,14 @@
       "symbol": "QHI.F"
     },
     {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "SHMAY"
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "QHI.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "QHI.SG"
     },
     {
       "currency": "USD",
@@ -32,11 +37,11 @@
       "symbol": "SIOPF"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Micro Cap",
   "name": "Shimao Group Holdings Limited",
   "primary_symbol": "0813.HK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

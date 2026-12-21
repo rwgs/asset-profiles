@@ -6,7 +6,8 @@
     "figi": "BBG00YYZC2R3",
     "isin": "GB00BYP2QJ94"
   },
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "GB00BYP2QJ94",
   "kind": "stock",
   "listings": [
@@ -14,17 +15,29 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "GB00BYP2QJ94.SG"
+    },
+    {
+      "currency": "ZAR",
+      "exchange_mic": "XJSE",
+      "symbol": "KP2.JO"
+    },
+    {
+      "currency": "GBP",
+      "exchange_mic": "XLON",
+      "symbol": "KP2.L"
     }
   ],
-  "name": "KORE POTASH PLC",
+  "market_cap_band": "Micro Cap",
+  "name": "Kore Potash plc",
   "primary_symbol": "GB00BYP2QJ94.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Materials",
-  "summary": "Kore Potash PLC is a potash exploration and development company focused on projects in the Republic of Congo. The company's flagship project is the Kola Potash Project. Kore Potash PLC is headquartered in London, UK."
+  "summary": "Kore Potash PLC is a potash exploration and development company focused on projects in the Republic of Congo. The company's flagship project is the Kola Potash Project. Kore Potash PLC is headquartered in London, UK.",
+  "website": "http://korepotash.com"
 }

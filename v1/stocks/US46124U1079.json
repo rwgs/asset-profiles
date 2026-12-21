@@ -3,10 +3,12 @@
   "country_code": "US",
   "identifiers": {
     "composite_figi": "BBG00VYK28Z1",
+    "cusip": "46124U107",
     "figi": "BBG00VYK2934",
     "isin": "US46124U1079"
   },
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry": "Biotechnology",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "US46124U1079",
   "kind": "stock",
   "listings": [
@@ -16,15 +18,17 @@
       "symbol": "US46124U1079.SG"
     }
   ],
-  "name": "INVENTIVA SA",
+  "market_cap_band": "Micro Cap",
+  "name": "Inventiva S.A.",
   "primary_symbol": "US46124U1079.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Health Care",
-  "summary": "INVENTIVA SA is a clinical-stage biopharmaceutical company focused on the development of oral small molecule therapies for diseases with significant unmet medical needs, particularly in the areas of NASH (nonalcoholic steatohepatitis) and other fibrotic diseases. Their research and development efforts are centered on developing therapies that target specific pathways involved in the pathogenesis of these diseases. Inventiva SA is headquartered in Daix, France."
+  "summary": "INVENTIVA SA is a clinical-stage biopharmaceutical company focused on the development of oral small molecule therapies for diseases with significant unmet medical needs, particularly in the areas of NASH (nonalcoholic steatohepatitis) and other fibrotic diseases. Their research and development efforts are centered on developing therapies that target specific pathways involved in the pathogenesis of these diseases. Inventiva SA is headquartered in Daix, France.",
+  "website": "http://www.inventivapharma.com"
 }

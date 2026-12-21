@@ -2,10 +2,12 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
-    "composite_figi": "BBG000C23BS3",
+    "composite_figi": "BBG00DY5V9Z0",
+    "figi": "BBG00DY5VB12",
     "isin": "DE0005664809"
   },
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry": "Pharmaceuticals",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "DE0005664809",
   "kind": "stock",
   "listings": [
@@ -13,17 +15,74 @@
       "currency": "EUR",
       "exchange_mic": "XLON",
       "symbol": "0IRF.IL"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "EVOTF"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "EVT.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "EVT.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "EVT.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "EVT.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAN",
+      "symbol": "EVT.HA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "EVT.HM"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "EVT.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "EVT.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
+      "symbol": "EVT.TI"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XWBO",
+      "symbol": "EVT.VI"
     }
   ],
-  "name": "EVOTEC AG EVOTEC ORD SHS",
+  "market_cap_band": "Small Cap",
+  "name": "Evotec SE",
   "primary_symbol": "0IRF.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Health Care",
-  "summary": "Evotec SE is a German drug discovery and development company that provides drug discovery solutions to pharmaceutical and biotechnology companies and academic institutions. The company operates in the areas of drug discovery, drug development, and manufacturing. Evotec SE is headquartered in Hamburg, Germany."
+  "summary": "Evotec SE is a German drug discovery and development company that provides drug discovery solutions to pharmaceutical and biotechnology companies and academic institutions. The company operates in the areas of drug discovery, drug development, and manufacturing. Evotec SE is headquartered in Hamburg, Germany.",
+  "website": "http://www.evotec.com"
 }

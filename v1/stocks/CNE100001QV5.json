@@ -3,10 +3,11 @@
   "country_code": "CN",
   "identifiers": {
     "composite_figi": "BBG005TW2FT9",
+    "figi": "BBG000BZGSF4",
     "isin": "CNE100001QV5"
   },
   "industry": "Pharmaceuticals",
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "CNE100001QV5",
   "kind": "stock",
   "listings": [
@@ -24,13 +25,18 @@
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "LP6.F"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "LVZPF"
     }
   ],
   "market_cap_band": "Mid Cap",
   "name": "Livzon Pharmaceutical Group Inc.",
   "primary_symbol": "000513.SZ",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -1,8 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry": "Food & Staples Retailing",
-  "industry_group": "Food & Staples Retailing",
+  "identifiers": {
+    "composite_figi": "BBG00BGK0ND8",
+    "figi": "BBG00BGK0NF6"
+  },
+  "industry": "Grocery & Drug Retail",
+  "industry_group": "Staples Retail",
   "kind": "stock",
   "listings": [
     {
@@ -15,7 +19,7 @@
   "name": "Thanapiriya Public Company Limited",
   "primary_symbol": "TNP-R.BK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

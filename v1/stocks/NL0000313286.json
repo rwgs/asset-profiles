@@ -2,28 +2,52 @@
   "country": "Netherlands",
   "country_code": "NL",
   "identifiers": {
-    "composite_figi": "BBG000BBKVM7",
+    "composite_figi": "BBG00JHVSGC2",
+    "figi": "BBG00JHVSGD1",
     "isin": "NL0000313286"
   },
-  "industry_group": "Food, Beverage & Tobacco",
+  "industry": "Food Products",
+  "industry_group": "Food, Drinks & Tobacco",
   "isin": "NL0000313286",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0DLI.L"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "8AC.DE"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "ACNFF"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XAMS",
+      "symbol": "ACOMO.AS"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XSWX",
       "symbol": "NL0000313286.SW"
     }
   ],
-  "name": "ACOMO NV",
-  "primary_symbol": "NL0000313286.SW",
+  "market_cap_band": "Small Cap",
+  "name": "Acomo N.V.",
+  "primary_symbol": "0DLI.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Staples",
-  "summary": "Acomo NV is a global supplier of natural ingredients and solutions for the food, feed, and specialty chemical industries. The company sources, processes, trades, and distributes a wide range of products, including nuts, seeds, spices, and edible oils. Acomo is headquartered in Rotterdam, Netherlands."
+  "summary": "Acomo N.V., together with its subsidiaries, engages in sourcing, trading, processing, packaging, and distributing conventional and organic food ingredients and solutions for the food and beverage industry in the Netherlands, Germany, other European countries, North America, and internationally. It operates through five segments: Spices and Nuts, Edible Seeds, Organic Ingredients, Tea, and Food Solutions. The Spices and Nuts segment provides tropical products, including pepper, nutmeg, desiccated coconut, shelled and unshelled nuts, dried fruits, dehydrated vegetables, herbs, rice crackers, and snack products. The Edible Seeds segment trades in, processes, and distributes edible seeds, such as poppy, sesame, pumpkin, and flax, as well as sunflower seeds comprising in-kernel and shelled for the snack and retail industries; birdseeds for wildlife; and edible seeds to bakery, spice, and confectionery industries. The Organic Ingredients segment provides a range of organic food products and ingredients in various categories, including cocoa, coffee, fruit and vegetables, edible seeds, nuts and dried fruits, oils, and juice products. The Tea segment trades in, processes, and distributes through warehouses and blending facilities; and monitors and analyzes market development, and shares insight to customers, which include novel appetites for specialty tea. The Food Solutions segment produces and supplies culinary and functional ingredients, plant-based solutions, wet and dry blends, and spice mixes to food companies; and provides product development, manufacturing, packaging, distribution, and inventory management services. It also sells sunflower products under the SunButter brand name. The company was formerly known as Amsterdam Commodities N.V. and changed its name to Acomo N.V. in June 2022. Acomo N.V. was founded in 1908 and is based in Rotterdam, the Netherlands.",
+  "website": "http://www.acomo.nl"
 }

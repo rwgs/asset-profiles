@@ -7,7 +7,7 @@
     "isin": "DE0006070006"
   },
   "industry": "Construction & Engineering",
-  "industry_group": "Capital Goods",
+  "industry_group": "Industrial Goods",
   "isin": "DE0006070006",
   "kind": "stock",
   "listings": [
@@ -52,6 +52,18 @@
       "symbol": "HOT.MU"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "HOT.SG"
+    },
+    {
+      "currency": "CHF",
+      "exchange_mic": "XSWX",
+      "symbol": "HOT.SW"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "HOT.TI"
     },
     {
@@ -60,11 +72,11 @@
       "symbol": "HOT.VI"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Large Cap",
   "name": "HOCHTIEF Aktiengesellschaft",
   "primary_symbol": "HOCFF",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -6,8 +6,8 @@
     "figi": "BBG000FCM216",
     "isin": "PTPTI0AM0006"
   },
-  "industry": "Paper & Forest Products",
-  "industry_group": "Materials",
+  "industry": "Paper & Wood Products",
+  "industry_group": "Basic Materials",
   "isin": "PTPTI0AM0006",
   "kind": "stock",
   "listings": [
@@ -18,6 +18,11 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "PO9.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "PO9.F"
     },
@@ -25,13 +30,18 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "PO9.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "POELF"
     }
   ],
   "market_cap_band": "Mid Cap",
   "name": "Navigator Company SA",
   "primary_symbol": "NVG.LS",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

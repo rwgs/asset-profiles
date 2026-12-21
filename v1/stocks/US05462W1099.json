@@ -1,12 +1,14 @@
 {
-  "country": "Singapore",
-  "country_code": "SG",
+  "country": "India",
+  "country_code": "IN",
   "identifiers": {
+    "composite_figi": "BBG000FVQNL2",
     "cusip": "05462W109",
+    "figi": "BBG000FVQP19",
     "isin": "US05462W1099"
   },
   "industry": "Banks",
-  "industry_group": "Banks",
+  "industry_group": "Banking",
   "isin": "US05462W1099",
   "kind": "stock",
   "listings": [
@@ -29,19 +31,24 @@
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "UZC.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "UZC.SG"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "Axis Bank Limited Sponsored GDR RegS",
   "primary_symbol": "AXB.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "AXIS BANK LIMITED GDR EACH REPR is a financial institution providing a range of banking and financial services. The bank offers services such as retail and corporate banking, treasury operations, and investment banking. Axis Bank is based in India.",
+  "summary": "Axis Bank Limited Sponsored GDR RegS is a financial institution providing a range of banking and financial services. The bank offers services such as retail and corporate banking, treasury operations, and investment banking. Axis Bank is based in India.",
   "website": "http://www.axisbank.com"
 }

@@ -2,13 +2,20 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG00JHVSJJ9",
+    "figi": "BBG00JHVSJK7",
     "isin": "IT0000084043"
   },
   "industry": "Construction & Engineering",
-  "industry_group": "Capital Goods",
+  "industry_group": "Industrial Goods",
   "isin": "IT0000084043",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0DNS.L"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XMIL",
@@ -20,11 +27,11 @@
       "symbol": "IT0000084043.SW"
     }
   ],
-  "market_cap_band": "Micro Cap",
+  "market_cap_band": "Nano Cap",
   "name": "Autostrade Meridionali S.p.A.",
-  "primary_symbol": "AUTME.MI",
+  "primary_symbol": "0DNS.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

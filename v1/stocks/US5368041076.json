@@ -7,7 +7,8 @@
     "figi": "BBG000Q7JZ89",
     "isin": "US5368041076"
   },
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "US5368041076",
   "kind": "stock",
   "listings": [
@@ -20,17 +21,29 @@
       "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "L4T.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "L4T.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "LTUM"
     }
   ],
-  "name": "LITHIUM CORP.  DL -,001",
+  "market_cap_band": "Nano Cap",
+  "name": "Lithium Corporation",
   "primary_symbol": "L4T.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Materials",
-  "summary": "LITHIUM CORP. DL -,001 is a company focused on the exploration and development of lithium projects. The company aims to supply the growing demand for lithium used in batteries and other applications. The company is based in Vancouver, Canada."
+  "summary": "LITHIUM CORP. DL -,001 is a company focused on the exploration and development of lithium projects. The company aims to supply the growing demand for lithium used in batteries and other applications. The company is based in Vancouver, Canada.",
+  "website": "http://www.lithiumcorporation.com"
 }

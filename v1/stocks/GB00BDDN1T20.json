@@ -5,7 +5,8 @@
     "composite_figi": "BBG000K3FB45",
     "isin": "GB00BDDN1T20"
   },
-  "industry_group": "Diversified Financials",
+  "industry": "Professional Services",
+  "industry_group": "Business Services",
   "isin": "GB00BDDN1T20",
   "kind": "stock",
   "listings": [
@@ -13,17 +14,24 @@
       "currency": "GBP",
       "exchange_mic": "XSWX",
       "symbol": "GB00BDDN1T20.SW"
+    },
+    {
+      "currency": "GBP",
+      "exchange_mic": "XLON",
+      "symbol": "XPS.L"
     }
   ],
-  "name": "XPS PENSIONS GROUP PLC",
+  "market_cap_band": "Small Cap",
+  "name": "XPS Pensions Group plc",
   "primary_symbol": "GB00BDDN1T20.SW",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Financials",
-  "summary": "XPS Pensions Group PLC provides a range of pension and employee benefits services in the UK. The company offers actuarial, administration, investment consulting, and defined contribution consulting services to pension schemes and employers. XPS Pensions Group is headquartered in Reading, UK."
+  "sector": "Industrials",
+  "summary": "XPS Pensions Group PLC provides a range of pension and employee benefits services in the UK. The company offers actuarial, administration, investment consulting, and defined contribution consulting services to pension schemes and employers. XPS Pensions Group is headquartered in Reading, UK.",
+  "website": "http://www.xpsgroup.com"
 }

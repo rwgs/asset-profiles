@@ -2,11 +2,12 @@
   "country": "Guernsey",
   "country_code": "GG",
   "identifiers": {
-    "composite_figi": "BBG000D22J79",
+    "composite_figi": "BBG000H6N1D5",
+    "figi": "BBG000H6N4W8",
     "isin": "GG00BMX4VR69"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "GG00BMX4VR69",
   "kind": "stock",
   "listings": [
@@ -14,6 +15,16 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "GG00BMX4VR69.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "LMK1.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "LMK1.MU"
     },
     {
       "currency": "GBP",
@@ -26,10 +37,11 @@
       "symbol": "LNDLF"
     }
   ],
+  "market_cap_band": "Nano Cap",
   "name": "Landore Resources Limited",
   "primary_symbol": "GG00BMX4VR69.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

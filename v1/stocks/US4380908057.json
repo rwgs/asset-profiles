@@ -2,18 +2,20 @@
   "country": "Taiwan, Province of China",
   "country_code": "TW",
   "identifiers": {
+    "composite_figi": "BBG000BYKRB8",
     "cusip": "438090805",
+    "figi": "BBG000BYKTK4",
     "isin": "US4380908057"
   },
-  "industry": "Electronic Equipment, Instruments & Components",
-  "industry_group": "Technology Hardware & Equipment",
+  "industry": "Electronic Components & Instruments",
+  "industry_group": "Hardware & Electronics",
   "isin": "US4380908057",
   "kind": "stock",
   "listings": [
     {
-      "currency": "TWD",
-      "exchange_mic": "XTAI",
-      "symbol": "2317.TW"
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "HHP2.BE"
     },
     {
       "currency": "EUR",
@@ -38,9 +40,9 @@
   ],
   "market_cap_band": "Large Cap",
   "name": "Hon Hai Precision Industry Co., Ltd. Sponsored GDR RegS",
-  "primary_symbol": "2317.TW",
+  "primary_symbol": "HHP2.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

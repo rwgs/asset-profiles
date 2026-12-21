@@ -2,9 +2,12 @@
   "country": "Spain",
   "country_code": "ES",
   "identifiers": {
+    "composite_figi": "BBG000J16M56",
+    "figi": "BBG000J16N90",
     "isin": "ES0148396007"
   },
-  "industry_group": "Retailing",
+  "industry": "Specialty Retail",
+  "industry_group": "Retail",
   "isin": "ES0148396007",
   "kind": "stock",
   "listings": [
@@ -15,8 +18,73 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XMIL",
+      "symbol": "1ITX.MI"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "IDEXF"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMAD",
+      "symbol": "ITX.MC"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMIL",
+      "symbol": "ITX.MI"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XWBO",
+      "symbol": "ITX.VI"
+    },
+    {
+      "currency": "PLN",
+      "exchange_mic": "XWAR",
+      "symbol": "ITX.WA"
+    },
+    {
+      "currency": "MXN",
+      "exchange_mic": "XMEX",
+      "symbol": "ITXN.MX"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "IXD1.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XETR",
       "symbol": "IXD1.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "IXD1.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "IXD1.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAN",
+      "symbol": "IXD1.HA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "IXD1.HM"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "IXD1.MU"
     },
     {
       "currency": "EUR",
@@ -28,12 +96,13 @@
   "name": "Industria de Diseno Textil, S.A.",
   "primary_symbol": "0QWI.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "Industria de Diseño Textil, S.A. (Inditex) is a Spanish multinational clothing retailer that operates a portfolio of fashion brands, including Zara, Massimo Dutti, and Pull&Bear. The company designs, manufactures, and distributes clothing, footwear, and accessories through a global network of stores and online platforms. Inditex is headquartered in Arteixo, Spain."
+  "summary": "Industria de Diseño Textil, S.A. (Inditex) is a Spanish multinational clothing retailer that operates a portfolio of fashion brands, including Zara, Massimo Dutti, and Pull&Bear. The company designs, manufactures, and distributes clothing, footwear, and accessories through a global network of stores and online platforms. Inditex is headquartered in Arteixo, Spain.",
+  "website": "http://www.inditex.com"
 }

@@ -2,10 +2,12 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
+    "composite_figi": "BBG00GVJFZL1",
+    "figi": "BBG00NRVXKB8",
     "isin": "DE000A0Z23Q5"
   },
   "industry": "IT Services",
-  "industry_group": "Software & Services",
+  "industry_group": "Software & IT Services",
   "isin": "DE000A0Z23Q5",
   "kind": "stock",
   "listings": [
@@ -43,13 +45,23 @@
       "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "ADN1.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "ADN1.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "ADSGF"
     }
   ],
   "market_cap_band": "Small Cap",
   "name": "adesso SE",
   "primary_symbol": "0N5I.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

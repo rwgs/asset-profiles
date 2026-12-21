@@ -2,10 +2,12 @@
   "country": "Netherlands",
   "country_code": "NL",
   "identifiers": {
+    "composite_figi": "BBG000C0NCQ5",
+    "figi": "BBG000C0ND74",
     "isin": "NL0000337319"
   },
   "industry": "Construction & Engineering",
-  "industry_group": "Capital Goods",
+  "industry_group": "Industrial Goods",
   "isin": "NL0000337319",
   "kind": "stock",
   "listings": [
@@ -21,26 +23,46 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "BGPA.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "BGPA.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "BGPA.F"
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "BGPA.MU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "BGPA.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "KBAGF"
     }
   ],
-  "market_cap_band": "Small Cap",
+  "market_cap_band": "Mid Cap",
   "name": "Koninklijke BAM Groep NV",
   "primary_symbol": "0LNQ.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Industrials",
-  "summary": "Koninklijke BAM Groep nv is a Dutch construction company. The company undertakes civil engineering, general building, industrial construction, and property development projects. Koninklijke BAM Groep is headquartered in Bunnik, Netherlands",
+  "summary": "Koninklijke BAM Groep nv is a Dutch construction company. The company undertakes civil engineering, general building, industrial construction, and property development projects. Koninklijke BAM Groep is headquartered in Bunnik, Netherlands.",
   "website": "http://www.bam.com"
 }

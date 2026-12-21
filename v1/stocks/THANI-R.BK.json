@@ -1,8 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry": "Consumer Finance",
-  "industry_group": "Diversified Financials",
+  "identifiers": {
+    "composite_figi": "BBG000FT0TB3",
+    "figi": "BBG000FT0V91"
+  },
+  "industry": "Consumer Lending",
+  "industry_group": "Investing, Lending & Payments",
   "kind": "stock",
   "listings": [
     {
@@ -11,11 +15,11 @@
       "symbol": "THANI-R.BK"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Small Cap",
   "name": "Ratchthani Leasing Public Company Limited",
   "primary_symbol": "THANI-R.BK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

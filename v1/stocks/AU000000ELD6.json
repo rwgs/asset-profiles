@@ -7,8 +7,8 @@
     "figi": "BBG000BKCW80",
     "isin": "AU000000ELD6"
   },
-  "industry": "Household Products",
-  "industry_group": "Household & Personal Products",
+  "industry": "Food Products",
+  "industry_group": "Food, Drinks & Tobacco",
   "isin": "AU000000ELD6",
   "kind": "stock",
   "listings": [
@@ -16,13 +16,23 @@
       "currency": "AUD",
       "exchange_mic": "XASX",
       "symbol": "ELD.AX"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "FTZ.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "FTZ.HM"
     }
   ],
   "market_cap_band": "Small Cap",
   "name": "Elders Limited",
   "primary_symbol": "ELD.AX",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

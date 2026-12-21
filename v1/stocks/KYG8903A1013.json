@@ -1,34 +1,38 @@
 {
-  "country": "United States",
-  "country_code": "US",
+  "country": "China",
+  "country_code": "CN",
   "identifiers": {
-    "composite_figi": "BBG00R9J5LT6",
-    "cusip": "G8903A101",
-    "figi": "BBG00R9J5LT6",
+    "composite_figi": "BBG00Q70P6Z5",
+    "figi": "BBG00R27X2Q3",
     "isin": "KYG8903A1013"
   },
-  "industry": "Specialty Retail",
-  "industry_group": "Retailing",
+  "industry": "Real Estate Development & Services",
+  "industry_group": "Real Estate Development & Services",
   "isin": "KYG8903A1013",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "HKD",
+      "exchange_mic": "XHKG",
+      "symbol": "9928.HK"
+    },
     {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "TNHDF"
     }
   ],
-  "market_cap_band": "Large Cap",
+  "market_cap_band": "Micro Cap",
   "name": "Times Neighborhood Holdings Limited",
-  "primary_symbol": "TNHDF",
+  "primary_symbol": "9928.HK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Consumer Discretionary",
-  "summary": "Times Neighborhood Holdings Limited, established in 1998 and based in Guangzhou, China, functions as a multifaceted service provider primarily focused on property management and a wide array of associated offerings across the People's Republic of China.",
-  "website": "http://www.rh.com"
+  "sector": "Real Estate",
+  "summary": "Times Neighborhood Holdings Limited provides property management, community value-added, and other professional services in the People's Republic of China, including property management for residential, industrial park, and public buildings, as well as sales assistance and housing agency services.",
+  "website": "https://www.timesneighborhood.cn"
 }

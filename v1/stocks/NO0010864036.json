@@ -3,28 +3,41 @@
   "country_code": "NO",
   "identifiers": {
     "composite_figi": "BBG00Z1RQFK7",
-    "figi": "BBG00Z1RQFP2",
+    "figi": "BBG00Z1RQFQ1",
     "isin": "NO0010864036"
   },
-  "industry_group": "Commercial & Professional Services",
+  "industry": "Construction & Engineering",
+  "industry_group": "Industrial Goods",
   "isin": "NO0010864036",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "72G.MU"
+    },
+    {
+      "currency": "NOK",
+      "exchange_mic": "XOSL",
+      "symbol": "ININ.OL"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "NO0010864036.SG"
     }
   ],
-  "name": "ININ GROUP AS",
-  "primary_symbol": "NO0010864036.SG",
+  "market_cap_band": "Micro Cap",
+  "name": "Inin Group AS",
+  "primary_symbol": "72G.MU",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Industrials",
-  "summary": "ININ GROUP AS is an industrial investment company focused on infrastructure and industry services. They invest in and develop companies within sectors such as renewable energy, infrastructure maintenance, and industrial services. ININ GROUP AS is headquartered in Oslo, Norway."
+  "summary": "ININ GROUP AS is an industrial investment company focused on infrastructure and industry services. They invest in and develop companies within sectors such as renewable energy, infrastructure maintenance, and industrial services. ININ GROUP AS is headquartered in Oslo, Norway.",
+  "website": "https://inin.no"
 }

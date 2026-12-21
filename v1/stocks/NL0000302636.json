@@ -2,10 +2,12 @@
   "country": "Netherlands",
   "country_code": "NL",
   "identifiers": {
+    "composite_figi": "BBG00JHW0JP0",
+    "figi": "BBG00JVX98B2",
     "isin": "NL0000302636"
   },
   "industry": "Banks",
-  "industry_group": "Diversified Financials",
+  "industry_group": "Banking",
   "isin": "NL0000302636",
   "kind": "stock",
   "listings": [
@@ -16,8 +18,23 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XSWX",
+      "symbol": "NL0000302636.SW"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "VA3.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "VA3.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "VA3.MU"
     },
     {
       "currency": "EUR",
@@ -30,17 +47,17 @@
       "symbol": "VLK.AS"
     }
   ],
-  "market_cap_band": "Small Cap",
+  "market_cap_band": "Mid Cap",
   "name": "Van Lanschot Kempen NV cert. of shs",
   "primary_symbol": "0O4B.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "VAN LANSCHOT KEMPEN NV is a wealth management company based in the Netherlands, offering private banking, asset management, and merchant banking services. The firm caters to high-net-worth individuals, institutions, and corporate clients. Their headquarters are located in Amsterdam, Netherlands.",
+  "summary": "Van Lanschot Kempen NV cert. of shs is a wealth management company based in the Netherlands, offering private banking, asset management, and merchant banking services. The firm caters to high-net-worth individuals, institutions, and corporate clients. Their headquarters are located in Amsterdam, Netherlands.",
   "website": "http://www.vanlanschotkempen.com"
 }

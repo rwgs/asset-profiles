@@ -1,27 +1,47 @@
 {
-  "country": "Canada",
-  "country_code": "CA",
+  "country": "United States",
+  "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG000LGJCN8",
+    "composite_figi": "BBG004H0WV17",
     "cusip": "724112107",
+    "figi": "BBG004H0WV26",
     "isin": "CA7241121077"
   },
+  "industry": "Oil, Gas & Fuels",
+  "industry_group": "Energy Production & Services",
   "isin": "CA7241121077",
   "kind": "stock",
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "2LA.F"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "BKBEF"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "CA7241121077.SG"
+    },
+    {
+      "currency": "CAD",
+      "exchange_mic": "XTSE",
+      "symbol": "PIPE.TO"
     }
   ],
-  "name": "PIPESTONE ENERGY CORP",
-  "primary_symbol": "CA7241121077.SG",
+  "name": "Pipestone Energy",
+  "primary_symbol": "2LA.F",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "sector": "Energy",
+  "summary": "Pipestone Energy is a company listed on the Toronto Stock Exchange under the ticker PIPE and traded in CAD. It is classified in the Energy sector (Oil, Gas & Fuels). Its country is United States."
 }

@@ -3,14 +3,19 @@
   "country_code": "DE",
   "identifiers": {
     "composite_figi": "BBG000BSBVW9",
-    "figi": "BBG000BSBX28",
+    "figi": "BBG000BSBY35",
     "isin": "DE000A1A6WE6"
   },
-  "industry": "Health Care Providers & Services",
-  "industry_group": "Health Care Equipment & Services",
+  "industry": "Health Care Providers",
+  "industry_group": "Health Care Equipment & Providers",
   "isin": "DE000A1A6WE6",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "AJ91.BE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XETR",
@@ -18,21 +23,36 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "AJ91.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "AJ91.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "AJ91.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "AJ91.SG"
     }
   ],
   "market_cap_band": "Micro Cap",
   "name": "DocCheck AG",
-  "primary_symbol": "AJ91.DE",
+  "primary_symbol": "AJ91.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Health Care",
-  "summary": "DocCheck AG provides marketing, customer relationship management, and e-commerce services for the healthcare sector in Europe. The company operates DocCheck portal for exchanging information on the Internet, and online and e-commerce services for healthcare market players. It also develops and implements communication strategies for new and traditional media on healthcare and business-to-business sectors; and promotes healthcare startups through seed funding. DocCheck AG is based in Cologne, Germany.",
+  "summary": "DOCCHECK AG NA O.N. is a German company that operates an online platform for healthcare professionals. The platform provides information, networking opportunities, and e-commerce services for doctors, pharmacists, and other healthcare professionals. DocCheck AG is headquartered in Cologne, Germany.",
   "website": "http://www.doccheck.ag"
 }

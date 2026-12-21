@@ -2,17 +2,39 @@
   "country": "Belgium",
   "country_code": "BE",
   "identifiers": {
-    "composite_figi": "BBG000BKZ8W1",
+    "composite_figi": "BBG000R2FP67",
+    "figi": "BBG000R2FQK9",
     "isin": "BE0974256852"
   },
-  "industry_group": "Food & Staples Retailing",
+  "industry": "Grocery & Drug Retail",
+  "industry_group": "Staples Retail",
   "isin": "BE0974256852",
   "kind": "stock",
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0N4Y.IL"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSWX",
       "symbol": "BE0974256852.SW"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBRU",
+      "symbol": "COLR.BR"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XWBO",
+      "symbol": "COLR.VI"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "CUYTF"
     },
     {
       "currency": "EUR",
@@ -23,17 +45,29 @@
       "currency": "EUR",
       "exchange_mic": "XDUS",
       "symbol": "EFC1.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "EFC1.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "EFC1.SG"
     }
   ],
-  "name": "COLRUYT SA",
-  "primary_symbol": "BE0974256852.SW",
+  "market_cap_band": "Mid Cap",
+  "name": "ETABLISSEMENTEN FRANZ COLRUYT N",
+  "primary_symbol": "0N4Y.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Staples",
-  "summary": "COLRUYT SA is a Belgian retail corporation engaged in the distribution of food and non-food products in Belgium, France, and Luxembourg, with headquarters in Halle, Belgium. The company operates various store formats, including supermarkets, hypermarkets, and convenience stores, under brands like Colruyt, Okay, and Bio-Planet. Their business model centers on offering competitive prices and a wide assortment of products to consumers."
+  "summary": "Etablissementen Franz Colruyt N.V. is a Belgian retail company that operates supermarkets and other retail formats. It focuses on offering competitive prices and quality products. The company is headquartered in Halle, Belgium.",
+  "website": "https://www.colruytgroup.com"
 }

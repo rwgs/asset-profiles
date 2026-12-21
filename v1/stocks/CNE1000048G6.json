@@ -7,7 +7,7 @@
     "isin": "CNE1000048G6"
   },
   "industry": "Biotechnology",
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "CNE1000048G6",
   "kind": "stock",
   "listings": [
@@ -15,13 +15,28 @@
       "currency": "HKD",
       "exchange_mic": "XHKG",
       "symbol": "9995.HK"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "REG.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "REG.F"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "REGMF"
     }
   ],
   "market_cap_band": "Mid Cap",
   "name": "RemeGen Co., Ltd.",
   "primary_symbol": "9995.HK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

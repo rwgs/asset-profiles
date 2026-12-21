@@ -1,29 +1,36 @@
 {
-  "country": "Hong Kong",
-  "country_code": "HK",
+  "country": "United States",
+  "country_code": "US",
   "identifiers": {
     "cusip": "826598500",
     "isin": "US8265985007"
   },
-  "industry_group": "Energy",
+  "industry": "Software",
+  "industry_group": "Software & IT Services",
   "isin": "US8265985007",
   "kind": "stock",
   "listings": [
     {
-      "currency": "MYR",
-      "exchange_mic": "XKLS",
-      "symbol": "0223.KL"
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "SASI"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "US8265985007.SG"
     }
   ],
-  "name": "SAMAIDEN",
-  "primary_symbol": "0223.KL",
+  "market_cap_band": "Nano Cap",
+  "name": "Sigma Additive Solutions Inc.",
+  "primary_symbol": "SASI",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Energy",
-  "summary": "SAMAIDEN provides engineering, procurement, construction, and commissioning (EPCC) services for renewable energy projects, particularly in the solar power sector. They offer services such as solar power plant design, installation, and maintenance. The company focuses on promoting sustainable energy solutions and reducing carbon emissions."
+  "sector": "Information Technology",
+  "summary": "Sigma Additive Solutions Inc. develops and sells quality assurance software to the additive manufacturing industry. Their solutions focus on real-time monitoring and analysis of the 3D printing process. Sigma Additive Solutions is headquartered in Santa Fe, New Mexico."
 }

@@ -8,7 +8,7 @@
     "isin": "US0865161014"
   },
   "industry": "Specialty Retail",
-  "industry_group": "Retailing",
+  "industry_group": "Retail",
   "isin": "US0865161014",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,11 @@
       "currency": "USD",
       "exchange_mic": "XNYS",
       "symbol": "BBY"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0R18.L"
     },
     {
       "currency": "MXN",
@@ -31,6 +36,11 @@
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "BUY.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "BUY.DE"
     },
     {
       "currency": "EUR",
@@ -57,7 +67,7 @@
   "name": "Best Buy Co., Inc.",
   "primary_symbol": "BBY",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

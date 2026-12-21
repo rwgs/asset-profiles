@@ -2,20 +2,15 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
-    "composite_figi": "BBG00GFQTHF5",
-    "figi": "BBG00GFQTHG4",
+    "composite_figi": "BBG009YTYWV7",
+    "figi": "BBG009YTYX09",
     "isin": "DE0006062144"
   },
   "industry": "Chemicals",
-  "industry_group": "Materials",
+  "industry_group": "Basic Materials",
   "isin": "DE0006062144",
   "kind": "stock",
   "listings": [
-    {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "1CO1.F"
-    },
     {
       "currency": "EUR",
       "exchange_mic": "XETR",
@@ -42,17 +37,14 @@
       "symbol": "1COV.SG"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "1COV.TI"
     },
     {
       "currency": "EUR",
       "exchange_mic": "XWBO",
       "symbol": "1COV.VI"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "COVTY"
     },
     {
       "currency": "USD",
@@ -67,9 +59,9 @@
   ],
   "market_cap_band": "Large Cap",
   "name": "Covestro AG",
-  "primary_symbol": "1CO1.F",
+  "primary_symbol": "1COV.DE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

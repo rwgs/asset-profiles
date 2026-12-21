@@ -1,7 +1,12 @@
 {
   "country": "United Kingdom",
   "country_code": "GB",
-  "industry_group": "Banks",
+  "identifiers": {
+    "composite_figi": "BBG000C1F4R9",
+    "figi": "BBG000C1F8S9"
+  },
+  "industry": "Banks",
+  "industry_group": "Banking",
   "kind": "stock",
   "listings": [
     {
@@ -10,15 +15,17 @@
       "symbol": "HBC2.HM"
     }
   ],
-  "name": "HSBC HLDGS PLC ADR/5DL-50",
+  "market_cap_band": "Mega Cap",
+  "name": "HSBC Holdings Plc",
   "primary_symbol": "HBC2.HM",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "HSBC Holdings plc is a global banking and financial services organization. The company provides a wide range of financial services to individuals, businesses, and institutions, including retail banking, commercial banking, investment banking, and wealth management. HSBC is headquartered in London, United Kingdom."
+  "summary": "HSBC Holdings plc is a global banking and financial services organization. The company provides a wide range of financial services to individuals, businesses, and institutions, including retail banking, commercial banking, investment banking, and wealth management. HSBC is headquartered in London, United Kingdom.",
+  "website": "http://www.hsbc.com"
 }

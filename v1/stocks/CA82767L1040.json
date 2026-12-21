@@ -7,7 +7,8 @@
     "figi": "BBG00XTVMNX6",
     "isin": "CA82767L1040"
   },
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "CA82767L1040",
   "kind": "stock",
   "listings": [
@@ -15,17 +16,29 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "CA82767L1040.SG"
+    },
+    {
+      "currency": "CAD",
+      "exchange_mic": "XCNQ",
+      "symbol": "SLV.CN"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "SLVDF"
     }
   ],
-  "name": "SILVER DOLLAR RESOURCES INC",
+  "market_cap_band": "Nano Cap",
+  "name": "Silver Dollar Resources Inc.",
   "primary_symbol": "CA82767L1040.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Materials",
-  "summary": "Silver Dollar Resources Inc. is a mineral exploration company focused on silver and gold properties in Mexico and Canada. The company is exploring for high-grade silver and gold deposits. They are headquartered in Vancouver, Canada."
+  "summary": "Silver Dollar Resources Inc. is a mineral exploration company focused on silver and gold properties in Mexico and Canada. The company is exploring for high-grade silver and gold deposits. They are headquartered in Vancouver, Canada.",
+  "website": "http://silverdollarresources.com"
 }

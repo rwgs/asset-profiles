@@ -6,8 +6,8 @@
     "figi": "BBG000GH1QY8",
     "isin": "AU000000BMN9"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Oil, Gas & Fuels",
+  "industry_group": "Energy Production & Services",
   "isin": "AU000000BMN9",
   "kind": "stock",
   "listings": [
@@ -32,6 +32,11 @@
       "symbol": "BH6.MU"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "BH6.SG"
+    },
+    {
       "currency": "AUD",
       "exchange_mic": "XASX",
       "symbol": "BMN.AX"
@@ -42,17 +47,17 @@
       "symbol": "BNNLF"
     }
   ],
-  "market_cap_band": "Micro Cap",
-  "name": "BANNERMAN RES LTD",
+  "market_cap_band": "Small Cap",
+  "name": "Bannerman Resources Limited",
   "primary_symbol": "BH6.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Materials",
+  "sector": "Energy",
   "summary": "Bannerman Resources Ltd is an Australian-based uranium development company focused on its Etango Uranium Project in Namibia. The company is involved in exploration, evaluation, and development activities.",
   "website": "http://www.bannermanresources.com.au"
 }

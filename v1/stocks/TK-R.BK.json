@@ -1,8 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry": "Consumer Finance",
-  "industry_group": "Diversified Financials",
+  "identifiers": {
+    "composite_figi": "BBG000BSX6Z7",
+    "figi": "BBG000BSX7Q5"
+  },
+  "industry": "Consumer Lending",
+  "industry_group": "Investing, Lending & Payments",
   "kind": "stock",
   "listings": [
     {
@@ -15,7 +19,7 @@
   "name": "Thitikorn Public Company Limited",
   "primary_symbol": "TK-R.BK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

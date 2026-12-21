@@ -5,8 +5,8 @@
     "cusip": "92765F108",
     "isin": "US92765F1084"
   },
-  "industry": "Building Products",
-  "industry_group": "Capital Goods",
+  "industry": "Machinery",
+  "industry_group": "Industrial Goods",
   "isin": "US92765F1084",
   "kind": "stock",
   "listings": [
@@ -14,13 +14,38 @@
       "currency": "USD",
       "exchange_mic": "XNYS",
       "symbol": "RYI"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "VIRX"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "RYI.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "RYI.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "RYI.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "US92765F1084.SG"
     }
   ],
   "market_cap_band": "Small Cap",
   "name": "Ryerson Holding Corporation",
   "primary_symbol": "RYI",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

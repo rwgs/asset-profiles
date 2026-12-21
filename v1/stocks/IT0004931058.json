@@ -2,10 +2,12 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG00YRWXM82",
+    "figi": "BBG00YRWXMB8",
     "isin": "IT0004931058"
   },
   "industry": "Construction & Engineering",
-  "industry_group": "Energy",
+  "industry_group": "Industrial Goods",
   "isin": "IT0004931058",
   "kind": "stock",
   "listings": [
@@ -21,8 +23,28 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "3OY1.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "3OY1.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "3OY1.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "3OY1.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMIL",
+      "symbol": "MAIRE.MI"
     },
     {
       "currency": "EUR",
@@ -30,17 +52,17 @@
       "symbol": "MT.MI"
     }
   ],
-  "market_cap_band": "Small Cap",
-  "name": "MAIRE TECNIMONT SPA MAIRE TECNI",
+  "market_cap_band": "Mid Cap",
+  "name": "MAIRE S.p.A.",
   "primary_symbol": "0QEP.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Energy",
+  "sector": "Industrials",
   "summary": "Maire Tecnimont S.p.A. is an Italian engineering, procurement, and construction (EPC) contractor focused on the energy, petrochemicals, and infrastructure sectors. The company provides a range of services, including plant design, engineering, procurement, construction, and project management, with a focus on sustainability and energy transition solutions. Maire Tecnimont is headquartered in Milan, Italy.",
-  "website": "http://www.mairetecnimont.com"
+  "website": "https://www.groupmaire.com"
 }

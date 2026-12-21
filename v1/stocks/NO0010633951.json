@@ -3,13 +3,24 @@
   "country_code": "NO",
   "identifiers": {
     "composite_figi": "BBG00N8TQ357",
-    "figi": "BBG00N8TQ393",
+    "figi": "BBG00N8TQ366",
     "isin": "NO0010633951"
   },
-  "industry_group": "Diversified Financials",
+  "industry": "Consumer Lending",
+  "industry_group": "Investing, Lending & Payments",
   "isin": "NO0010633951",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "B28.F"
+    },
+    {
+      "currency": "NOK",
+      "exchange_mic": "XOSL",
+      "symbol": "B2I.OL"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XSTU",
@@ -21,15 +32,17 @@
       "symbol": "NO0010633951.SW"
     }
   ],
-  "name": "B2 HOLDING ASA",
-  "primary_symbol": "NO0010633951.SG",
+  "market_cap_band": "Small Cap",
+  "name": "B2 Impact ASA",
+  "primary_symbol": "B28.F",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "B2Holding ASA is a debt purchase and collection company. The company acquires and manages portfolios of non-performing loans (NPLs) across Europe. B2Holding ASA is headquartered in Oslo, Norway."
+  "summary": "B2 Impact ASA, together with its subsidiaries, provides various debt solutions in Norway and internationally. The company's business consists of purchase, management, and collection of unsecured and secured non-performing loans. It also provides debt purchase and collection, and third-party debt collection services; and telemarketing, fraud prevention, and credit information services. The company was formerly known as B2Holding SAS and changed its name to B2 Impact ASA in September 2023. B2 Impact ASA was incorporated in 2008 and is headquartered in Oslo, Norway.",
+  "website": "https://www.b2-impact.com"
 }

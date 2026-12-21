@@ -2,50 +2,27 @@
   "country": "Spain",
   "country_code": "ES",
   "identifiers": {
-    "composite_figi": "BBG000CVRFP7",
+    "composite_figi": "BBG000FGQ2C1",
     "cusip": "059568105",
-    "figi": "BBG000CVRG57",
+    "figi": "BBG000FGQ2C1",
     "isin": "US0595681059"
   },
   "industry": "Banks",
-  "industry_group": "Banks",
+  "industry_group": "Banking",
   "isin": "US0595681059",
   "kind": "stock",
   "listings": [
     {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "BDSB.F"
-    },
-    {
-      "symbol": "BDSB.TI"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "BNDSF"
-    },
-    {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "BNDSY"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XMAD",
-      "symbol": "SAB.MC"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XWBO",
-      "symbol": "SAB.VI"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Large Cap",
   "name": "Banco de Sabadell, S.A.",
-  "primary_symbol": "BDSB.F",
+  "primary_symbol": "BNDSY",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

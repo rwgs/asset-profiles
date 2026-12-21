@@ -6,7 +6,8 @@
     "cusip": "68752A104",
     "isin": "CA68752A1049"
   },
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "CA68752A1049",
   "kind": "stock",
   "listings": [
@@ -14,17 +15,24 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "CA68752A1049.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "ORSUF"
     }
   ],
-  "name": "ORSU METALS CORP",
+  "market_cap_band": "Nano Cap",
+  "name": "Orsu Metals Corporation",
   "primary_symbol": "CA68752A1049.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Materials",
-  "summary": "Orsu Metals Corp. is a mineral exploration company focused on exploring and developing the Sergeevskoe gold project in Russia. The company aims to develop a significant gold resource at the Sergeevskoe project. The company is based in Vancouver, Canada."
+  "summary": "Orsu Metals Corp. is a mineral exploration company focused on exploring and developing the Sergeevskoe gold project in Russia. The company aims to develop a significant gold resource at the Sergeevskoe project. The company is based in Vancouver, Canada.",
+  "website": "http://www.orsumetals.com"
 }

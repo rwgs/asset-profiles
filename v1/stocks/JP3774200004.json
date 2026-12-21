@@ -2,25 +2,36 @@
   "country": "Japan",
   "country_code": "JP",
   "identifiers": {
-    "composite_figi": "BBG0122MVVP3",
+    "composite_figi": "BBG000BH0115",
+    "figi": "BBG000BH01Q8",
     "isin": "JP3774200004"
   },
-  "industry": "Industrial Conglomerates",
-  "industry_group": "Capital Goods",
+  "industry": "Conglomerates",
+  "industry_group": "Industrial Goods",
   "isin": "JP3774200004",
   "kind": "stock",
   "listings": [
     {
+      "currency": "JPY",
+      "exchange_mic": "XJPX",
+      "symbol": "9042.T"
+    },
+    {
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "HKY.F"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "HYUHF"
     }
   ],
   "market_cap_band": "Mid Cap",
   "name": "Hankyu Hanshin Holdings, Inc.",
-  "primary_symbol": "HKY.F",
+  "primary_symbol": "9042.T",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -1,10 +1,12 @@
 {
-  "country": "Australia",
-  "country_code": "AU",
+  "country": "China",
+  "country_code": "CN",
   "identifiers": {
     "composite_figi": "BBG000DB9DT1",
     "figi": "BBG000DB9K24"
   },
+  "industry": "Power Producers & Renewables",
+  "industry_group": "Utilities",
   "kind": "stock",
   "listings": [
     {
@@ -13,13 +15,16 @@
       "symbol": "CR9.BE"
     }
   ],
-  "name": "CHINA RECYCL. NEW DL-,001",
+  "market_cap_band": "Nano Cap",
+  "name": "China Recycling Energy Corporation",
   "primary_symbol": "CR9.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "sector": "Utilities",
+  "website": "http://www.creg-cn.com"
 }

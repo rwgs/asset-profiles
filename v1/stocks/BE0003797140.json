@@ -3,28 +3,66 @@
   "country_code": "BE",
   "identifiers": {
     "composite_figi": "BBG000BSFX97",
-    "figi": "BBG000BSFY59",
+    "figi": "BBG000BSFYS4",
     "isin": "BE0003797140"
   },
-  "industry_group": "Diversified Financials",
+  "industry": "Capital Markets",
+  "industry_group": "Investing, Lending & Payments",
   "isin": "BE0003797140",
   "kind": "stock",
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "EAI.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "EAI.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "EAI.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "EAI.MU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "EAI.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBRU",
+      "symbol": "GBLB.BR"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XWBO",
+      "symbol": "GBLB.VI"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "GBLBF"
     }
   ],
-  "name": "GRPE BRUXELLES LAMBERT SA(GBL)A",
-  "primary_symbol": "EAI.SG",
+  "market_cap_band": "Mid Cap",
+  "name": "Groupe Bruxelles Lambert SA",
+  "primary_symbol": "EAI.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "GBL SA is an investment holding company with a diversified portfolio of investments in various sectors. The company invests in companies across Europe, including industrial, energy, and consumer goods businesses. GBL SA is headquartered in Brussels, Belgium."
+  "summary": "Groupe Bruxelles Lambert SA invests in a portfolio of industrial and services companies operating in various sectors. The company operates through four segments: Holding, Imerys, Sapiens/Webhelp, and Sienna Capital. It operates in Belgium, other European countries, North America, and internationally. The company was incorporated in 1902 and is based in Brussels, Belgium.",
+  "website": "http://www.gbl.be"
 }

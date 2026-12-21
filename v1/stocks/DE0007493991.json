@@ -2,9 +2,12 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
+    "composite_figi": "BBG008H85D39",
+    "figi": "BBG008H85D57",
     "isin": "DE0007493991"
   },
-  "industry_group": "Media & Entertainment",
+  "industry": "Media",
+  "industry_group": "Media, Entertainment & Internet",
   "isin": "DE0007493991",
   "kind": "stock",
   "listings": [
@@ -20,8 +23,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "SAX.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XDUS",
       "symbol": "SAX.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "SAX.F"
     },
     {
       "currency": "EUR",
@@ -37,17 +50,34 @@
       "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "SAX.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "SAX.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XWBO",
+      "symbol": "SAX.VI"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "SOTDF"
     }
   ],
+  "market_cap_band": "Mid Cap",
   "name": "Stroeer SE",
   "primary_symbol": "0MYZ.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Communications",
-  "summary": "Ströer SE & Co. KGaA is a German outdoor advertising company. It provides out-of-home advertising solutions, including billboards, street furniture, and digital advertising. The company is headquartered in Cologne, Germany."
+  "summary": "Stroeer SE is a German media company specializing in out-of-home advertising. They provide advertising solutions on billboards, street furniture, and public transportation. Ströer is headquartered in Cologne, Germany.",
+  "website": "https://www.stroeer.de"
 }

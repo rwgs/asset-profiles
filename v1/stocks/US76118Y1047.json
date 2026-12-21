@@ -7,8 +7,8 @@
     "figi": "BBG00HY28KC4",
     "isin": "US76118Y1047"
   },
-  "industry": "Professional Services",
-  "industry_group": "Commercial & Professional Services",
+  "industry": "Building Products",
+  "industry_group": "Industrial Goods",
   "isin": "US76118Y1047",
   "kind": "stock",
   "listings": [
@@ -19,13 +19,33 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "3RT.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XETR",
       "symbol": "3RT.DE"
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "3RT.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "3RT.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAN",
+      "symbol": "3RT.HA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "3RT.HM"
     },
     {
       "currency": "EUR",
@@ -47,7 +67,7 @@
   "name": "Resideo Technologies, Inc.",
   "primary_symbol": "REZI",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

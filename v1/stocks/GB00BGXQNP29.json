@@ -2,7 +2,6 @@
   "country": "United Kingdom",
   "country_code": "GB",
   "identifiers": {
-    "composite_figi": "BBG00MH6HCQ6",
     "isin": "GB00BGXQNP29"
   },
   "industry": "Insurance",
@@ -10,6 +9,11 @@
   "isin": "GB00BGXQNP29",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "1BF.DE"
+    },
     {
       "currency": "GBP",
       "exchange_mic": "XLON",
@@ -19,19 +23,24 @@
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "PNXGF"
+    },
+    {
+      "currency": "GBP",
+      "exchange_mic": "XLON",
+      "symbol": "SDLF.L"
     }
   ],
   "market_cap_band": "Large Cap",
-  "name": "Phoenix Group Holdings plc",
-  "primary_symbol": "PHNX.L",
+  "name": "Standard Life plc",
+  "primary_symbol": "1BF.DE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "Phoenix Group Holdings plc engages in the long-term savings and retirement busines in Europe. The company operates through UK Heritage, UK Open, Europe, ReAssure, and Management Services segments. It engages in the management of insurance policies, which include active and closed life insurance products. The company also provides workplace pensions, and customer savings and investments products under the Standard Life brand. Its retirement solutions business includes vesting annuities and bulk purchase annuity business, where it acquires annuities and deliver the financial stability for secure pensions. The company also offers a range of financial products for the over 50s market under the SunLife brand, which cover life cover, equity release, funeral plans, and home insurance. Phoenix Group Holdings plc has a strategic partnership with Standard Life Aberdeen plc. The company was formerly known as Pearl Group and changed its name to Phoenix Group Holdings plc in March 2010. Phoenix Group Holdings plc was founded in 1782 and is based in London, the United Kingdom.",
-  "website": "http://www.thephoenixgroup.com"
+  "summary": "Standard Life plc, a long-established financial services firm founded in 1782 and headquartered in London, United Kingdom, specializes in providing long-term savings and retirement solutions throughout Europe. Its operations are organized into key divisions including Retirement Solutions, Pensions & Savings, With-Profits, SunLife & Protection, and Europe & Other. The company offers a diverse range of products covering every stage of retirement planning: from initial wealth accumulation through defined contribution workplace and retail savings plans, to facilitating the transition into retirement with services like pension consolidation, fixed-term annuities, and managed funds, and finally, offering various income solutions such as income drawdown, lifetime annuities, defined benefit pensions, and home equity release. Furthermore, Standard Life provides both new and existing individual and bulk purchase annuity contracts, UK individual annuities, self-invested personal pensions, unit-linked insurance and investment products, and a suite of protection offerings. These services are delivered under prominent brand names including Standard Life, SunLife, Phoenix Life, and ReAssure. It's noteworthy that the company, previously known as Phoenix Group Holdings plc, officially rebranded as Standard Life plc in February 2026.",
+  "website": "https://www.standardlifeplc.com"
 }

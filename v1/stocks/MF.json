@@ -1,8 +1,10 @@
 {
   "country": "China",
   "country_code": "CN",
-  "industry": "Automobiles",
-  "industry_group": "Automobiles & Components",
+  "identifiers": {
+    "composite_figi": "BBG014Z5WMH8",
+    "figi": "BBG014Z5WMH8"
+  },
   "kind": "stock",
   "listings": [
     {
@@ -11,16 +13,15 @@
       "symbol": "MF"
     }
   ],
-  "market_cap_band": "Nano Cap",
-  "name": "Missfresh Limited American Depositary Shares",
+  "market_cap_band": "Micro Cap",
+  "name": "MindForge Inc.",
   "primary_symbol": "MF",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Consumer Discretionary",
-  "summary": "Missfresh Limited is an online grocery platform in China. They offer fresh produce, groceries, and household products through their mobile app and delivery network. The company is based in China."
+  "summary": "MindForge Inc. is a company listed on the Nasdaq Global Select Market under the ticker MF and traded in USD. Its country is China."
 }

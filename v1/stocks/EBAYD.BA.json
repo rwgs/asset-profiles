@@ -1,8 +1,12 @@
 {
   "country": "United States",
   "country_code": "US",
-  "industry": "Internet & Direct Marketing Retail",
-  "industry_group": "Retailing",
+  "identifiers": {
+    "composite_figi": "BBG000SLF309",
+    "figi": "BBG000SLF309"
+  },
+  "industry": "General & Online Retail",
+  "industry_group": "Retail",
   "kind": "stock",
   "listings": [
     {
@@ -14,12 +18,11 @@
   "name": "EBAY INC",
   "primary_symbol": "EBAYD.BA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Consumer Discretionary",
-  "summary": "EBAY INC description is not available."
+  "sector": "Consumer Discretionary"
 }

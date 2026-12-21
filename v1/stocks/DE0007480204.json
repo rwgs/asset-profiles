@@ -5,7 +5,8 @@
     "composite_figi": "BBG000C5XT13",
     "isin": "DE0007480204"
   },
-  "industry_group": "Real Estate",
+  "industry": "Real Estate Development & Services",
+  "industry_group": "Real Estate Development & Services",
   "isin": "DE0007480204",
   "kind": "stock",
   "listings": [
@@ -21,8 +22,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "DEQ.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XDUS",
       "symbol": "DEQ.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "DEQ.F"
     },
     {
       "currency": "EUR",
@@ -38,17 +49,34 @@
       "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "DEQ.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "DEQ.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
+      "symbol": "DEQ.TI"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XWBO",
+      "symbol": "DEQ.VI"
     }
   ],
+  "market_cap_band": "Small Cap",
   "name": "Deutsche EuroShop AG",
   "primary_symbol": "DE0007480204.SW",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Real Estate",
-  "summary": "Deutsche EuroShop AG is a German real estate investment company that invests in shopping centers in prime locations, headquartered in Hamburg, Germany. The company owns a portfolio of shopping centers across Europe. Deutsche EuroShop aims to generate stable rental income and long-term value growth."
+  "summary": "Deutsche EuroShop AG is a German real estate investment company that invests in shopping centers in prime locations, headquartered in Hamburg, Germany. The company owns a portfolio of shopping centers across Europe. Deutsche EuroShop aims to generate stable rental income and long-term value growth.",
+  "website": "http://www.deutsche-euroshop.de"
 }

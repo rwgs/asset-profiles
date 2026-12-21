@@ -1,8 +1,12 @@
 {
   "country": "Slovenia",
   "country_code": "SI",
-  "industry": "Capital Markets",
-  "industry_group": "Diversified Financials",
+  "identifiers": {
+    "composite_figi": "BBG00F91MNH1",
+    "figi": "BBG00F91MNJ9"
+  },
+  "industry": "Freight & Logistics",
+  "industry_group": "Transport & Logistics",
   "kind": "stock",
   "listings": [
     {
@@ -14,12 +18,12 @@
   "name": "Bpg Hramba Plemenitih Kovin D D",
   "primary_symbol": "BPGR.VI",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Financials",
+  "sector": "Industrials",
   "summary": "Bpg Hramba Plemenitih Kovin D D operates in the warehousing and storage industry. The company is based in Ljubljana, Slovenia."
 }

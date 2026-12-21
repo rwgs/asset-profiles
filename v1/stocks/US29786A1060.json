@@ -7,14 +7,14 @@
     "figi": "BBG0087LWYN3",
     "isin": "US29786A1060"
   },
-  "industry": "Internet & Direct Marketing Retail",
-  "industry_group": "Retailing",
+  "industry": "General & Online Retail",
+  "industry_group": "Retail",
   "isin": "US29786A1060",
   "kind": "stock",
   "listings": [
     {
       "currency": "USD",
-      "exchange_mic": "XNAS",
+      "exchange_mic": "XNYS",
       "symbol": "ETSY"
     },
     {
@@ -26,6 +26,11 @@
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "3E2.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "3E2.DE"
     },
     {
       "currency": "EUR",
@@ -67,7 +72,7 @@
   "name": "Etsy, Inc.",
   "primary_symbol": "ETSY",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

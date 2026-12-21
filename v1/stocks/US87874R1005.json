@@ -2,33 +2,48 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG000Q1L8V3",
+    "composite_figi": "BBG000BTX284",
     "cusip": "87874R100",
-    "figi": "BBG000Q1L8V3",
+    "figi": "BBG000BTX532",
     "isin": "US87874R1005"
   },
-  "industry": "Capital Markets",
-  "industry_group": "Diversified Financials",
+  "industry": "Internet Media & Services",
+  "industry_group": "Media, Entertainment & Internet",
   "isin": "US87874R1005",
   "kind": "stock",
   "listings": [
     {
-      "currency": "USD",
-      "exchange_mic": "XNYS",
-      "symbol": "EFT"
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "EFT.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "EFT.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "EFT.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "EFT.SG"
     }
   ],
-  "market_cap_band": "Small Cap",
-  "name": "Eaton Vance Floating-Rate Income Trust",
-  "primary_symbol": "EFT",
+  "market_cap_band": "Micro Cap",
+  "name": "TechTarget, Inc.",
+  "primary_symbol": "EFT.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Financials",
-  "summary": "Eaton Vance Floating-Rate Income Trust is a closed-ended fixed income mutual fund launched and managed by Eaton Vance Management. The fund invests in fixed income markets of the United States. It invests in fixed income securities operating across diversified sectors. The fund primarily invests in senior, secured floating rate loans. It benchmarks the performance of its portfolio against the S&P/LSTA Leveraged Loan Index. Eaton Vance Floating-Rate Income Trust was formed on June 29, 2004 and is domiciled in the United States.",
-  "website": "http://funds.eatonvance.com/Floating-Rate-Income-Trust-EFT.php"
+  "sector": "Communications",
+  "summary": "TechTarget, Inc. provides business-to-business data and analytics, and marketing services that connect technology vendors with buyers. The company operates globally, offering a range of solutions to help technology companies reach their target audiences and generate leads. TechTarget is headquartered in Newton, Massachusetts.",
+  "website": "http://www.techtarget.com"
 }

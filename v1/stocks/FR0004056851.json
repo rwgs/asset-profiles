@@ -2,10 +2,12 @@
   "country": "France",
   "country_code": "FR",
   "identifiers": {
+    "composite_figi": "BBG00GVJW1X4",
+    "figi": "BBG00NRVXRS5",
     "isin": "FR0004056851"
   },
   "industry": "Biotechnology",
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "FR0004056851",
   "kind": "stock",
   "listings": [
@@ -13,6 +15,16 @@
       "currency": "EUR",
       "exchange_mic": "XLON",
       "symbol": "0OB3.L"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "AYJ.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "AYJ.DE"
     },
     {
       "currency": "EUR",
@@ -30,6 +42,11 @@
       "symbol": "AYJ.MU"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "AYJ.SG"
+    },
+    {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "INRLF"
@@ -38,13 +55,18 @@
       "currency": "EUR",
       "exchange_mic": "XPAR",
       "symbol": "VLA.PA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XWBO",
+      "symbol": "VLA.VI"
     }
   ],
   "market_cap_band": "Small Cap",
   "name": "Valneva SE",
   "primary_symbol": "0OB3.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -6,8 +6,8 @@
     "figi": "BBG000H99H04",
     "isin": "AU000000CMM9"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "AU000000CMM9",
   "kind": "stock",
   "listings": [
@@ -17,16 +17,31 @@
       "symbol": "AU000000CMM9.SG"
     },
     {
+      "currency": "AUD",
+      "exchange_mic": "XASX",
+      "symbol": "CMM.AX"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "CRNLF"
+    },
+    {
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "MGM.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "MGM.HM"
     }
   ],
-  "market_cap_band": "Small Cap",
-  "name": "CAPRICORN METALS LTD",
+  "market_cap_band": "Mid Cap",
+  "name": "Capricorn Metals Ltd",
   "primary_symbol": "AU000000CMM9.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

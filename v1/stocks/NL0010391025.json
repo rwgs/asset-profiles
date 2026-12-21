@@ -7,7 +7,7 @@
     "isin": "NL0010391025"
   },
   "industry": "Biotechnology",
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "NL0010391025",
   "kind": "stock",
   "listings": [
@@ -18,18 +18,38 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0QCO.IL"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XAMS",
       "symbol": "PHARM.AS"
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "PHG.F"
+      "exchange_mic": "XBER",
+      "symbol": "PHGN.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "PHGN.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "PHGN.DU"
     },
     {
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "PHGN.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "PHGN.MU"
     },
     {
       "currency": "EUR",
@@ -46,7 +66,7 @@
   "name": "Pharming Group N.V.",
   "primary_symbol": "PHAR",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

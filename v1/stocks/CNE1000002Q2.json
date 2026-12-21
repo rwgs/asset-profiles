@@ -4,8 +4,8 @@
   "identifiers": {
     "isin": "CNE1000002Q2"
   },
-  "industry": "Oil, Gas & Consumable Fuels",
-  "industry_group": "Energy",
+  "industry": "Oil, Gas & Fuels",
+  "industry_group": "Energy Production & Services",
   "isin": "CNE1000002Q2",
   "kind": "stock",
   "listings": [
@@ -15,9 +15,24 @@
       "symbol": "SNP"
     },
     {
+      "currency": "HKD",
+      "exchange_mic": "XHKG",
+      "symbol": "0386.HK"
+    },
+    {
       "currency": "BRL",
       "exchange_mic": "BVMF",
       "symbol": "C1HI34.SA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "CHU.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "CHU.DU"
     },
     {
       "currency": "EUR",
@@ -26,13 +41,23 @@
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XSTU",
-      "symbol": "CHU.SG"
+      "exchange_mic": "XHAN",
+      "symbol": "CHU.HA"
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "CHUA.F"
+      "exchange_mic": "XHAM",
+      "symbol": "CHU.HM"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "CHU.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "CHU.SG"
     },
     {
       "currency": "ARS",
@@ -59,7 +84,7 @@
   "name": "China Petroleum & Chemical Corp.",
   "primary_symbol": "SNP",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

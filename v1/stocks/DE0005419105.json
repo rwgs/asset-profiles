@@ -2,10 +2,12 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
+    "composite_figi": "BBG007R9H3V6",
+    "figi": "BBG007R9H3X4",
     "isin": "DE0005419105"
   },
   "industry": "IT Services",
-  "industry_group": "Software & Services",
+  "industry_group": "Software & IT Services",
   "isin": "DE0005419105",
   "kind": "stock",
   "listings": [
@@ -13,6 +15,11 @@
       "currency": "EUR",
       "exchange_mic": "XLON",
       "symbol": "0O0F.IL"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "CCCMF"
     },
     {
       "currency": "EUR",
@@ -60,11 +67,11 @@
       "symbol": "COK.VI"
     }
   ],
-  "market_cap_band": "Mid Cap",
-  "name": "CANCOM SE",
+  "market_cap_band": "Small Cap",
+  "name": "Cancom SE",
   "primary_symbol": "0O0F.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

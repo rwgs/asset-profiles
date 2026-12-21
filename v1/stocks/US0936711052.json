@@ -7,8 +7,8 @@
     "figi": "BBG000BLDXM9",
     "isin": "US0936711052"
   },
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "industry": "Consumer Services",
+  "industry_group": "Leisure & Consumer Services",
   "isin": "US0936711052",
   "kind": "stock",
   "listings": [
@@ -18,14 +18,39 @@
       "symbol": "HRB"
     },
     {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0HOB.L"
+    },
+    {
       "currency": "BRL",
       "exchange_mic": "BVMF",
       "symbol": "H1RB34.SA"
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "HRB.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "HRB.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "HRB.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "HRB.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "HRB.MU"
     },
     {
       "currency": "EUR",
@@ -37,7 +62,7 @@
   "name": "H&R Block, Inc.",
   "primary_symbol": "HRB",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

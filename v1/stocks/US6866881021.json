@@ -2,13 +2,21 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
+    "composite_figi": "BBG000Q5BQ63",
+    "cusip": "686688102",
+    "figi": "BBG000Q5BQ63",
     "isin": "US6866881021"
   },
-  "industry": "Independent Power and Renewable Electricity Producers",
+  "industry": "Power Producers & Renewables",
   "industry_group": "Utilities",
   "isin": "US6866881021",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "USD",
+      "exchange_mic": "XNYS",
+      "symbol": "ORA"
+    },
     {
       "currency": "USD",
       "exchange_mic": "XLON",
@@ -18,13 +26,33 @@
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "HNM.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAN",
+      "symbol": "HNM.HA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "HNM.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "HNM.SG"
+    },
+    {
+      "currency": "ILS",
+      "exchange_mic": "XTAE",
+      "symbol": "ORA.TA"
     }
   ],
   "market_cap_band": "Mid Cap",
   "name": "Ormat Technologies, Inc.",
-  "primary_symbol": "0KDH.L",
+  "primary_symbol": "ORA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

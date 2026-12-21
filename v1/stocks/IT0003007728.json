@@ -4,8 +4,8 @@
   "identifiers": {
     "isin": "IT0003007728"
   },
-  "industry": "Textiles, Apparel & Luxury Goods",
-  "industry_group": "Consumer Durables & Apparel",
+  "industry": "Apparel & Luxury Goods",
+  "industry_group": "Consumer Goods & Apparel",
   "isin": "IT0003007728",
   "kind": "stock",
   "listings": [
@@ -13,13 +13,18 @@
       "currency": "EUR",
       "exchange_mic": "XMIL",
       "symbol": "TOD.MI"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "TODGF"
     }
   ],
   "market_cap_band": "Small Cap",
   "name": "TOD'S S.p.A.",
   "primary_symbol": "TOD.MI",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

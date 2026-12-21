@@ -2,24 +2,41 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG00JHW88R4",
+    "figi": "BBG00JHW88S3",
     "isin": "IT0005253205"
   },
-  "industry": "Food & Staples Retailing",
-  "industry_group": "Food & Staples Retailing",
+  "industry": "Food Products",
+  "industry_group": "Food, Drinks & Tobacco",
   "isin": "IT0005253205",
   "kind": "stock",
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0RP4.L"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMIL",
       "symbol": "ITM.MI"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "ITM1.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "ITM1.SG"
     }
   ],
   "market_cap_band": "Small Cap",
   "name": "Italmobiliare S.p.A.",
-  "primary_symbol": "ITM.MI",
+  "primary_symbol": "0RP4.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

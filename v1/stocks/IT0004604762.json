@@ -2,11 +2,12 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
-    "composite_figi": "BBG000C06366",
+    "composite_figi": "BBG007318438",
+    "figi": "BBG007318456",
     "isin": "IT0004604762"
   },
-  "industry": "Health Care Equipment & Supplies",
-  "industry_group": "Consumer Durables & Apparel",
+  "industry": "Apparel & Luxury Goods",
+  "industry_group": "Consumer Goods & Apparel",
   "isin": "IT0004604762",
   "kind": "stock",
   "listings": [
@@ -14,6 +15,36 @@
       "currency": "EUR",
       "exchange_mic": "XLON",
       "symbol": "0NJ5.IL"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "S5U5.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "S5U5.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "S5U5.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "S5U5.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "S5U5.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "SAFLF"
     },
     {
       "currency": "EUR",
@@ -25,7 +56,7 @@
   "name": "Safilo Group S.p.A.",
   "primary_symbol": "0NJ5.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

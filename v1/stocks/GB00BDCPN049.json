@@ -8,13 +8,13 @@
     "isin": "GB00BDCPN049"
   },
   "industry": "Beverages",
-  "industry_group": "Food, Beverage & Tobacco",
+  "industry_group": "Food, Drinks & Tobacco",
   "isin": "GB00BDCPN049",
   "kind": "stock",
   "listings": [
     {
       "currency": "USD",
-      "exchange_mic": "XNYS",
+      "exchange_mic": "XNAS",
       "symbol": "CCEP"
     },
     {
@@ -23,7 +23,7 @@
       "symbol": "CCEP.AS"
     },
     {
-      "currency": "EUR",
+      "currency": "GBP",
       "exchange_mic": "XLON",
       "symbol": "CCEP.L"
     },
@@ -39,10 +39,27 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "CK0.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "CK0.F"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "CK0.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "CK0.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "CK0.TI"
     }
   ],
@@ -50,7 +67,7 @@
   "name": "Coca-Cola Europacific Partners PLC",
   "primary_symbol": "CCEP",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

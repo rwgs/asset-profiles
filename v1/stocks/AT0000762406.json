@@ -5,7 +5,8 @@
     "composite_figi": "BBG000BFT7H8",
     "isin": "AT0000762406"
   },
-  "industry_group": "Materials",
+  "industry": "Auto Parts",
+  "industry_group": "Automotive",
   "isin": "AT0000762406",
   "kind": "stock",
   "listings": [
@@ -13,17 +14,29 @@
       "currency": "EUR",
       "exchange_mic": "XSWX",
       "symbol": "AT0000762406.SW"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "F1H.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XWBO",
+      "symbol": "FKA.VI"
     }
   ],
-  "name": "FRAUENTHAL HOLDING AG",
+  "market_cap_band": "Micro Cap",
+  "name": "Frauenthal Holding AG",
   "primary_symbol": "AT0000762406.SW",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Materials",
-  "summary": "FRAUENTHAL HOLDING AG is an Austrian industrial group that operates in the areas of ceramics, trade, and insulation. The company's products are used in building materials, sanitaryware, and technical applications. FRAUENTHAL HOLDING AG is headquartered in Vienna, Austria."
+  "sector": "Consumer Discretionary",
+  "summary": "FRAUENTHAL HOLDING AG is an Austrian industrial group that operates in the areas of ceramics, trade, and insulation. The company's products are used in building materials, sanitaryware, and technical applications. FRAUENTHAL HOLDING AG is headquartered in Vienna, Austria.",
+  "website": "http://www.frauenthal.at"
 }

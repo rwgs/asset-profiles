@@ -2,29 +2,52 @@
   "country": "France",
   "country_code": "FR",
   "identifiers": {
-    "composite_figi": "BBG000PQ8J95",
-    "figi": "BBG000PQ8LV5",
+    "composite_figi": "BBG00JGBTGW4",
+    "figi": "BBG00NRVWJW9",
     "isin": "FR0010828137"
   },
-  "industry_group": "Real Estate",
+  "industry": "Retail REITs",
+  "industry_group": "REITs",
   "isin": "FR0010828137",
   "kind": "stock",
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0QAP.IL"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XPAR",
+      "symbol": "CARM.PA"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "CUX1.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "CUX1.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "CUX1.SG"
     }
   ],
-  "name": "CARMILA S.A.S.",
-  "primary_symbol": "CUX1.BE",
+  "market_cap_band": "Mid Cap",
+  "name": "Carmila S.A.",
+  "primary_symbol": "0QAP.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Real Estate",
-  "summary": "Carmila S.A. is a real estate company that owns and operates shopping centers attached to Carrefour hypermarkets in France, Spain, and Italy. The company's focus is on improving the performance and value of its shopping centers. Carmila is headquartered in France."
+  "summary": "CARMILA SA is a French real estate company specializing in owning and operating shopping centers linked to Carrefour hypermarkets. The company focuses on enhancing the value of its portfolio through development, renovation, and active management. Its headquarters are located in Paris, France.",
+  "website": "http://www.carmila.com/en/"
 }

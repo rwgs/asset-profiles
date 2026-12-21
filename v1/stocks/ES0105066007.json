@@ -2,10 +2,12 @@
   "country": "Spain",
   "country_code": "ES",
   "identifiers": {
+    "composite_figi": "BBG009LV4L61",
+    "figi": "BBG009LV4L89",
     "isin": "ES0105066007"
   },
-  "industry": "Diversified Telecommunication Services",
-  "industry_group": "Telecommunication Services",
+  "industry": "Fixed & Integrated Telecom",
+  "industry_group": "Telecommunications",
   "isin": "ES0105066007",
   "kind": "stock",
   "listings": [
@@ -21,6 +23,11 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "472.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XDUS",
       "symbol": "472.DU"
     },
@@ -30,9 +37,9 @@
       "symbol": "472.F"
     },
     {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "CLLNY"
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "472.SG"
     },
     {
       "currency": "EUR",
@@ -64,13 +71,13 @@
   "name": "Cellnex Telecom S.A.",
   "primary_symbol": "0R9C.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Communications",
-  "summary": "CELLNEX TELECOM SA is a Spanish telecommunications infrastructure company that owns and operates wireless telecommunications towers and sites. The company leases its infrastructure to mobile network operators and other telecommunications providers. CELLNEX TELECOM SA is headquartered in Barcelona, Spain.",
+  "summary": "Cellnex Telecom S.A. is a Spanish telecommunications infrastructure company that owns and operates wireless telecommunications towers and sites. The company leases its infrastructure to mobile network operators and other telecommunications providers. CELLNEX TELECOM SA is headquartered in Barcelona, Spain.",
   "website": "http://www.cellnextelecom.com"
 }

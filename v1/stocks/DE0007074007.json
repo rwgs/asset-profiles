@@ -2,10 +2,12 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
+    "composite_figi": "BBG007R9H8J9",
+    "figi": "BBG007R9H8L6",
     "isin": "DE0007074007"
   },
-  "industry": "Household Products",
-  "industry_group": "Materials",
+  "industry": "Food Products",
+  "industry_group": "Food, Drinks & Tobacco",
   "isin": "DE0007074007",
   "kind": "stock",
   "listings": [
@@ -18,6 +20,11 @@
       "currency": "EUR",
       "exchange_mic": "XSWX",
       "symbol": "DE0007074007.SW"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "KNKZF"
     },
     {
       "currency": "EUR",
@@ -69,13 +76,13 @@
   "name": "KWS SAAT SE & Co KGaA",
   "primary_symbol": "0F1N.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Materials",
-  "summary": "KWS SAAT SE is a German company specializing in plant breeding, producing and selling seeds for various crops, including sugar beet, corn, cereals, and oil and protein plants. The company conducts research and development in plant breeding and biotechnology. KWS SAAT is headquartered in Einbeck, Germany.",
+  "sector": "Consumer Staples",
+  "summary": "KWS SAAT SE & Co KGaA is a German company specializing in plant breeding, producing and selling seeds for various crops, including sugar beet, corn, cereals, and oil and protein plants. The company conducts research and development in plant breeding and biotechnology. KWS SAAT is headquartered in Einbeck, Germany.",
   "website": "http://www.kws.com"
 }

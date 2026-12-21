@@ -2,27 +2,47 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG00XGCHM42",
+    "composite_figi": "BBG009PHHPL8",
     "cusip": "92243G108",
-    "figi": "BBG00XGCHM97",
+    "figi": "BBG009PHHPL8",
     "isin": "US92243G1085"
   },
   "industry": "Biotechnology",
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "US92243G1085",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "PCVX"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "5VA.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "5VA.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "5VA.MU"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "US92243G1085.SG"
     }
   ],
-  "market_cap_band": "Small Cap",
-  "name": "VAXCYTE INC",
-  "primary_symbol": "US92243G1085.SG",
+  "market_cap_band": "Mid Cap",
+  "name": "Vaxcyte, Inc.",
+  "primary_symbol": "PCVX",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -2,13 +2,20 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG00Z844224",
+    "figi": "BBG00Z844233",
     "isin": "IT0005108219"
   },
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "industry": "Hospitality & Leisure",
+  "industry_group": "Leisure & Consumer Services",
   "isin": "IT0005108219",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "95H.F"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XMIL",
@@ -17,9 +24,9 @@
   ],
   "market_cap_band": "Micro Cap",
   "name": "iGrandiViaggi S.p.A.",
-  "primary_symbol": "IGV.MI",
+  "primary_symbol": "95H.F",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

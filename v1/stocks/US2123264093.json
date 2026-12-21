@@ -4,10 +4,11 @@
   "identifiers": {
     "composite_figi": "BBG001J2MCH3",
     "cusip": "212326409",
+    "figi": "BBG001J2MCH3",
     "isin": "US2123264093"
   },
   "industry": "Biotechnology",
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "US2123264093",
   "kind": "stock",
   "listings": [
@@ -20,13 +21,18 @@
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "22R1.F"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "CFRXQ"
     }
   ],
   "market_cap_band": "Nano Cap",
   "name": "ContraFect Corporation",
   "primary_symbol": "CFRX",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

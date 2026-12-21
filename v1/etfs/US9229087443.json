@@ -3,32 +3,32 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.99239
+      "weight": 0.995257
     },
     {
       "asset_class": "Cash",
-      "weight": 0.007707
+      "weight": 0.004844
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": -9.7e-05
+      "weight": -0.000101
     }
   ],
-  "aum_usd": 255288593868.73,
+  "aum_usd": 252516872634.11,
   "category": "Value",
-  "category_group": "Financials",
+  "category_group": "Equities",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 1.000097
+      "weight": 1.000101
     },
     {
       "country": "Unknown",
-      "weight": -9.7e-05
+      "weight": -0.000101
     }
   ],
-  "holdings_count": 326,
+  "holdings_count": 311,
   "identifiers": {
     "isin": "US9229087443"
   },
@@ -44,7 +44,7 @@
   "name": "Vanguard Value ETF",
   "primary_symbol": "VTV",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036405"
@@ -53,51 +53,51 @@
   "sector_weights": [
     {
       "sector": "Financials",
-      "weight": 0.206141
+      "weight": 0.225922
     },
     {
       "sector": "Health Care",
-      "weight": 0.150466
-    },
-    {
-      "sector": "Industrials",
-      "weight": 0.14595
+      "weight": 0.167286
     },
     {
       "sector": "Information Technology",
-      "weight": 0.145906
+      "weight": 0.13448
+    },
+    {
+      "sector": "Industrials",
+      "weight": 0.133706
     },
     {
       "sector": "Consumer Staples",
-      "weight": 0.085423
+      "weight": 0.082261
     },
     {
       "sector": "Energy",
-      "weight": 0.068247
-    },
-    {
-      "sector": "Consumer Discretionary",
-      "weight": 0.043973
+      "weight": 0.081208
     },
     {
       "sector": "Utilities",
-      "weight": 0.042011
+      "weight": 0.041903
     },
     {
-      "sector": "Communications",
-      "weight": 0.032377
-    },
-    {
-      "sector": "Unknown",
-      "weight": 0.029447
+      "sector": "Consumer Discretionary",
+      "weight": 0.039385
     },
     {
       "sector": "Materials",
-      "weight": 0.027088
+      "weight": 0.032115
+    },
+    {
+      "sector": "Communications",
+      "weight": 0.029592
     },
     {
       "sector": "Real Estate",
-      "weight": 0.02297
+      "weight": 0.024631
+    },
+    {
+      "sector": "Unknown",
+      "weight": 0.007511
     }
   ],
   "top_holdings": [
@@ -105,61 +105,61 @@
       "cusip": "595112103",
       "isin": "US5951121038",
       "name": "Micron Technology Inc",
-      "weight": 0.048533
+      "weight": 0.045378
     },
     {
       "cusip": "46625H100",
       "isin": "US46625H1005",
       "name": "JPMorgan Chase & Co",
-      "weight": 0.030468
+      "weight": 0.033174
     },
     {
       "cusip": "084670702",
       "isin": "US0846707026",
       "name": "Berkshire Hathaway Inc",
-      "weight": 0.029374
+      "weight": 0.029061
+    },
+    {
+      "cusip": "30233Q108",
+      "isin": "US30233Q1085",
+      "name": "ExxonMobil Holdings Corp",
+      "weight": 0.025444
     },
     {
       "cusip": "478160104",
       "isin": "US4781601046",
       "name": "Johnson & Johnson",
-      "weight": 0.022793
-    },
-    {
-      "cusip": "30231G102",
-      "isin": "US30231G1022",
-      "name": "Exxon Mobil Corp",
-      "weight": 0.021126
-    },
-    {
-      "cusip": "931142103",
-      "isin": "US9311421039",
-      "name": "Walmart Inc",
-      "weight": 0.018512
-    },
-    {
-      "cusip": "149123101",
-      "isin": "US1491231015",
-      "name": "Caterpillar Inc",
-      "weight": 0.018288
+      "weight": 0.024067
     },
     {
       "cusip": "00287Y109",
       "isin": "US00287Y1091",
       "name": "AbbVie Inc",
-      "weight": 0.016575
+      "weight": 0.017438
+    },
+    {
+      "cusip": "931142103",
+      "isin": "US9311421039",
+      "name": "Walmart Inc",
+      "weight": 0.017158
+    },
+    {
+      "cusip": "166764100",
+      "isin": "US1667641005",
+      "name": "Chevron Corp",
+      "weight": 0.014459
     },
     {
       "cusip": "17275R102",
       "isin": "US17275R1023",
       "name": "Cisco Systems Inc",
-      "weight": 0.015534
+      "weight": 0.014403
     },
     {
-      "cusip": "91324P102",
-      "isin": "US91324P1021",
-      "name": "UnitedHealth Group Inc",
-      "weight": 0.014073
+      "cusip": "149123101",
+      "isin": "US1491231015",
+      "name": "Caterpillar Inc",
+      "weight": 0.01406
     }
   ]
 }

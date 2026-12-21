@@ -6,7 +6,8 @@
     "figi": "BBG000BKLQQ3",
     "isin": "ES0116870314"
   },
-  "industry_group": "Energy",
+  "industry": "Gas Utilities",
+  "industry_group": "Utilities",
   "isin": "ES0116870314",
   "kind": "stock",
   "listings": [
@@ -17,8 +18,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "GAN.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XDUS",
       "symbol": "GAN.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "GAN.F"
     },
     {
       "currency": "EUR",
@@ -29,17 +40,34 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "GAN.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XWBO",
+      "symbol": "GAS.VI"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "GASNF"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMAD",
+      "symbol": "NTGY.MC"
     }
   ],
-  "name": "NATURGY ENERGY  INH. EO 1",
+  "market_cap_band": "Large Cap",
+  "name": "Naturgy Energy Group, S.A.",
   "primary_symbol": "GAN.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Energy",
-  "summary": "NATURGY ENERGY GROUP is a Spanish multinational natural gas and electricity company. They operate in various countries, engaging in the exploration, production, distribution, and marketing of natural gas and electricity. The company is headquartered in Barcelona, Spain."
+  "sector": "Utilities",
+  "summary": "NATURGY ENERGY GROUP is a Spanish multinational natural gas and electricity company. They operate in various countries, engaging in the exploration, production, distribution, and marketing of natural gas and electricity. The company is headquartered in Barcelona, Spain.",
+  "website": "http://www.naturgy.com"
 }

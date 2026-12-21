@@ -2,21 +2,16 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG005VQ4CM1",
+    "composite_figi": "BBG000D2ZK61",
     "cusip": "761624105",
-    "figi": "BBG005VQ4CM1",
+    "figi": "BBG000D2ZLC2",
     "isin": "US7616241052"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Oil, Gas & Fuels",
+  "industry_group": "Energy Production & Services",
   "isin": "US7616241052",
   "kind": "stock",
   "listings": [
-    {
-      "currency": "USD",
-      "exchange_mic": "XNAS",
-      "symbol": "AREC"
-    },
     {
       "currency": "USD",
       "exchange_mic": "XNYS",
@@ -24,21 +19,31 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "RX3.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "RX3.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "RX3.MU"
     }
   ],
   "market_cap_band": "Small Cap",
-  "name": "American Resources Corporation",
-  "primary_symbol": "AREC",
+  "name": "REX American Resources Corporation",
+  "primary_symbol": "REX",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Materials",
+  "sector": "Energy",
   "summary": "American Resources Corporation supplies raw materials for the global infrastructure marketplace. The company offers metallurgical coal and coal used in pulverized coal injection that are essential building blocks in the steel manufacturing process. It has a portfolio of operations located in the Central Appalachian basin of eastern Kentucky and southern West Virginia. The company was founded in 2006 and is headquartered in Fishers, Indiana.",
   "website": "http://www.americanresourcescorp.com"
 }

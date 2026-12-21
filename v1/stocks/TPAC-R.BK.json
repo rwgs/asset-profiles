@@ -1,8 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry": "Distributors",
-  "industry_group": "Retailing",
+  "identifiers": {
+    "composite_figi": "BBG000BLSD56",
+    "figi": "BBG000BLSDJ1"
+  },
+  "industry": "Packaging",
+  "industry_group": "Basic Materials",
   "kind": "stock",
   "listings": [
     {
@@ -15,13 +19,13 @@
   "name": "Thai Plaspac Public Company Limited",
   "primary_symbol": "TPAC-R.BK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Consumer Discretionary",
+  "sector": "Materials",
   "summary": "Thai Plaspac Public Company Limited manufactures and distributes plastic packaging products in Thailand, India, and the United Arab Emirates. Its products include rigid plastic packaging materials, bottles and closure systems, containers, plastic-wares, and others. The company serves food and beverage, pharmaceutical, homecare, personal care, and industrial sectors. Thai Plaspac Public Company Limited was founded in 1983 and is headquartered in Bangkok, Thailand.",
   "website": "http://www.tpacpackaging.com"
 }

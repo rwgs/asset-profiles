@@ -1,21 +1,21 @@
 {
   "country": "France",
   "country_code": "FR",
-  "identifiers": {
-    "composite_figi": "BBG00LXXJRS4",
-    "figi": "BBG00LXXJRT3"
-  },
-  "industry_group": "Real Estate",
+  "industry": "Retail REITs",
+  "industry_group": "REITs",
   "kind": "stock",
   "listings": [
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "1BR1.TI"
     }
   ],
+  "market_cap_band": "Large Cap",
   "name": "WFD UNIBAIL-RODAMCO",
   "primary_symbol": "1BR1.TI",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

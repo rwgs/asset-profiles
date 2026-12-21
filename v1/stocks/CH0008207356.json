@@ -2,32 +2,37 @@
   "country": "Switzerland",
   "country_code": "CH",
   "identifiers": {
-    "composite_figi": "BBG000CR3CG9",
-    "figi": "BBG000CR3DP7",
+    "composite_figi": "BBG00JYV57W6",
+    "figi": "BBG00JYV57X5",
     "isin": "CH0008207356"
   },
-  "industry": "Capital Markets",
-  "industry_group": "Diversified Financials",
+  "industry": "Rail & Road Transport",
+  "industry_group": "Transport & Logistics",
   "isin": "CH0008207356",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "CHF",
+      "exchange_mic": "XLON",
+      "symbol": "0QML.L"
+    },
     {
       "currency": "CHF",
       "exchange_mic": "XSWX",
       "symbol": "BVZN.SW"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Small Cap",
   "name": "BVZ Holding AG",
-  "primary_symbol": "BVZN.SW",
+  "primary_symbol": "0QML.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Financials",
-  "summary": "VZ Holding AG, through its subsidiaries, provides financial services in Switzerland and Germany. The company offers retirement, investment and asset management, mortgage and real estate, will and inheritance, tax, pension benefits and insurance, and account and deposit services to individuals. It also provides occupational benefit, fiduciary, risk management, business insurance, pension funds and foundation, and succession services to corporates. In addition, the company offers financial consulting and wealth management, securities accounts, securities and currency transactions, portfolio advisory and management, and mortgage credits provision and purchasing services, as well as sureties and guarantees for clients. Further, it provides investment research services, as well as consulting and management services; portfolio management; banking services; mortgage management and transfer services; property and casualty insurance products; and management services of investment foundations, pension funds, and other institutions offering occupational benefit schemes. The company focuses on serving individuals and couples aged 50 or over who live in their own homes. It also offers its services through VZ Finanzportal, an online portal, which enables customers to manage their financial transactions online; and a-la-carte support services. The company was founded in 1992 and is headquartered in Zurich, Switzerland. VZ Holding AG is a subsidiary of Madarex Ltd.",
-  "website": "http://www.vermoegenszentrum.ch"
+  "sector": "Industrials",
+  "summary": "BVZ Holding AG, through its subsidiaries, engages in the provision of public transport and tourism services in Switzerland. The company offers transport on the Matterhorn Gotthard Railway between Disentis and Göschenen and Zermatt; TäschZermatt train shuttle; car transport at the Furka Pass; freight transport between Visp and Zermatt; and Gornergrat Bahn and Glacier Express tourist offerings. It is also involved in rental of investment properties. BVZ Holding AG was founded in 1891 and is based in Brig, Switzerland.",
+  "website": "https://www.bvzholding.ch"
 }

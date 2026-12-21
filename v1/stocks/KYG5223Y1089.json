@@ -7,8 +7,8 @@
     "figi": "BBG00W9L9LX1",
     "isin": "KYG5223Y1089"
   },
-  "industry": "Real Estate Management & Development",
-  "industry_group": "Real Estate",
+  "industry": "Real Estate Development & Services",
+  "industry_group": "Real Estate Development & Services",
   "isin": "KYG5223Y1089",
   "kind": "stock",
   "listings": [
@@ -18,16 +18,31 @@
       "symbol": "BEKE"
     },
     {
+      "currency": "HKD",
+      "exchange_mic": "XHKG",
+      "symbol": "2423.HK"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "KE8A.DU"
+    },
+    {
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "KE8A.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "KE8A.MU"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "KE Holdings Inc.",
   "primary_symbol": "BEKE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

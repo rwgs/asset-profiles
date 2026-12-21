@@ -6,7 +6,8 @@
     "cusip": "46501D108",
     "isin": "CA46501D1087"
   },
-  "industry_group": "Food, Beverage & Tobacco",
+  "industry": "Pharmaceuticals",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "CA46501D1087",
   "kind": "stock",
   "listings": [
@@ -14,17 +15,24 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "CA46501D1087.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "ISCNF"
     }
   ],
-  "name": "ISRACANN BIOSCIENCES INC",
+  "market_cap_band": "Nano Cap",
+  "name": "Isracann Biosciences Inc.",
   "primary_symbol": "CA46501D1087.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Consumer Staples",
-  "summary": "ISRACANN BIOSCIENCES INC is a cannabis company focused on the production and distribution of premium-grade cannabis products. The company is focused on developing and marketing cannabis products for both the medical and recreational markets. ISRACANN Biosciences is headquartered in Vancouver, British Columbia."
+  "sector": "Health Care",
+  "summary": "ISRACANN BIOSCIENCES INC is a cannabis company focused on the production and distribution of premium-grade cannabis products. The company is focused on developing and marketing cannabis products for both the medical and recreational markets. ISRACANN Biosciences is headquartered in Vancouver, British Columbia.",
+  "website": "http://www.isracann.com"
 }

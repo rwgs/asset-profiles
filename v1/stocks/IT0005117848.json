@@ -2,11 +2,12 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
-    "cusip": "142339100",
+    "composite_figi": "BBG000CJBVQ5",
+    "figi": "BBG000CJCXX2",
     "isin": "IT0005117848"
   },
-  "industry": "Diversified Telecommunication Services",
-  "industry_group": "Telecommunication Services",
+  "industry": "Media",
+  "industry_group": "Media, Entertainment & Internet",
   "isin": "IT0005117848",
   "kind": "stock",
   "listings": [
@@ -14,13 +15,23 @@
       "currency": "EUR",
       "exchange_mic": "XMIL",
       "symbol": "CLE.MI"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "EDT1.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "EDT1.SG"
     }
   ],
   "market_cap_band": "Nano Cap",
   "name": "Class Editori S.p.A.",
   "primary_symbol": "CLE.MI",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

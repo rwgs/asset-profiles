@@ -6,7 +6,8 @@
     "figi": "BBG00LYLGGZ8",
     "isin": "CNE1000031C1"
   },
-  "industry_group": "Consumer Durables & Apparel",
+  "industry": "Household Durables",
+  "industry_group": "Consumer Goods & Apparel",
   "isin": "CNE1000031C1",
   "kind": "stock",
   "listings": [
@@ -17,8 +18,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "690D.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XDUS",
       "symbol": "690D.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "690D.F"
     },
     {
       "currency": "EUR",
@@ -29,17 +40,24 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "690D.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "QIHCF"
     }
   ],
+  "market_cap_band": "Large Cap",
   "name": "Haier Smart Home Co., Ltd. Class D",
   "primary_symbol": "690D.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "HAIER SMART HOME CO.D YC1 is a global home appliance company that designs, develops, manufactures, and sells a wide range of household appliances. Its products include refrigerators, washing machines, air conditioners, and other smart home devices, focusing on innovation and user experience. The company is headquartered in Qingdao, China."
+  "summary": "Haier Smart Home Co., Ltd. Class D is a global home appliance company that designs, develops, manufactures, and sells a wide range of household appliances. Its products include refrigerators, washing machines, air conditioners, and other smart home devices, focusing on innovation and user experience. The company is headquartered in Qingdao, China.",
+  "website": "http://www.haier.net"
 }

@@ -8,7 +8,7 @@
     "isin": "DE0007164600"
   },
   "industry": "Software",
-  "industry_group": "Software & Services",
+  "industry_group": "Software & IT Services",
   "isin": "DE0007164600",
   "kind": "stock",
   "listings": [
@@ -19,8 +19,8 @@
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XWBO",
-      "symbol": "HH20.VI"
+      "exchange_mic": "XMIL",
+      "symbol": "1SAP.MI"
     },
     {
       "currency": "ARS",
@@ -79,6 +79,11 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "ETLX",
+      "symbol": "SAP.TI"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XWBO",
       "symbol": "SAP.VI"
     },
@@ -91,26 +96,6 @@
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "SAPA.BE"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XDUS",
-      "symbol": "SAPA.DU"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "SAPA.F"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XMUN",
-      "symbol": "SAPA.MU"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XSTU",
-      "symbol": "SAPA.SG"
     },
     {
       "currency": "USD",
@@ -137,7 +122,7 @@
   "name": "SAP SE",
   "primary_symbol": "SAP",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

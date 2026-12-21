@@ -2,24 +2,31 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG00658H344",
+    "figi": "BBG00658H353",
     "isin": "IT0005001554"
   },
-  "industry": "Diversified Telecommunication Services",
-  "industry_group": "Telecommunication Services",
+  "industry": "Media",
+  "industry_group": "Media, Entertainment & Internet",
   "isin": "IT0005001554",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "0T6.F"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XMIL",
       "symbol": "TB.MI"
     }
   ],
-  "market_cap_band": "Micro Cap",
+  "market_cap_band": "Nano Cap",
   "name": "Triboo S.p.A.",
-  "primary_symbol": "TB.MI",
+  "primary_symbol": "0T6.F",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

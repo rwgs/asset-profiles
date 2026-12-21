@@ -6,7 +6,8 @@
     "figi": "BBG00XYJ0Q28",
     "isin": "GB00BJP5HK17"
   },
-  "industry_group": "Real Estate",
+  "industry": "Residential REITs",
+  "industry_group": "REITs",
   "isin": "GB00BJP5HK17",
   "kind": "stock",
   "listings": [
@@ -14,17 +15,24 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "GB00BJP5HK17.SG"
+    },
+    {
+      "currency": "GBP",
+      "exchange_mic": "XLON",
+      "symbol": "HOME.L"
     }
   ],
-  "name": "HOME REIT PLC",
+  "market_cap_band": "Micro Cap",
+  "name": "Home REIT Ltd",
   "primary_symbol": "GB00BJP5HK17.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Real Estate",
-  "summary": "Home REIT PLC invests in a portfolio of homeless accommodation assets in the UK. The company provides supported housing for homeless people and those in need of affordable housing. Home REIT PLC is headquartered in London, UK."
+  "summary": "Home REIT PLC invests in a portfolio of homeless accommodation assets in the UK. The company provides supported housing for homeless people and those in need of affordable housing. Home REIT PLC is headquartered in London, UK.",
+  "website": "https://www.homereituk.com"
 }

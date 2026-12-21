@@ -7,7 +7,8 @@
     "figi": "BBG002MYF4D7",
     "isin": "CA53680U1093"
   },
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "CA53680U1093",
   "kind": "stock",
   "listings": [
@@ -15,17 +16,34 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "CA53680U1093.SG"
+    },
+    {
+      "currency": "CAD",
+      "exchange_mic": "XTSX",
+      "symbol": "LIS.V"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "LISMF"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "OGPQ.F"
     }
   ],
-  "name": "LITHIUM SOUTH DEVELOPMENT CO",
+  "market_cap_band": "Nano Cap",
+  "name": "Lithium South Development Corporation",
   "primary_symbol": "CA53680U1093.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Materials",
-  "summary": "LITHIUM SOUTH DEVELOPMENT CO is a lithium exploration and development company focused on developing its Hombre Muerto North lithium project in Argentina. The company aims to become a lithium producer in the heart of the Lithium Triangle. Lithium South Development Co is headquartered in Vancouver, British Columbia."
+  "summary": "LITHIUM SOUTH DEVELOPMENT CO is a lithium exploration and development company focused on developing its Hombre Muerto North lithium project in Argentina. The company aims to become a lithium producer in the heart of the Lithium Triangle. Lithium South Development Co is headquartered in Vancouver, British Columbia.",
+  "website": "http://www.lithiumsouth.com"
 }

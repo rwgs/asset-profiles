@@ -2,10 +2,12 @@
   "country": "Switzerland",
   "country_code": "CH",
   "identifiers": {
-    "composite_figi": "BBG000BZN9R5",
+    "composite_figi": "BBG00JRVHQ31",
+    "figi": "BBG00JRVHQ59",
     "isin": "CH0012453913"
   },
-  "industry_group": "Software & Services",
+  "industry": "Software",
+  "industry_group": "Software & IT Services",
   "isin": "CH0012453913",
   "kind": "stock",
   "listings": [
@@ -13,17 +15,29 @@
       "currency": "CHF",
       "exchange_mic": "XLON",
       "symbol": "0QOA.IL"
+    },
+    {
+      "currency": "CHF",
+      "exchange_mic": "XSWX",
+      "symbol": "TEMN.SW"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "TMNSF"
     }
   ],
-  "name": "TEMENOS GROUP AG TEMENOS GROUP",
+  "market_cap_band": "Mid Cap",
+  "name": "Temenos AG",
   "primary_symbol": "0QOA.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Information Technology",
-  "summary": "Temenos Group AG is a Swiss banking software company that provides core banking systems and other enterprise software solutions for banks and financial institutions. The company's software enables banks to manage their operations, improve customer service, and comply with regulatory requirements. Temenos is headquartered in Geneva, Switzerland."
+  "summary": "Temenos Group AG is a Swiss banking software company that provides core banking systems and other enterprise software solutions for banks and financial institutions. The company's software enables banks to manage their operations, improve customer service, and comply with regulatory requirements. Temenos is headquartered in Geneva, Switzerland.",
+  "website": "http://www.temenos.com"
 }

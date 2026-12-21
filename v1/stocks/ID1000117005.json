@@ -6,8 +6,8 @@
     "figi": "BBG0018T33T4",
     "isin": "ID1000117005"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "ID1000117005",
   "kind": "stock",
   "listings": [
@@ -15,6 +15,11 @@
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "07K.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "07K.MU"
     },
     {
       "currency": "EUR",
@@ -27,11 +32,11 @@
       "symbol": "KRAS.JK"
     }
   ],
-  "market_cap_band": "Small Cap",
+  "market_cap_band": "Micro Cap",
   "name": "PT Krakatau Steel (Persero) Tbk Class B",
   "primary_symbol": "07K.F",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -2,14 +2,20 @@
   "country": "Australia",
   "country_code": "AU",
   "identifiers": {
-    "cusip": "Q2076L100",
+    "composite_figi": "BBG00N02TJ56",
+    "figi": "BBG00N02TJ65",
     "isin": "AU0000024275"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "AU0000024275",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "C3F.F"
+    },
     {
       "currency": "AUD",
       "exchange_mic": "XASX",
@@ -18,9 +24,9 @@
   ],
   "market_cap_band": "Nano Cap",
   "name": "Caprice Resources Limited",
-  "primary_symbol": "CRS.AX",
+  "primary_symbol": "C3F.F",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

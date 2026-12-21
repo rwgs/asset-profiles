@@ -6,7 +6,8 @@
     "figi": "BBG00H2F0GV6",
     "isin": "IE00BD1RP616"
   },
-  "industry_group": "Banks",
+  "industry": "Banks",
+  "industry_group": "Banking",
   "isin": "IE00BD1RP616",
   "kind": "stock",
   "listings": [
@@ -17,24 +18,56 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "BIRG.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XDUS",
       "symbol": "BIRG.DU"
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "BIRG.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUB",
+      "symbol": "BIRG.IR"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "BIRG.L"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "BIRG.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "BIRG.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "BKRIF"
     }
   ],
-  "name": "BK OF IRELD GRP  EO 1",
+  "market_cap_band": "Large Cap",
+  "name": "Bank of Ireland Group plc",
   "primary_symbol": "BIRG.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "Bank of Ireland Group plc is a financial services group providing a range of banking and financial products and services. The group operates primarily in Ireland and the UK."
+  "summary": "Bank of Ireland Group plc is a financial services group providing a range of banking and financial products and services. The group operates primarily in Ireland and the UK.",
+  "website": "http://www.bankofireland.com"
 }

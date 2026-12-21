@@ -2,25 +2,25 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG009DTD8H2",
+    "composite_figi": "BBG000BXM6V2",
     "cusip": "904311107",
-    "figi": "BBG00CGP0928",
+    "figi": "BBG000BXM875",
     "isin": "US9043111072"
   },
-  "industry": "Textiles, Apparel & Luxury Goods",
-  "industry_group": "Consumer Durables & Apparel",
+  "industry": "Apparel & Luxury Goods",
+  "industry_group": "Consumer Goods & Apparel",
   "isin": "US9043111072",
   "kind": "stock",
   "listings": [
     {
       "currency": "USD",
       "exchange_mic": "XNYS",
-      "symbol": "UA"
+      "symbol": "UAA"
     },
     {
       "currency": "USD",
-      "exchange_mic": "XNYS",
-      "symbol": "UAA"
+      "exchange_mic": "XLON",
+      "symbol": "0R2I.L"
     },
     {
       "currency": "BRL",
@@ -58,17 +58,14 @@
       "symbol": "U9R.SG"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "U9R.TI"
     },
     {
       "currency": "EUR",
       "exchange_mic": "XETR",
       "symbol": "U9RA.DE"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "U9RA.F"
     },
     {
       "currency": "MXN",
@@ -84,18 +81,13 @@
       "currency": "MXN",
       "exchange_mic": "XMEX",
       "symbol": "UAAC.MX"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XWBO",
-      "symbol": "UAC.VI"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Small Cap",
   "name": "Under Armour, Inc. Class A",
-  "primary_symbol": "UA",
+  "primary_symbol": "UAA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

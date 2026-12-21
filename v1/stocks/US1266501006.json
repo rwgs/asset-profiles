@@ -7,8 +7,8 @@
     "figi": "BBG000BGRZP7",
     "isin": "US1266501006"
   },
-  "industry": "Health Care Providers & Services",
-  "industry_group": "Health Care Equipment & Services",
+  "industry": "Health Care Providers",
+  "industry_group": "Health Care Equipment & Providers",
   "isin": "US1266501006",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,11 @@
       "currency": "USD",
       "exchange_mic": "XNYS",
       "symbol": "CVS"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0HRS.L"
     },
     {
       "currency": "EUR",
@@ -58,6 +63,8 @@
       "symbol": "CVS.SN"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "CVS.TI"
     },
     {
@@ -75,7 +82,7 @@
   "name": "CVS Health Corporation",
   "primary_symbol": "CVS",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -7,8 +7,8 @@
     "figi": "BBG000BDXFR9",
     "isin": "US15135B1017"
   },
-  "industry": "Health Care Providers & Services",
-  "industry_group": "Health Care Equipment & Services",
+  "industry": "Health Care Providers",
+  "industry_group": "Health Care Equipment & Providers",
   "isin": "US15135B1017",
   "kind": "stock",
   "listings": [
@@ -34,6 +34,11 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "QEN.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XDUS",
       "symbol": "QEN.DU"
     },
@@ -53,6 +58,8 @@
       "symbol": "QEN.SG"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "QEN.TI"
     }
   ],
@@ -60,7 +67,7 @@
   "name": "Centene Corporation",
   "primary_symbol": "CNC",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

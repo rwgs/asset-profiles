@@ -2,10 +2,12 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG000QT7LK1",
+    "figi": "BBG000QT7MB9",
     "isin": "NL0015435975"
   },
   "industry": "Beverages",
-  "industry_group": "Food, Beverage & Tobacco",
+  "industry_group": "Food, Drinks & Tobacco",
   "isin": "NL0015435975",
   "kind": "stock",
   "listings": [
@@ -18,6 +20,11 @@
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "58H.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "58H.DE"
     },
     {
       "currency": "EUR",
@@ -50,17 +57,17 @@
       "symbol": "NL0015435975.SG"
     }
   ],
-  "market_cap_band": "Large Cap",
+  "market_cap_band": "Mid Cap",
   "name": "Davide Campari-Milano N.V.",
   "primary_symbol": "0ROY.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Staples",
-  "summary": "DAVIDE CAMPARI MILANO SPA is an Italian beverage company known for producing and distributing alcoholic and non-alcoholic beverages. The company's portfolio includes brands such as Campari, Aperol, and Grand Marnier. DAVIDE CAMPARI MILANO SPA is headquartered in Sesto San Giovanni, Italy.",
+  "summary": "Davide Campari-Milano N.V. is an Italian beverage company known for producing and distributing alcoholic and non-alcoholic beverages. The company's portfolio includes brands such as Campari, Aperol, and Grand Marnier. DAVIDE CAMPARI MILANO SPA is headquartered in Sesto San Giovanni, Italy.",
   "website": "http://www.camparigroup.com"
 }

@@ -1,8 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry": "Auto Components",
-  "industry_group": "Automobiles & Components",
+  "identifiers": {
+    "composite_figi": "BBG00ZR1NDS6",
+    "figi": "BBG00ZR1NDT5"
+  },
+  "industry": "Auto Parts",
+  "industry_group": "Automotive",
   "kind": "stock",
   "listings": [
     {
@@ -11,10 +15,11 @@
       "symbol": "PACO-R.BK"
     }
   ],
+  "market_cap_band": "Nano Cap",
   "name": "President Automobile Industries Public Company Limited",
   "primary_symbol": "PACO-R.BK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

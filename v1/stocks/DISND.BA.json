@@ -1,7 +1,12 @@
 {
   "country": "United States",
   "country_code": "US",
-  "industry_group": "Consumer Services",
+  "identifiers": {
+    "composite_figi": "BBG000FCR462",
+    "figi": "BBG000FCR462"
+  },
+  "industry": "Entertainment",
+  "industry_group": "Media, Entertainment & Internet",
   "kind": "stock",
   "listings": [
     {
@@ -13,12 +18,12 @@
   "name": "WALT DISNEY CO.",
   "primary_symbol": "DISND.BA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Consumer Discretionary",
+  "sector": "Communications",
   "summary": "The Walt Disney Company is a global entertainment company with operations in media networks, parks, experiences and products, studio entertainment, and direct-to-consumer & international. It creates and delivers content across multiple platforms, including television, film, streaming, and theme parks. The company is headquartered in Burbank, California."
 }

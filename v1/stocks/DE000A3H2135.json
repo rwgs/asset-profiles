@@ -6,7 +6,8 @@
     "figi": "BBG000PMQYN5",
     "isin": "DE000A3H2135"
   },
-  "industry_group": "Capital Goods",
+  "industry": "Software",
+  "industry_group": "Software & IT Services",
   "isin": "DE000A3H2135",
   "kind": "stock",
   "listings": [
@@ -14,17 +15,39 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "DE000A3H2135.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "MA10.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "MA10.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "MA10.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "MA10.MU"
     }
   ],
-  "name": "BINECT AG",
+  "market_cap_band": "Nano Cap",
+  "name": "Binect AG",
   "primary_symbol": "DE000A3H2135.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Industrials",
-  "summary": "BINECT AG is a German company focused on innovative and sustainable solutions for the recycling and processing of plastics. They develop and operate facilities for the production of high-quality recyclates from plastic waste. The company is headquartered in Munich, Germany."
+  "sector": "Information Technology",
+  "summary": "BINECT AG is a German company focused on innovative and sustainable solutions for the recycling and processing of plastics. They develop and operate facilities for the production of high-quality recyclates from plastic waste. The company is headquartered in Munich, Germany.",
+  "website": "https://binect.com"
 }

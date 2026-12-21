@@ -6,8 +6,8 @@
     "figi": "BBG000BGVDT7",
     "isin": "JP3456000003"
   },
-  "industry": "Household Durables",
-  "industry_group": "Consumer Durables & Apparel",
+  "industry": "General & Online Retail",
+  "industry_group": "Retail",
   "isin": "JP3456000003",
   "kind": "stock",
   "listings": [
@@ -15,6 +15,26 @@
       "currency": "JPY",
       "exchange_mic": "XJPX",
       "symbol": "8233.T"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "DC9.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "DC9.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "DC9.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "DC9.SG"
     },
     {
       "currency": "EUR",
@@ -35,13 +55,18 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "TKM.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "TKSHF"
     }
   ],
-  "market_cap_band": "Small Cap",
+  "market_cap_band": "Mid Cap",
   "name": "Takashimaya Company, Limited",
   "primary_symbol": "8233.T",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

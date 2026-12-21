@@ -6,7 +6,8 @@
     "figi": "BBG000BZ2XF8",
     "isin": "AU0000070328"
   },
-  "industry_group": "Energy",
+  "industry": "Oil, Gas & Fuels",
+  "industry_group": "Energy Production & Services",
   "isin": "AU0000070328",
   "kind": "stock",
   "listings": [
@@ -14,17 +15,29 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "AU0000070328.SG"
+    },
+    {
+      "currency": "AUD",
+      "exchange_mic": "XASX",
+      "symbol": "PRM.AX"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "RSX.F"
     }
   ],
-  "name": "PROMINENCE ENERGY LTD",
+  "market_cap_band": "Nano Cap",
+  "name": "Prominence Energy NL",
   "primary_symbol": "AU0000070328.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Energy",
-  "summary": "Prominence Energy Ltd is an Australian oil and gas exploration company. The company is focused on exploring and developing oil and gas resources in the United States."
+  "summary": "Prominence Energy Ltd is an Australian oil and gas exploration company. The company is focused on exploring and developing oil and gas resources in the United States.",
+  "website": "http://www.prominenceenergy.com.au"
 }

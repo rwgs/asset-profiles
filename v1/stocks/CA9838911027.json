@@ -6,7 +6,8 @@
     "cusip": "983891102",
     "isin": "CA9838911027"
   },
-  "industry_group": "Energy",
+  "industry": "Machinery",
+  "industry_group": "Industrial Goods",
   "isin": "CA9838911027",
   "kind": "stock",
   "listings": [
@@ -14,17 +15,24 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "CA9838911027.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "XEBEQ"
     }
   ],
-  "name": "XEBEC ADSORPTION INC",
+  "market_cap_band": "Nano Cap",
+  "name": "Xebec Adsorption Inc",
   "primary_symbol": "CA9838911027.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Energy",
-  "summary": "Xebec Adsorption Inc. is a clean energy company that designs, engineers, and manufactures gas purification and filtration solutions. The company offers products for renewable natural gas, hydrogen, and industrial gases. Xebec Adsorption is based in Montreal, Quebec, Canada."
+  "sector": "Industrials",
+  "summary": "Xebec Adsorption Inc. is a clean energy company that designs, engineers, and manufactures gas purification and filtration solutions. The company offers products for renewable natural gas, hydrogen, and industrial gases. Xebec Adsorption is based in Montreal, Quebec, Canada.",
+  "website": "https://ivysads.com"
 }

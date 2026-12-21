@@ -4,8 +4,8 @@
   "identifiers": {
     "isin": "ES0178430E18"
   },
-  "industry": "Diversified Telecommunication Services",
-  "industry_group": "Telecommunication Services",
+  "industry": "Fixed & Integrated Telecom",
+  "industry_group": "Telecommunications",
   "isin": "ES0178430E18",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,16 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0TDE.IL"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMIL",
+      "symbol": "1TEF.MI"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMAD",
       "symbol": "TEF.MC"
     },
@@ -23,6 +33,11 @@
       "currency": "EUR",
       "exchange_mic": "XMIL",
       "symbol": "TEF.MI"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
+      "symbol": "TEF.TI"
     },
     {
       "currency": "EUR",
@@ -51,18 +66,8 @@
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XETR",
-      "symbol": "TNE2.DE"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "TNE2.F"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XSTU",
-      "symbol": "TNE2.SG"
+      "exchange_mic": "XBER",
+      "symbol": "TNE5.BE"
     },
     {
       "currency": "EUR",
@@ -71,8 +76,28 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "TNE5.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "TNE5.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAN",
+      "symbol": "TNE5.HA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "TNE5.HM"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "TNE5.MU"
     },
     {
       "currency": "EUR",
@@ -84,7 +109,7 @@
   "name": "Telefonica, S.A.",
   "primary_symbol": "TEF",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

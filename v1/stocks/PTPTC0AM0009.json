@@ -2,10 +2,12 @@
   "country": "Portugal",
   "country_code": "PT",
   "identifiers": {
+    "composite_figi": "BBG000S9DX84",
+    "figi": "BBG00NRVY7P1",
     "isin": "PTPTC0AM0009"
   },
-  "industry": "Diversified Telecommunication Services",
-  "industry_group": "Telecommunication Services",
+  "industry": "Fixed & Integrated Telecom",
+  "industry_group": "Telecommunications",
   "isin": "PTPTC0AM0009",
   "kind": "stock",
   "listings": [
@@ -26,8 +28,23 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "PTCA.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "PTCA.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "PTCA.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "PTCA.MU"
     },
     {
       "currency": "EUR",
@@ -39,7 +56,7 @@
   "name": "Pharol, SGPS S.A.",
   "primary_symbol": "0FQ8.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

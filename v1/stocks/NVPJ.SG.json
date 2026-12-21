@@ -1,7 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry_group": "Banks",
+  "identifiers": {
+    "composite_figi": "BBG000BXLRL8",
+    "figi": "BBG000BXLTW2"
+  },
+  "industry": "Banks",
+  "industry_group": "Banking",
   "kind": "stock",
   "listings": [
     {
@@ -10,15 +15,17 @@
       "symbol": "NVPJ.SG"
     }
   ],
-  "name": "TMB Bank PCL Reg. Shares (NVDRs",
+  "market_cap_band": "Mid Cap",
+  "name": "TMBThanachart Bank Public Company Limited",
   "primary_symbol": "NVPJ.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "TMBThanachart Bank PCL (TTB), headquartered in Bangkok, Thailand, offers a range of banking and financial services to individuals, SMEs, and corporate clients. It provides deposit accounts, loans, credit cards, and investment products."
+  "summary": "TMBThanachart Bank PCL (TTB), headquartered in Bangkok, Thailand, offers a range of banking and financial services to individuals, SMEs, and corporate clients. It provides deposit accounts, loans, credit cards, and investment products.",
+  "website": "https://www.ttbbank.com"
 }

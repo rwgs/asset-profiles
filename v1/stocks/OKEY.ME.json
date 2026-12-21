@@ -1,8 +1,13 @@
 {
   "country": "Luxembourg",
   "country_code": "LU",
-  "industry": "Food & Staples Retailing",
-  "industry_group": "Food & Staples Retailing",
+  "identifiers": {
+    "composite_figi": "BBG00YHJ5XQ9",
+    "cusip": "670866201",
+    "figi": "BBG00YHJ5XQ9"
+  },
+  "industry": "Grocery & Drug Retail",
+  "industry_group": "Staples Retail",
   "kind": "stock",
   "listings": [
     {
@@ -11,10 +16,11 @@
       "symbol": "OKEY.ME"
     }
   ],
+  "market_cap_band": "Micro Cap",
   "name": "GDR OKEY Group ORD SHS",
   "primary_symbol": "OKEY.ME",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

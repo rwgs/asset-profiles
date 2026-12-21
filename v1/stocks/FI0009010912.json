@@ -2,10 +2,12 @@
   "country": "Finland",
   "country_code": "FI",
   "identifiers": {
+    "composite_figi": "BBG00GVK8747",
+    "figi": "BBG00NRVXDV2",
     "isin": "FI0009010912"
   },
-  "industry": "Health Care Technology",
-  "industry_group": "Health Care Equipment & Services",
+  "industry": "Medical Devices & Supplies",
+  "industry_group": "Health Care Equipment & Providers",
   "isin": "FI0009010912",
   "kind": "stock",
   "listings": [
@@ -18,6 +20,16 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "FI0009010912.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "R0V.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "R0V.F"
     },
     {
       "currency": "EUR",
@@ -34,7 +46,7 @@
   "name": "Revenio Group Oyj",
   "primary_symbol": "0KFH.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

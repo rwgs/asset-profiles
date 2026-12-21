@@ -3,28 +3,46 @@
   "country_code": "GB",
   "identifiers": {
     "composite_figi": "BBG00XWYM9L0",
-    "figi": "BBG00XWYM9Q5",
+    "figi": "BBG00XWYM9M9",
     "isin": "GB00BM9BZK23"
   },
-  "industry_group": "Consumer Services",
+  "industry": "Hospitality & Leisure",
+  "industry_group": "Leisure & Consumer Services",
   "isin": "GB00BM9BZK23",
   "kind": "stock",
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "63U.F"
+    },
+    {
+      "currency": "GBP",
+      "exchange_mic": "XLON",
+      "symbol": "COPC.L"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "GB00BM9BZK23.SG"
+    },
+    {
+      "currency": "GBP",
+      "exchange_mic": "XLON",
+      "symbol": "VARE.L"
     }
   ],
-  "name": "VARIOUS EATERIES PLC",
-  "primary_symbol": "GB00BM9BZK23.SG",
+  "market_cap_band": "Nano Cap",
+  "name": "Coppa Collective plc",
+  "primary_symbol": "63U.F",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "VARIOUS EATERIES PLC owns and operates a portfolio of restaurants and pubs throughout the United Kingdom. They focus on providing quality food and drinks in attractive locations. The company aims to expand its brand and customer base."
+  "summary": "Coppa Collective plc, together with its subsidiaries, owns, develops, and operates restaurant and hotel sites in the United Kingdom. The company operates through Restaurant and Hotel segments. It also operates brands across various locations comprising of Coppa Club, a multi-use, all-day concept that combines dining, café-workspace, lounge, and bar; Noci, fresh pasta restaurant; Tavolino, an Italian restaurant and Aperitivo bar; and pubs and inns. The company was formerly known as Various Eateries PLC and changed its name to Coppa Collective plc in March 2026. Coppa Collective plc was founded in 2014 and is based in London, the United Kingdom.",
+  "website": "https://www.coppacollective.co.uk"
 }

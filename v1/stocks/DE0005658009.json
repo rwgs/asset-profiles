@@ -3,25 +3,45 @@
   "country_code": "DE",
   "identifiers": {
     "composite_figi": "BBG000BDWP89",
-    "figi": "BBG000BDWQH7",
+    "figi": "BBG000BDWSF5",
     "isin": "DE0005658009"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "DE0005658009",
   "kind": "stock",
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "EIS.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "EIS.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "EIS.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "EIS.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "EIS.SG"
     }
   ],
   "market_cap_band": "Micro Cap",
   "name": "Eisen- und Huttenwerke AG",
-  "primary_symbol": "EIS.F",
+  "primary_symbol": "EIS.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

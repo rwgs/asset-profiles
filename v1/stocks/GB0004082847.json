@@ -7,7 +7,7 @@
     "isin": "GB0004082847"
   },
   "industry": "Banks",
-  "industry_group": "Banks",
+  "industry_group": "Banking",
   "isin": "GB0004082847",
   "kind": "stock",
   "listings": [
@@ -27,14 +27,24 @@
       "symbol": "SCBFF"
     },
     {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "SCBFY"
-    },
-    {
       "currency": "GBP",
       "exchange_mic": "XLON",
       "symbol": "STAN.L"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "STD.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "STD.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "STD.DU"
     },
     {
       "currency": "EUR",
@@ -43,20 +53,20 @@
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XSTU",
-      "symbol": "STD.SG"
+      "exchange_mic": "XMUN",
+      "symbol": "STD.MU"
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "STD0.F"
+      "exchange_mic": "XSTU",
+      "symbol": "STD.SG"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "Standard Chartered PLC",
   "primary_symbol": "2888.HK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

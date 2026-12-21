@@ -1,7 +1,11 @@
 {
   "country": "Turkey",
-  "industry": "Household Products",
-  "industry_group": "Household & Personal Products",
+  "identifiers": {
+    "composite_figi": "BBG000R57QZ5",
+    "figi": "BBG000R57R65"
+  },
+  "industry": "Food Products",
+  "industry_group": "Food, Drinks & Tobacco",
   "kind": "stock",
   "listings": [
     {
@@ -14,7 +18,7 @@
   "name": "Ekiz Kimya Sanayi ve Ticaret Anonim Sirketi",
   "primary_symbol": "EKIZ.IS",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

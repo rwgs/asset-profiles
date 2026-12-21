@@ -8,7 +8,7 @@
     "isin": "US8336351056"
   },
   "industry": "Chemicals",
-  "industry_group": "Materials",
+  "industry_group": "Basic Materials",
   "isin": "US8336351056",
   "kind": "stock",
   "listings": [
@@ -19,25 +19,30 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "QYM.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "QYM.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "QYM.F"
     },
     {
-      "currency": "CLP",
-      "exchange_mic": "XSGO",
-      "symbol": "SQM-A.SN"
-    },
-    {
-      "currency": "CLP",
-      "exchange_mic": "XSGO",
-      "symbol": "SQM-B.SN"
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "QYM.SG"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "Sociedad Quimica y Minera de Chile S.A.",
   "primary_symbol": "SQM",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -2,7 +2,9 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG000GHHC54",
+    "composite_figi": "BBG000B9X8C0",
+    "cusip": "023608102",
+    "figi": "BBG000B9X8C0",
     "isin": "US0236081024"
   },
   "industry": "Electric Utilities",
@@ -11,21 +13,41 @@
   "kind": "stock",
   "listings": [
     {
+      "currency": "USD",
+      "exchange_mic": "XNYS",
+      "symbol": "AEE"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0HE2.L"
+    },
+    {
       "currency": "BRL",
       "exchange_mic": "BVMF",
       "symbol": "A1EE34.SA"
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "AE4.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "AE4.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "AE4.SG"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "Ameren Corporation",
-  "primary_symbol": "A1EE34.SA",
+  "primary_symbol": "AEE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
@@ -33,5 +55,5 @@
   "schema_version": "1.0.0",
   "sector": "Utilities",
   "summary": "Ameren Corporation, together with its subsidiaries, operates as a public utility holding company in the United States. It operates through four segments: Ameren Missouri, Ameren Illinois Electric Distribution, Ameren Illinois Natural Gas, and Ameren Transmission. The company engages in the rate-regulated electric generation, transmission, and distribution activities; and rate-regulated natural gas distribution and transmission businesses. It primarily generates electricity through coal, nuclear, and natural gas, as well as renewable sources, such as hydroelectric, wind, methane gas, and solar. The company serves residential, commercial, and industrial customers. The company was founded in 1881 and is headquartered in St. Louis, Missouri.",
-  "website": "http://www.ameren.com"
+  "website": "https://www.amereninvestors.com"
 }

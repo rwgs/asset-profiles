@@ -4,54 +4,25 @@
   "identifiers": {
     "composite_figi": "BBG000NRGCX4",
     "cusip": "78467D103",
+    "figi": "BBG000NRGCX4",
     "isin": "US78467D1037"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "US78467D1037",
   "kind": "stock",
   "listings": [
     {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "SKWA.F"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "SSAAF"
-    },
-    {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "SSAAY"
-    },
-    {
-      "currency": "SEK",
-      "exchange_mic": "XSTO",
-      "symbol": "SSAB-A.ST"
-    },
-    {
-      "currency": "SEK",
-      "exchange_mic": "XSTO",
-      "symbol": "SSAB-B.ST"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XHEL",
-      "symbol": "SSABAH.HE"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XHEL",
-      "symbol": "SSABBH.HE"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Large Cap",
   "name": "SSAB AB (publ)",
-  "primary_symbol": "SKWA.F",
+  "primary_symbol": "SSAAY",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

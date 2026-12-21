@@ -1,8 +1,12 @@
 {
   "country": "China",
   "country_code": "CN",
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "identifiers": {
+    "composite_figi": "BBG00XX9FBL7",
+    "figi": "BBG00XX9FBM6"
+  },
+  "industry": "Hospitality & Leisure",
+  "industry_group": "Leisure & Consumer Services",
   "kind": "stock",
   "listings": [
     {
@@ -15,7 +19,7 @@
   "name": "Huazhu Group Limited",
   "primary_symbol": "H1TH34.SA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

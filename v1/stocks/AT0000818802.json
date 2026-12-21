@@ -2,10 +2,12 @@
   "country": "Austria",
   "country_code": "AT",
   "identifiers": {
+    "composite_figi": "BBG000C3RNT8",
+    "figi": "BBG000C3RP77",
     "isin": "AT0000818802"
   },
-  "industry": "Air Freight & Logistics",
-  "industry_group": "Transportation",
+  "industry": "Hospitality & Leisure",
+  "industry_group": "Leisure & Consumer Services",
   "isin": "AT0000818802",
   "kind": "stock",
   "listings": [
@@ -13,19 +15,44 @@
       "currency": "EUR",
       "exchange_mic": "XWBO",
       "symbol": "DOC.VI"
+    },
+    {
+      "currency": "TRY",
+      "exchange_mic": "XIST",
+      "symbol": "DOCO.IS"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "DOQ.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "DOQ.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "DOQ.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "DOQ.SG"
     }
   ],
-  "market_cap_band": "Small Cap",
+  "market_cap_band": "Mid Cap",
   "name": "DO & CO Aktiengesellschaft",
   "primary_symbol": "DOC.VI",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Industrials",
+  "sector": "Consumer Discretionary",
   "summary": "DO & CO Aktiengesellschaft provides catering services in Austria, Turkey, Great Britain, the United States, Germany, and internationally. It operates through three divisions: Airline Catering; International Event Catering; and Restaurants, Lounges & Hotel. The Airline Catering division offers airline catering services. The International Event Catering division provides event catering and infrastructure services. The Restaurants, Lounges & Hotel division engages in the operation of restaurants and Demel cafés, lounges, hotels, and staff restaurants; and retail and airport gastronomy businesses. This segment also operates under Hédiard, HENRY the art of living, and Aioli brands. DO & CO Aktiengesellschaft was founded in 1981 and is based in Vienna, Austria.",
   "website": "http://www.doco.com"
 }

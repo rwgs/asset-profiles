@@ -6,7 +6,8 @@
     "figi": "BBG000BMP3Q6",
     "isin": "DE0005489561"
   },
-  "industry_group": "Consumer Durables & Apparel",
+  "industry": "Apparel & Luxury Goods",
+  "industry_group": "Consumer Goods & Apparel",
   "isin": "DE0005489561",
   "kind": "stock",
   "listings": [
@@ -17,8 +18,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "ULC.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XDUS",
       "symbol": "ULC.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "ULC.F"
     },
     {
       "currency": "EUR",
@@ -36,15 +47,17 @@
       "symbol": "ULC.SG"
     }
   ],
+  "market_cap_band": "Nano Cap",
   "name": "United Labels AG",
   "primary_symbol": "ULC.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "United Labels AG designs, produces, and distributes licensed textiles and toys. They offer a variety of products featuring popular characters and brands. The company's headquarters are located in Muenster, Germany."
+  "summary": "United Labels AG designs, produces, and distributes licensed textiles and toys. They offer a variety of products featuring popular characters and brands. The company's headquarters are located in Muenster, Germany.",
+  "website": "http://www.unitedlabels.com"
 }

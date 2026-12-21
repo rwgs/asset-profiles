@@ -1,13 +1,14 @@
 {
-  "country": "United States",
-  "country_code": "US",
+  "country": "Hong Kong",
+  "country_code": "HK",
   "identifiers": {
     "composite_figi": "BBG008LP0XH2",
     "cusip": "12562Y100",
     "figi": "BBG008LP0XM6",
     "isin": "US12562Y1001"
   },
-  "industry_group": "Commercial & Professional Services",
+  "industry": "Conglomerates",
+  "industry_group": "Industrial Goods",
   "isin": "US12562Y1001",
   "kind": "stock",
   "listings": [
@@ -15,17 +16,24 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "2CKA.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "CKHUY"
     }
   ],
+  "market_cap_band": "Large Cap",
   "name": "CK Hutchison Holdings Ltd. Reg.",
   "primary_symbol": "2CKA.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Industrials",
-  "summary": "CK Hutchison Holdings Limited is a multinational conglomerate with diverse business interests. The company operates in sectors including ports and related services, retail, infrastructure, energy, and telecommunications. CK Hutchison Holdings is headquartered in Hong Kong."
+  "summary": "CK Hutchison Holdings Limited is a multinational conglomerate with diverse business interests. The company operates in sectors including ports and related services, retail, infrastructure, energy, and telecommunications. CK Hutchison Holdings is headquartered in Hong Kong.",
+  "website": "http://www.ckh.com.hk"
 }

@@ -2,19 +2,29 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
-    "composite_figi": "BBG000BW55T8",
-    "figi": "BBG00J784LR3",
+    "composite_figi": "BBG000BS6286",
+    "figi": "BBG000BS62G7",
     "isin": "DE0007236101"
   },
   "industry": "Machinery",
-  "industry_group": "Capital Goods",
+  "industry_group": "Industrial Goods",
   "isin": "DE0007236101",
   "kind": "stock",
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XMIL",
+      "symbol": "1SIE.MI"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XBRU",
       "symbol": "SIA.BR"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "SIE.BE"
     },
     {
       "currency": "EUR",
@@ -23,8 +33,23 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "SIE.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "SIE.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAN",
+      "symbol": "SIE.HA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "SIE.HM"
     },
     {
       "currency": "EUR",
@@ -33,32 +58,23 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "SIE.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "SIE.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "SIE.TI"
     },
     {
       "currency": "EUR",
       "exchange_mic": "XWBO",
       "symbol": "SIE.VI"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "SIEB.F"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "SIEGY"
-    },
-    {
-      "currency": "INR",
-      "exchange_mic": "XBOM",
-      "symbol": "SIEMENS.BO"
-    },
-    {
-      "currency": "INR",
-      "exchange_mic": "XNSE",
-      "symbol": "SIEMENS.NS"
     },
     {
       "currency": "MXN",
@@ -71,11 +87,11 @@
       "symbol": "SMAWF"
     }
   ],
-  "market_cap_band": "Large Cap",
+  "market_cap_band": "Mega Cap",
   "name": "Siemens Aktiengesellschaft",
-  "primary_symbol": "SIA.BR",
+  "primary_symbol": "1SIE.MI",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

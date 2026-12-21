@@ -7,7 +7,7 @@
     "isin": "FR0011648716"
   },
   "industry": "Chemicals",
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry_group": "Basic Materials",
   "isin": "FR0011648716",
   "kind": "stock",
   "listings": [
@@ -33,6 +33,11 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "3C1.SG"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XPAR",
       "symbol": "ALCRB.PA"
     },
@@ -42,17 +47,17 @@
       "symbol": "COOSF"
     }
   ],
-  "market_cap_band": "Small Cap",
-  "name": "CARBIOS SA  EO -,70",
+  "market_cap_band": "Micro Cap",
+  "name": "Carbios SA",
   "primary_symbol": "3C1.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Health Care",
+  "sector": "Materials",
   "summary": "Carbios S.A. is a French biotechnology company pioneering new biological solutions to reinvent the life cycle of plastic and textile polymers. The company develops and industrializes enzymatic technologies to depolymerize various plastics, including PET, PLA, and other polymers. Carbios is headquartered in Saint-Beauzire, France.",
   "website": "http://www.carbios.fr"
 }

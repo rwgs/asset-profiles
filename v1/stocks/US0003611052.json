@@ -2,14 +2,21 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
+    "composite_figi": "BBG000BBGQF1",
     "cusip": "000361105",
+    "figi": "BBG000BBGQF1",
     "isin": "US0003611052"
   },
   "industry": "Aerospace & Defense",
-  "industry_group": "Capital Goods",
+  "industry_group": "Industrial Goods",
   "isin": "US0003611052",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "USD",
+      "exchange_mic": "XNYS",
+      "symbol": "AIR"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XDUS",
@@ -19,13 +26,18 @@
       "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "ARZ.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "ARZ.SG"
     }
   ],
-  "market_cap_band": "Small Cap",
+  "market_cap_band": "Mid Cap",
   "name": "AAR Corp.",
-  "primary_symbol": "ARZ.DU",
+  "primary_symbol": "AIR",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

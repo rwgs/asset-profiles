@@ -7,6 +7,8 @@
     "figi": "BBG008LYSWX7",
     "isin": "CA4591211095"
   },
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "CA4591211095",
   "kind": "stock",
   "listings": [
@@ -14,15 +16,34 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "8RE.SG"
+    },
+    {
+      "currency": "CAD",
+      "exchange_mic": "XCNQ",
+      "symbol": "IBAT.CN"
+    },
+    {
+      "currency": "CAD",
+      "exchange_mic": "XTSX",
+      "symbol": "IBAT.V"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "IBATF"
     }
   ],
+  "market_cap_band": "Nano Cap",
   "name": "International Battery Mets LtdR",
   "primary_symbol": "8RE.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "sector": "Materials",
+  "summary": "International Battery Metals Ltd., a technology company, engages in developing technologies for the extraction and processing of lithium from various sources. It focuses on lithium brine extraction from oil field brines for petro-lithium extraction projects. The company was formerly known as Rheingold Exploration Corp. and changed its name to International Battery Metals Ltd. in August 2017. International Battery Metals Ltd. was incorportaed in 2010 and is headquartered in Vancouver, Canada.",
+  "website": "http://ibatterymetals.com"
 }

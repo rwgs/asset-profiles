@@ -1,21 +1,29 @@
 {
   "country": "China",
   "country_code": "CN",
+  "identifiers": {
+    "cusip": "44975P103"
+  },
   "industry": "Biotechnology",
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "kind": "stock",
   "listings": [
     {
       "currency": "USD",
       "exchange_mic": "XNAS",
       "symbol": "IMAB"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "NBP"
     }
   ],
   "market_cap_band": "Small Cap",
   "name": "I-Mab",
   "primary_symbol": "IMAB",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

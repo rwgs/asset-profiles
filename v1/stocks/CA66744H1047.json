@@ -7,7 +7,8 @@
     "figi": "BBG000QJ8QG6",
     "isin": "CA66744H1047"
   },
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "CA66744H1047",
   "kind": "stock",
   "listings": [
@@ -15,17 +16,29 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "CA66744H1047.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "NWCCF"
+    },
+    {
+      "currency": "CAD",
+      "exchange_mic": "XTSX",
+      "symbol": "NWST.V"
     }
   ],
-  "name": "NORTHWEST COPPER CORP",
+  "market_cap_band": "Micro Cap",
+  "name": "NorthWest Copper Corp.",
   "primary_symbol": "CA66744H1047.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Materials",
-  "summary": "Northwest Copper Corp. is a mineral exploration company focused on advancing copper-gold porphyry deposits in British Columbia, Canada. The company is exploring and developing projects in the Skeena Arch region of British Columbia. They are focused on developing copper and gold resources."
+  "summary": "Northwest Copper Corp. is a mineral exploration company focused on advancing copper-gold porphyry deposits in British Columbia, Canada. The company is exploring and developing projects in the Skeena Arch region of British Columbia. They are focused on developing copper and gold resources.",
+  "website": "http://www.northwestcopper.ca"
 }

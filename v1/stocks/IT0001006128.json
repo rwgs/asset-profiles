@@ -2,13 +2,30 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG00JHW6VV0",
+    "figi": "BBG00JHW6VW9",
     "isin": "IT0001006128"
   },
-  "industry": "Air Freight & Logistics",
-  "industry_group": "Transportation",
+  "industry": "Transport Infrastructure",
+  "industry_group": "Transport & Logistics",
   "isin": "IT0001006128",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XLON",
+      "symbol": "0R9D.L"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "169.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "169.SG"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XMIL",
@@ -17,9 +34,9 @@
   ],
   "market_cap_band": "Small Cap",
   "name": "Aeroporto Guglielmo Marconi di Bologna S.p.A.",
-  "primary_symbol": "ADB.MI",
+  "primary_symbol": "0R9D.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

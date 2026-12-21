@@ -1,8 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
+  "identifiers": {
+    "composite_figi": "BBG00V4V3MW1",
+    "figi": "BBG00V4V3MX0"
+  },
   "industry": "Chemicals",
-  "industry_group": "Materials",
+  "industry_group": "Basic Materials",
   "kind": "stock",
   "listings": [
     {
@@ -11,10 +15,11 @@
       "symbol": "STGT-R.BK"
     }
   ],
+  "market_cap_band": "Small Cap",
   "name": "Sri Trang Gloves (Thailand) Public Company Limited",
   "primary_symbol": "STGT-R.BK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

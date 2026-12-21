@@ -7,8 +7,8 @@
     "figi": "BBG0147BN6T8",
     "isin": "GB00BP6MXD84"
   },
-  "industry": "Oil, Gas & Consumable Fuels",
-  "industry_group": "Energy",
+  "industry": "Oil, Gas & Fuels",
+  "industry_group": "Energy Production & Services",
   "isin": "GB00BP6MXD84",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,16 @@
       "currency": "USD",
       "exchange_mic": "XNYS",
       "symbol": "SHEL"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "R6C0.DE"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "RYDAF"
     },
     {
       "currency": "ARS",
@@ -47,7 +57,7 @@
   "name": "Shell plc",
   "primary_symbol": "SHEL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

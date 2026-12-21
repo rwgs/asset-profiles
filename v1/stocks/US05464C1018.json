@@ -8,7 +8,7 @@
     "isin": "US05464C1018"
   },
   "industry": "Aerospace & Defense",
-  "industry_group": "Capital Goods",
+  "industry_group": "Industrial Goods",
   "isin": "US05464C1018",
   "kind": "stock",
   "listings": [
@@ -18,9 +18,19 @@
       "symbol": "AXON"
     },
     {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0HKE.L"
+    },
+    {
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "TCS.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "TCS.DE"
     },
     {
       "currency": "EUR",
@@ -47,7 +57,7 @@
   "name": "Axon Enterprise Inc",
   "primary_symbol": "AXON",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

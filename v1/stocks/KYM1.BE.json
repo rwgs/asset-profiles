@@ -1,6 +1,8 @@
 {
   "country": "Russian Federation",
   "country_code": "RU",
+  "industry": "Banks",
+  "industry_group": "Banking",
   "kind": "stock",
   "listings": [
     {
@@ -9,13 +11,14 @@
       "symbol": "KYM1.BE"
     }
   ],
-  "name": "VTB BK GDR REG.S/1 RL-,01",
+  "name": "VTB Bank (public joint-stock company)",
   "primary_symbol": "KYM1.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "sector": "Financials"
 }

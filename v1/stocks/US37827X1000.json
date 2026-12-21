@@ -2,11 +2,13 @@
   "country": "Switzerland",
   "country_code": "CH",
   "identifiers": {
+    "composite_figi": "BBG00JSC0MH4",
     "cusip": "37827X100",
+    "figi": "BBG00JSC0MJ2",
     "isin": "US37827X1000"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "US37827X1000",
   "kind": "stock",
   "listings": [
@@ -17,51 +19,13 @@
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XDUS",
-      "symbol": "8GC.DU"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "8GC.F"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XHAN",
-      "symbol": "8GC.HA"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XMUN",
-      "symbol": "8GC.MU"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XSTU",
-      "symbol": "8GC.SG"
-    },
-    {
+      "exchange_mic": "ETLX",
       "symbol": "8GC.TI"
     },
     {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "8GCA.SG"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "GLCNF"
-    },
-    {
-      "currency": "GBP",
-      "exchange_mic": "XLON",
-      "symbol": "GLEN.L"
-    },
-    {
-      "currency": "ZAR",
-      "exchange_mic": "XJSE",
-      "symbol": "GLN.JO"
     },
     {
       "currency": "USD",
@@ -73,7 +37,7 @@
   "name": "Glencore plc",
   "primary_symbol": "0IVW.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

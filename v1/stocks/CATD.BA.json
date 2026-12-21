@@ -1,7 +1,12 @@
 {
   "country": "United States",
   "country_code": "US",
-  "industry_group": "Capital Goods",
+  "identifiers": {
+    "composite_figi": "BBG000FSXX20",
+    "figi": "BBG000FSXX20"
+  },
+  "industry": "Machinery",
+  "industry_group": "Industrial Goods",
   "kind": "stock",
   "listings": [
     {
@@ -10,15 +15,15 @@
       "symbol": "CATD.BA"
     }
   ],
-  "name": "CATERPILLAR INC",
+  "name": "Caterpillar Inc",
   "primary_symbol": "CATD.BA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Industrials",
-  "summary": "CATERPILLAR INC. is a manufacturer of construction and mining equipment, diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives. The company also provides financial products and services. Caterpillar is headquartered in Deerfield, Illinois."
+  "summary": "Caterpillar Inc. is a manufacturer of construction and mining equipment, diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives. The company also provides financial products and services. Caterpillar is headquartered in Deerfield, Illinois."
 }

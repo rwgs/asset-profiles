@@ -7,8 +7,8 @@
     "figi": "BBG000BB4FW9",
     "isin": "US3434981011"
   },
-  "industry": "Food & Staples Retailing",
-  "industry_group": "Food & Staples Retailing",
+  "industry": "Food Products",
+  "industry_group": "Food, Drinks & Tobacco",
   "isin": "US3434981011",
   "kind": "stock",
   "listings": [
@@ -24,6 +24,11 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "FWF.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "FWF.F"
     },
@@ -33,11 +38,11 @@
       "symbol": "FWF.SG"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Small Cap",
   "name": "Flowers Foods, Inc.",
   "primary_symbol": "FLO",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -2,10 +2,12 @@
   "country": "France",
   "country_code": "FR",
   "identifiers": {
+    "composite_figi": "BBG00CVVGPB5",
+    "figi": "BBG00CVVGPD3",
     "isin": "FR0013154002"
   },
-  "industry": "Health Care Equipment & Supplies",
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry": "Life Science Tools",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "FR0013154002",
   "kind": "stock",
   "listings": [
@@ -13,6 +15,21 @@
       "currency": "EUR",
       "exchange_mic": "XLON",
       "symbol": "0RG8.IL"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "56S1.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "56S1.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "56S1.DU"
     },
     {
       "currency": "EUR",
@@ -44,13 +61,13 @@
   "name": "Sartorius Stedim Biotech",
   "primary_symbol": "0RG8.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Health Care",
-  "summary": "SARTORIUS STEDIM BIOTECH SA is a French company that provides equipment and services for the biopharmaceutical industry. The company's products are used in the development and manufacturing of biopharmaceuticals. SARTORIUS STEDIM BIOTECH SA is headquartered in Aubagne, France.",
+  "summary": "Sartorius Stedim Biotech is a French company that provides equipment and services for the biopharmaceutical industry. The company's products are used in the development and manufacturing of biopharmaceuticals. SARTORIUS STEDIM BIOTECH SA is headquartered in Aubagne, France.",
   "website": "http://www.sartorius.com"
 }

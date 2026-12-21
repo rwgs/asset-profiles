@@ -1,8 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry": "Diversified Telecommunication Services",
-  "industry_group": "Telecommunication Services",
+  "identifiers": {
+    "composite_figi": "BBG0058JGJ36",
+    "figi": "BBG0058JGJX3"
+  },
+  "industry": "Fixed & Integrated Telecom",
+  "industry_group": "Telecommunications",
   "kind": "stock",
   "listings": [
     {
@@ -15,7 +19,7 @@
   "name": "Forth Smart Service Public Company Limited",
   "primary_symbol": "FSMART-R.BK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

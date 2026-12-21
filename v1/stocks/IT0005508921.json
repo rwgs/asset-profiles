@@ -2,10 +2,12 @@
   "country": "Italy",
   "country_code": "IT",
   "identifiers": {
+    "composite_figi": "BBG000S9BZH1",
+    "figi": "BBG000S9C0C2",
     "isin": "IT0005508921"
   },
   "industry": "Banks",
-  "industry_group": "Banks",
+  "industry_group": "Banking",
   "isin": "IT0005508921",
   "kind": "stock",
   "listings": [
@@ -26,6 +28,21 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "MPI0.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "MPI0.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "MPI0.MU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "MPIN.F"
     },
@@ -35,11 +52,11 @@
       "symbol": "MPIN.MU"
     }
   ],
-  "market_cap_band": "Small Cap",
-  "name": "BANCA MONTE DEI PASCHI DI SIENA SPA",
+  "market_cap_band": "Large Cap",
+  "name": "Banca Monte dei Paschi di Siena S.p.A.",
   "primary_symbol": "0RK6.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

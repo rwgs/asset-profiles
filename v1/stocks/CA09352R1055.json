@@ -2,30 +2,42 @@
   "country": "Canada",
   "country_code": "CA",
   "identifiers": {
-    "composite_figi": "BBG001WSFLP0",
+    "composite_figi": "BBG0018GDHT0",
     "cusip": "09352R105",
-    "figi": "BBG001WSFLT6",
+    "figi": "BBG0018HM4M4",
     "isin": "CA09352R1055"
   },
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "CA09352R1055",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "CAD",
+      "exchange_mic": "XTSX",
+      "symbol": "BAG.V"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "BCW1.F"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "CA09352R1055.SG"
     }
   ],
-  "name": "BLENDE SILVER CORP",
-  "primary_symbol": "CA09352R1055.SG",
+  "market_cap_band": "Nano Cap",
+  "name": "Blende Silver Corp.",
+  "primary_symbol": "BAG.V",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Materials",
-  "summary": "BLENDE SILVER CORP is a mineral exploration company focused on acquiring and exploring silver properties. The company's primary focus is on the Blende property in Yukon, Canada. Blende Silver Corp. is headquartered in Vancouver, British Columbia, Canada."
+  "summary": "Blende Silver Corp is a mineral exploration company focused on acquiring and developing precious metal projects. The company's primary focus is on silver exploration in potentially prospective regions. Blende Silver Corp is based in Vancouver, Canada."
 }

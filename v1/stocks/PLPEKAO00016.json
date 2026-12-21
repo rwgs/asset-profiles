@@ -2,9 +2,12 @@
   "country": "Poland",
   "country_code": "PL",
   "identifiers": {
+    "composite_figi": "BBG000QT91B3",
+    "figi": "BBG000QT9374",
     "isin": "PLPEKAO00016"
   },
-  "industry_group": "Banks",
+  "industry": "Banks",
+  "industry_group": "Banking",
   "isin": "PLPEKAO00016",
   "kind": "stock",
   "listings": [
@@ -37,19 +40,24 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "BP1.SG"
+    },
+    {
+      "currency": "PLN",
+      "exchange_mic": "XWAR",
+      "symbol": "PEO.WA"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Large Cap",
   "name": "Bank Polska Kasa Opieki S.A.",
   "primary_symbol": "0DP0.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "BANK POLSKA KASA OPIEKI SA BANK is a Polish bank that offers a range of financial services to individuals and businesses. The bank provides retail and corporate banking products, including loans, deposits, and investment services, with headquarters in Warsaw, Poland.",
+  "summary": "Bank Polska Kasa Opieki S.A. is a Polish bank that offers a range of financial services to individuals and businesses. The bank provides retail and corporate banking products, including loans, deposits, and investment services, with headquarters in Warsaw, Poland.",
   "website": "http://www.pekao.com.pl"
 }

@@ -5,7 +5,8 @@
     "composite_figi": "BBG000BR6V48",
     "isin": "DK0010272632"
   },
-  "industry_group": "Technology Hardware & Equipment",
+  "industry": "Medical Devices & Supplies",
+  "industry_group": "Health Care Equipment & Providers",
   "isin": "DK0010272632",
   "kind": "stock",
   "listings": [
@@ -15,20 +16,62 @@
       "symbol": "DK0010272632.SW"
     },
     {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "GGNDF"
+    },
+    {
+      "currency": "DKK",
+      "exchange_mic": "XCSE",
+      "symbol": "GN.CO"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "GNN.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "GNN.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "GNN.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "GNN.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "GNN.MU"
+    },
+    {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "GNN.SG"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XWBO",
+      "symbol": "GNSN.VI"
     }
   ],
+  "market_cap_band": "Mid Cap",
   "name": "GN Store Nord A/S",
   "primary_symbol": "DK0010272632.SW",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Information Technology",
-  "summary": "GN Store Nord A/S is a Danish company that develops, manufactures, and markets audio and video solutions. The company operates through its Jabra (audio) and ReSound (hearing aids) divisions. GN Store Nord is headquartered in Ballerup, Denmark."
+  "sector": "Health Care",
+  "summary": "GN Store Nord A/S is a Danish company that develops, manufactures, and markets audio and video solutions. The company operates through its Jabra (audio) and ReSound (hearing aids) divisions. GN Store Nord is headquartered in Ballerup, Denmark.",
+  "website": "http://www.gn.com"
 }

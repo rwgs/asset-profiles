@@ -3,25 +3,46 @@
   "country_code": "FR",
   "identifiers": {
     "composite_figi": "BBG00YHKJCC2",
-    "figi": "BBG00YHKJCH7",
+    "figi": "BBG00YHKJCF9",
     "isin": "FR0014000P11"
   },
+  "industry": "Industrial Distribution & Rental",
+  "industry_group": "Industrial Goods",
   "isin": "FR0014000P11",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "6WW.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "6WW.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XPAR",
+      "symbol": "ALWF.PA"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "FR0014000P11.SG"
     }
   ],
-  "name": "WINFARM SAS",
-  "primary_symbol": "FR0014000P11.SG",
+  "market_cap_band": "Nano Cap",
+  "name": "Winfarm S.A.",
+  "primary_symbol": "6WW.DU",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "sector": "Industrials",
+  "summary": "WINFARM Société anonyme provides a range of consulting and distance selling services for equipment and solutions to breeders and the agricultural worldwide. The company is headquartered in Loudéac, France.",
+  "website": "https://www.winfarm-group.com"
 }

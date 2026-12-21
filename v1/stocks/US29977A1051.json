@@ -8,7 +8,7 @@
     "isin": "US29977A1051"
   },
   "industry": "Capital Markets",
-  "industry_group": "Diversified Financials",
+  "industry_group": "Investing, Lending & Payments",
   "isin": "US29977A1051",
   "kind": "stock",
   "listings": [
@@ -23,8 +23,14 @@
       "symbol": "EVR.MX"
     },
     {
+      "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "QGJ.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "QGJ.DE"
     },
     {
       "currency": "EUR",
@@ -41,7 +47,7 @@
   "name": "Evercore Inc.",
   "primary_symbol": "EVR",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

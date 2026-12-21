@@ -1,7 +1,11 @@
 {
   "country": "Turkey",
-  "industry": "Consumer Finance",
-  "industry_group": "Diversified Financials",
+  "identifiers": {
+    "composite_figi": "BBG000BXL750",
+    "figi": "BBG000BXL7K3"
+  },
+  "industry": "Consumer Lending",
+  "industry_group": "Investing, Lending & Payments",
   "kind": "stock",
   "listings": [
     {
@@ -14,7 +18,7 @@
   "name": "Creditwest Faktoring Anonim Sirketi",
   "primary_symbol": "CRDFA.IS",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -3,31 +3,46 @@
   "country_code": "SE",
   "identifiers": {
     "composite_figi": "BBG01FC8CFN2",
-    "figi": "BBG01FC8CFS7",
+    "figi": "BBG01FC8CFV3",
     "isin": "SE0005034550"
   },
-  "industry": "Real Estate Management & Development",
-  "industry_group": "Real Estate",
+  "industry": "Real Estate Development & Services",
+  "industry_group": "Real Estate Development & Services",
   "isin": "SE0005034550",
   "kind": "stock",
   "listings": [
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "4M2B.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "4M2B.F"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "4M2B.SG"
+    },
+    {
+      "currency": "SEK",
+      "exchange_mic": "XSTO",
+      "symbol": "NEOBO.ST"
     }
   ],
-  "market_cap_band": "Small Cap",
-  "name": "Amasten Fastighets AB (publ)",
-  "primary_symbol": "4M2B.SG",
+  "market_cap_band": "Micro Cap",
+  "name": "Neobo Fastigheter",
+  "primary_symbol": "4M2B.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Real Estate",
-  "summary": "Amasten Fastighets AB (publ) builds, develops, and manages real estate properties in Sweden. It also develops and manages housing properties. The company was formerly known as Amasten Holding AB (publ) and changed its name to Amasten Fastighets AB (publ) in November 2017. Amasten Fastighets AB (publ) is headquartered in Stockholm, Sweden.",
-  "website": "http://www.amasten.se"
+  "summary": "Neobo Fastigheter AB (publ) is a Swedish property company dedicated to the management and enhancement of rental assets across the country. Its operations encompass a variety of offerings, including residential apartments, parking facilities, and commercial premises. Founded in 1999, the firm is headquartered in Stockholm, Sweden. In December 2022, it rebranded from its previous name, Amasten Fastighets AB (publ), to Neobo Fastigheter AB (publ).",
+  "website": "https://www.neobo.se"
 }

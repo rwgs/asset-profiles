@@ -1,7 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry_group": "Commercial & Professional Services",
+  "identifiers": {
+    "composite_figi": "BBG000C4RPG5",
+    "figi": "BBG000C4RRS8"
+  },
+  "industry": "Conglomerates",
+  "industry_group": "Industrial Goods",
   "kind": "stock",
   "listings": [
     {
@@ -10,15 +15,17 @@
       "symbol": "NVAI.SG"
     }
   ],
-  "name": "Loxley PCL Reg. Shares (NVDRs)",
+  "market_cap_band": "Micro Cap",
+  "name": "Loxley Public Company Limited",
   "primary_symbol": "NVAI.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Industrials",
-  "summary": "Loxley PCL is a diversified Thai conglomerate with interests in information technology, energy, trading, and services. The company provides IT solutions, infrastructure development, and trading of various products. Loxley PCL is headquartered in Bangkok, Thailand."
+  "summary": "Loxley PCL is a diversified Thai conglomerate with interests in information technology, energy, trading, and services. The company provides IT solutions, infrastructure development, and trading of various products. Loxley PCL is headquartered in Bangkok, Thailand.",
+  "website": "http://www.loxley.co.th"
 }

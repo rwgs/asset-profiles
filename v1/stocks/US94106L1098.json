@@ -7,8 +7,8 @@
     "figi": "BBG000BWVV12",
     "isin": "US94106L1098"
   },
-  "industry": "Transportation Infrastructure",
-  "industry_group": "Transportation",
+  "industry": "Commercial Services",
+  "industry_group": "Business Services",
   "isin": "US94106L1098",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,11 @@
       "currency": "USD",
       "exchange_mic": "XNYS",
       "symbol": "WM"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0LTG.L"
     },
     {
       "currency": "USD",
@@ -53,6 +58,8 @@
       "symbol": "UWS.SG"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "UWS.TI"
     },
     {
@@ -75,7 +82,7 @@
   "name": "Waste Management, Inc.",
   "primary_symbol": "WM",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

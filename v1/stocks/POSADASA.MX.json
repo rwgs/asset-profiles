@@ -1,8 +1,12 @@
 {
   "country": "Mexico",
   "country_code": "MX",
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "identifiers": {
+    "composite_figi": "BBG000LXPF93",
+    "figi": "BBG000LXPF93"
+  },
+  "industry": "Hospitality & Leisure",
+  "industry_group": "Leisure & Consumer Services",
   "kind": "stock",
   "listings": [
     {
@@ -15,7 +19,7 @@
   "name": "Grupo Posadas, S.A.B. de C.V.",
   "primary_symbol": "POSADASA.MX",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

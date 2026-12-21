@@ -2,10 +2,12 @@
   "country": "Poland",
   "country_code": "PL",
   "identifiers": {
-    "composite_figi": "BBG001BMT237",
+    "composite_figi": "BBG00JF7HHL7",
+    "figi": "BBG00JF7HHN5",
     "isin": "PLDINPL00011"
   },
-  "industry_group": "Food & Staples Retailing",
+  "industry": "Grocery & Drug Retail",
+  "industry_group": "Staples Retail",
   "isin": "PLDINPL00011",
   "kind": "stock",
   "listings": [
@@ -13,17 +15,34 @@
       "currency": "PLN",
       "exchange_mic": "XLON",
       "symbol": "0TCP.IL"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "5Y2.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "5Y2.MU"
+    },
+    {
+      "currency": "PLN",
+      "exchange_mic": "XWAR",
+      "symbol": "DNP.WA"
     }
   ],
-  "name": "DINO POLSKA SA DINO POLSKA ORD",
+  "market_cap_band": "Mid Cap",
+  "name": "Dino Polska S.A.",
   "primary_symbol": "0TCP.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Staples",
-  "summary": "DINO POLSKA SA is a Polish retail company operating a chain of grocery stores. The stores are located mainly in smaller towns and rural areas throughout Poland. DINO POLSKA is headquartered in Krotoszyn, Poland."
+  "summary": "DINO POLSKA SA is a Polish retail company operating a chain of grocery stores. The stores are located mainly in smaller towns and rural areas throughout Poland. DINO POLSKA is headquartered in Krotoszyn, Poland.",
+  "website": "http://grupadino.pl"
 }

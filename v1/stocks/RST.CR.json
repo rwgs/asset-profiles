@@ -1,9 +1,14 @@
 {
-  "country": "United Kingdom",
-  "country_code": "GB",
+  "country": "Venezuela, Bolivarian Republic of",
+  "country_code": "VE",
+  "identifiers": {
+    "composite_figi": "BBG000BX0HL3",
+    "figi": "BBG000BX0J20"
+  },
   "kind": "stock",
   "listings": [
     {
+      "currency": "VES",
       "exchange_mic": "BVCA",
       "symbol": "RST.CR"
     }
@@ -11,7 +16,7 @@
   "name": "C.A. RON SANTA TERESA",
   "primary_symbol": "RST.CR",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -2,10 +2,12 @@
   "country": "Luxembourg",
   "country_code": "LU",
   "identifiers": {
+    "composite_figi": "BBG00JHWCH44",
+    "figi": "BBG00JVX9MZ5",
     "isin": "LU1673108939"
   },
-  "industry": "Real Estate Management & Development",
-  "industry_group": "Real Estate",
+  "industry": "Real Estate Development & Services",
+  "industry_group": "Real Estate Development & Services",
   "isin": "LU1673108939",
   "kind": "stock",
   "listings": [
@@ -13,6 +15,11 @@
       "currency": "EUR",
       "exchange_mic": "XLON",
       "symbol": "0RUH.IL"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "AANNF"
     },
     {
       "currency": "EUR",
@@ -60,17 +67,17 @@
       "symbol": "TOWN.VI"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Small Cap",
   "name": "Aroundtown SA",
   "primary_symbol": "0RUH.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Real Estate",
-  "summary": "AROUNDTOWN SA is a Luxembourg-based real estate company specializing in income-generating properties primarily in Germany and the Netherlands. The company focuses on commercial and residential real estate assets. AROUNDTOWN SA is headquartered in Luxembourg City, Luxembourg.",
+  "summary": "Aroundtown SA is a Luxembourg-based real estate company specializing in income-generating properties primarily in Germany and the Netherlands. The company focuses on commercial and residential real estate assets. AROUNDTOWN SA is headquartered in Luxembourg City, Luxembourg.",
   "website": "http://www.aroundtown.de"
 }

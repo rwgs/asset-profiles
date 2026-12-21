@@ -1,8 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "identifiers": {
+    "composite_figi": "BBG000BX6463",
+    "figi": "BBG000BX64H1"
+  },
+  "industry": "Hospitality & Leisure",
+  "industry_group": "Leisure & Consumer Services",
   "kind": "stock",
   "listings": [
     {
@@ -15,7 +19,7 @@
   "name": "Shangri-La Hotel Public Company Limited",
   "primary_symbol": "SHANG-R.BK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

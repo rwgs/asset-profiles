@@ -7,8 +7,8 @@
     "figi": "BBG000CPJ107",
     "isin": "US88033G4073"
   },
-  "industry": "Health Care Equipment & Supplies",
-  "industry_group": "Health Care Equipment & Services",
+  "industry": "Health Care Providers",
+  "industry_group": "Health Care Equipment & Providers",
   "isin": "US88033G4073",
   "kind": "stock",
   "listings": [
@@ -21,6 +21,11 @@
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "THC1.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "THC1.DE"
     },
     {
       "currency": "EUR",
@@ -47,7 +52,7 @@
   "name": "Tenet Healthcare Corporation",
   "primary_symbol": "THC",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

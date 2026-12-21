@@ -5,7 +5,8 @@
     "composite_figi": "BBG000BDZZ11",
     "isin": "GB00B082RF11"
   },
-  "industry_group": "Commercial & Professional Services",
+  "industry": "Professional Services",
+  "industry_group": "Business Services",
   "isin": "GB00B082RF11",
   "kind": "stock",
   "listings": [
@@ -15,9 +16,24 @@
       "symbol": "GB00B082RF11.SW"
     },
     {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "RKLIF"
+    },
+    {
+      "currency": "GBP",
+      "exchange_mic": "XLON",
+      "symbol": "RTO.L"
+    },
+    {
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "RTO1.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "RTO1.DE"
     },
     {
       "currency": "EUR",
@@ -26,19 +42,31 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "RTO1.F"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "RTO1.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "RTO1.SG"
     }
   ],
+  "market_cap_band": "Mid Cap",
   "name": "Rentokil Initial plc",
   "primary_symbol": "GB00B082RF11.SW",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Industrials",
-  "summary": "RENTOKIL INITIAL PLC provides pest control, hygiene, and workwear services. Their business model involves offering services to businesses and homes to control pests, maintain hygiene standards, and provide workwear solutions, generating revenue through service contracts and product sales. The company is headquartered in Crawley, UK."
+  "summary": "Rentokil Initial plc provides pest control, hygiene, and workwear services. Their business model involves offering services to businesses and homes to control pests, maintain hygiene standards, and provide workwear solutions, generating revenue through service contracts and product sales. The company is headquartered in Crawley, UK.",
+  "website": "http://www.rentokil-initial.com"
 }

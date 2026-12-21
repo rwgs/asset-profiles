@@ -8,7 +8,7 @@
     "isin": "US1508701034"
   },
   "industry": "Chemicals",
-  "industry_group": "Materials",
+  "industry_group": "Basic Materials",
   "isin": "US1508701034",
   "kind": "stock",
   "listings": [
@@ -34,6 +34,11 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "DG3.DE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "DG3.F"
     },
@@ -41,13 +46,18 @@
       "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "DG3.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "DG3.SG"
     }
   ],
   "market_cap_band": "Mid Cap",
   "name": "Celanese Corporation",
   "primary_symbol": "CE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -1,7 +1,10 @@
 {
   "country": "Turkey",
-  "industry": "Equity Real Estate Investment Trusts (REITs)",
-  "industry_group": "Real Estate",
+  "identifiers": {
+    "composite_figi": "BBG003BXYNV6",
+    "figi": "BBG003BXYNY3"
+  },
+  "industry_group": "REITs",
   "kind": "stock",
   "listings": [
     {
@@ -14,7 +17,7 @@
   "name": "Halk Gayrimenkul Yatirim Ortakligi A.S",
   "primary_symbol": "HLGYO.IS",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

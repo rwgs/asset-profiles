@@ -1,7 +1,12 @@
 {
   "country": "Thailand",
   "country_code": "TH",
-  "industry_group": "Materials",
+  "identifiers": {
+    "composite_figi": "BBG000BQ1SW1",
+    "figi": "BBG000BQ1VJ9"
+  },
+  "industry": "Oil, Gas & Fuels",
+  "industry_group": "Energy Production & Services",
   "kind": "stock",
   "listings": [
     {
@@ -10,15 +15,17 @@
       "symbol": "TPY1.SG"
     }
   ],
-  "name": "Tipco Asphalt PCL Reg. Shares (",
+  "market_cap_band": "Small Cap",
+  "name": "Tipco Asphalt Public Company Limited",
   "primary_symbol": "TPY1.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Materials",
-  "summary": "Tipco Asphalt Public Company Limited manufactures and distributes asphalt products for road construction and maintenance. The company operates in Thailand and internationally, offering various types of asphalt, including paving asphalt, modified asphalt, and specialty asphalt products. Tipco Asphalt is headquartered in Bangkok, Thailand."
+  "sector": "Energy",
+  "summary": "Tipco Asphalt Public Company Limited manufactures and distributes asphalt products for road construction and maintenance. The company operates in Thailand and internationally, offering various types of asphalt, including paving asphalt, modified asphalt, and specialty asphalt products. Tipco Asphalt is headquartered in Bangkok, Thailand.",
+  "website": "http://www.tipcoasphalt.com"
 }

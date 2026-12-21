@@ -6,7 +6,8 @@
     "cusip": "68622C108",
     "isin": "CA68622C1086"
   },
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "CA68622C1086",
   "kind": "stock",
   "listings": [
@@ -14,17 +15,24 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "CA68622C1086.SG"
+    },
+    {
+      "currency": "CAD",
+      "exchange_mic": "XCNQ",
+      "symbol": "ORGN.CN"
     }
   ],
-  "name": "ORIGEN RESOURCES INC",
+  "market_cap_band": "Nano Cap",
+  "name": "Origen Resources Inc.",
   "primary_symbol": "CA68622C1086.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Materials",
-  "summary": "Origen Resources Inc. is a mineral exploration company focused on the acquisition and development of mineral resource properties. The company focuses on base and precious metals projects. They are based in Canada."
+  "summary": "Origen Resources Inc. is a mineral exploration company focused on the acquisition and development of mineral resource properties. The company focuses on base and precious metals projects. They are based in Canada.",
+  "website": "http://www.origenresources.com"
 }

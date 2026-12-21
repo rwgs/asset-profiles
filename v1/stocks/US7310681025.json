@@ -8,7 +8,7 @@
     "isin": "US7310681025"
   },
   "industry": "Automobiles",
-  "industry_group": "Automobiles & Components",
+  "industry_group": "Automotive",
   "isin": "US7310681025",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,11 @@
       "currency": "USD",
       "exchange_mic": "XNYS",
       "symbol": "PII"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0KJQ.L"
     },
     {
       "currency": "MXN",
@@ -26,6 +31,11 @@
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "PL6.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "PL6.DE"
     },
     {
       "currency": "EUR",
@@ -47,7 +57,7 @@
   "name": "Polaris Inc.",
   "primary_symbol": "PII",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

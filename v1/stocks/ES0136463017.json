@@ -2,9 +2,11 @@
   "country": "Spain",
   "country_code": "ES",
   "identifiers": {
+    "composite_figi": "BBG00JHVT1G0",
+    "figi": "BBG00SY785S5",
     "isin": "ES0136463017"
   },
-  "industry": "Independent Power and Renewable Electricity Producers",
+  "industry": "Power Producers & Renewables",
   "industry_group": "Utilities",
   "isin": "ES0136463017",
   "kind": "stock",
@@ -16,8 +18,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "54F.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "54F.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "54F.SG"
     },
     {
       "currency": "EUR",
@@ -29,7 +41,7 @@
   "name": "Audax Renovables SA",
   "primary_symbol": "0EIB.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

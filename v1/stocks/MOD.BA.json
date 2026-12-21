@@ -1,7 +1,12 @@
 {
   "country": "United States",
   "country_code": "US",
-  "industry_group": "Food, Beverage & Tobacco",
+  "identifiers": {
+    "composite_figi": "BBG000FSTR46",
+    "figi": "BBG000FSTR46"
+  },
+  "industry": "Tobacco",
+  "industry_group": "Food, Drinks & Tobacco",
   "kind": "stock",
   "listings": [
     {
@@ -10,15 +15,15 @@
       "symbol": "MOD.BA"
     }
   ],
-  "name": "ALTRIA GROUP INC",
+  "name": "Altria Group Inc",
   "primary_symbol": "MOD.BA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Staples",
-  "summary": "ALTRIA GROUP INC is a holding company that manufactures and sells cigarettes, smokeless products, and related tobacco products in the United States. Their brands include Marlboro, Black & Mild, Copenhagen, Skoal, and on!. The company is headquartered in Richmond, Virginia."
+  "summary": "Altria Group Inc is a holding company that manufactures and sells cigarettes, smokeless products, and related tobacco products in the United States. Their brands include Marlboro, Black & Mild, Copenhagen, Skoal, and on!. The company is headquartered in Richmond, Virginia."
 }

@@ -2,11 +2,13 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
+    "composite_figi": "BBG00L07HM73",
     "cusip": "44916T107",
+    "figi": "BBG00L07HM73",
     "isin": "US44916T1079"
   },
-  "industry": "Commercial Services & Supplies",
-  "industry_group": "Commercial & Professional Services",
+  "industry": "Commercial Services",
+  "industry_group": "Business Services",
   "isin": "US44916T1079",
   "kind": "stock",
   "listings": [
@@ -34,13 +36,18 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "8HY.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "HYREQ"
     }
   ],
   "market_cap_band": "Micro Cap",
   "name": "HyreCar Inc.",
   "primary_symbol": "HYRE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -2,28 +2,52 @@
   "country": "Norway",
   "country_code": "NO",
   "identifiers": {
-    "composite_figi": "BBG000BK0D58",
+    "composite_figi": "BBG00YRWX6G8",
+    "figi": "BBG00YRWX6J5",
     "isin": "NO0010631567"
   },
-  "industry_group": "Banks",
+  "industry": "Banks",
+  "industry_group": "Banking",
   "isin": "NO0010631567",
   "kind": "stock",
   "listings": [
     {
       "currency": "NOK",
+      "exchange_mic": "XLON",
+      "symbol": "0Q57.IL"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "B4M1.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "B4M1.SG"
+    },
+    {
+      "currency": "NOK",
       "exchange_mic": "XSWX",
       "symbol": "NO0010631567.SW"
+    },
+    {
+      "currency": "NOK",
+      "exchange_mic": "XOSL",
+      "symbol": "SB1NO.OL"
     }
   ],
-  "name": "SPAREBANK 1 SR BANK ASA",
-  "primary_symbol": "NO0010631567.SW",
+  "market_cap_band": "Mid Cap",
+  "name": "SPAREBANK 1 SR BANK ASA SPAREBA",
+  "primary_symbol": "0Q57.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "SpareBank 1 SR-Bank ASA is a regional bank providing financial services to individuals and businesses in Southwestern Norway. The bank offers a range of products, including loans, deposits, insurance, and investment services. SpareBank 1 SR-Bank is headquartered in Stavanger, Norway."
+  "summary": "SPAREBANK 1 SR BANK ASA is a Norwegian regional bank offering financial services to individuals and businesses in the Rogaland region of Norway. The bank provides services such as loans, deposits, and insurance. Its headquarters are located in Stavanger, Norway.",
+  "website": "http://www.sparebank1.no/nb/sr-bank"
 }

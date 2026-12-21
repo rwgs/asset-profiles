@@ -6,7 +6,8 @@
     "figi": "BBG000FVX098",
     "isin": "GB00B012TP20"
   },
-  "industry_group": "Retailing",
+  "industry": "Specialty Retail",
+  "industry_group": "Retail",
   "isin": "GB00B012TP20",
   "kind": "stock",
   "listings": [
@@ -17,19 +18,36 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "HDK.F"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "HDK.MU"
+    },
+    {
+      "currency": "GBP",
+      "exchange_mic": "XLON",
+      "symbol": "HFD.L"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "HLFDF"
     }
   ],
-  "name": "HALFORDS GROUP  LS -,01",
+  "market_cap_band": "Small Cap",
+  "name": "Halfords Group plc",
   "primary_symbol": "HDK.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "Halford Group Plc is a retailer of motoring and cycling products and services. The company operates through a network of retail stores and autocentres across the UK and Ireland. The company is headquartered in Redditch, United Kingdom."
+  "summary": "Halfords Group plc, through its subsidiaries, provides motoring and cycling products and services in the United Kingdom and the Republic of Ireland. Its Retail segment is involved in the retail of automotive, cars, leisure, cycling products, scooters, and parts, as well as clothing and accessories through its stores. The company's Car Servicing segment provides garage servicing, maintenance, and auto repair services. As of April 03, 2020, it operated 446 Halfords stores, 26 Performance Cycling stores, 371 garages, and 75 mobile service vans. The company also sells its products to customers through halfords.com, cyclerepublic.com, and tredz.co.uk for pick up at their local stores or direct home delivery, as well as provides garage-booking services online at halfordsautocentres.com. Halfords Group plc was founded in 1892 and is based in Redditch, the United Kingdom.",
+  "website": "http://www.halfordscompany.com"
 }

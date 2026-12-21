@@ -6,7 +6,8 @@
     "figi": "BBG001FBRYG5",
     "isin": "GB0000536739"
   },
-  "industry_group": "Capital Goods",
+  "industry": "Commercial Services",
+  "industry_group": "Business Services",
   "isin": "GB0000536739",
   "kind": "stock",
   "listings": [
@@ -17,19 +18,36 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "0LC.F"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XMUN",
       "symbol": "0LC.MU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "0LC.SG"
+    },
+    {
+      "currency": "GBP",
+      "exchange_mic": "XLON",
+      "symbol": "AHT.L"
     }
   ],
-  "name": "ASHTEAD GRP PLC  LS-,10",
+  "market_cap_band": "Large Cap",
+  "name": "Ashtead Group plc",
   "primary_symbol": "0LC.DU",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Industrials",
-  "summary": "Ashtead Group plc is an international equipment rental company operating in the United States, Canada, and the United Kingdom. Through its Sunbelt Rentals brand, the company provides a wide range of construction, industrial, and event equipment for rent. Ashtead is headquartered in London, United Kingdom"
+  "summary": "Ashtead Group plc is an international equipment rental company operating in the United States, Canada, and the United Kingdom. Through its Sunbelt Rentals brand, the company provides a wide range of construction, industrial, and event equipment for rent. Ashtead is headquartered in London, United Kingdom.",
+  "website": "http://www.ashtead-group.com"
 }

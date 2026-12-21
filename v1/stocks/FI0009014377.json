@@ -7,7 +7,7 @@
     "isin": "FI0009014377"
   },
   "industry": "Pharmaceuticals",
-  "industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry_group": "Pharma, Biotech & Life Sciences",
   "isin": "FI0009014377",
   "kind": "stock",
   "listings": [
@@ -32,6 +32,11 @@
       "symbol": "OFK.MU"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "OFK.SG"
+    },
+    {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "ORINF"
@@ -39,19 +44,14 @@
     {
       "currency": "EUR",
       "exchange_mic": "XHEL",
-      "symbol": "ORNAV.HE"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XHEL",
       "symbol": "ORNBV.HE"
     }
   ],
-  "market_cap_band": "Mid Cap",
-  "name": "ORION CORP. B",
+  "market_cap_band": "Large Cap",
+  "name": "Orion Oyj Class B",
   "primary_symbol": "OFK.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

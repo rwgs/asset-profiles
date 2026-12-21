@@ -2,10 +2,12 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
+    "composite_figi": "BBG00G4XC8H8",
+    "figi": "BBG00G4XC8K4",
     "isin": "SE0007640156"
   },
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "industry": "Hospitality & Leisure",
+  "industry_group": "Leisure & Consumer Services",
   "isin": "SE0007640156",
   "kind": "stock",
   "listings": [
@@ -43,19 +45,24 @@
       "currency": "SEK",
       "exchange_mic": "XSTO",
       "symbol": "SHOT.ST"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "SHTRF"
     }
   ],
   "market_cap_band": "Small Cap",
   "name": "Scandic Hotels Group AB",
   "primary_symbol": "0RD7.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "SCANDIC HOTELS GROUP AB is a Nordic hotel chain with a large portfolio of hotels across the Nordic region and other parts of Europe. The company operates under the Scandic brand and offers a range of accommodation and meeting facilities. SCANDIC HOTELS GROUP AB is headquartered in Stockholm, Sweden.",
+  "summary": "Scandic Hotels Group AB is a Nordic hotel chain with a large portfolio of hotels across the Nordic region and other parts of Europe. The company operates under the Scandic brand and offers a range of accommodation and meeting facilities. SCANDIC HOTELS GROUP AB is headquartered in Stockholm, Sweden.",
   "website": "http://www.scandichotelsgroup.com"
 }

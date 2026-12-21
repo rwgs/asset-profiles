@@ -7,8 +7,8 @@
     "figi": "BBG001KY3881",
     "isin": "US01973R1014"
   },
-  "industry": "Auto Components",
-  "industry_group": "Automobiles & Components",
+  "industry": "Auto Parts",
+  "industry_group": "Automotive",
   "isin": "US01973R1014",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,11 @@
       "currency": "USD",
       "exchange_mic": "XNYS",
       "symbol": "ALSN"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "1A7.DE"
     },
     {
       "currency": "EUR",
@@ -28,11 +33,11 @@
       "symbol": "1A7.SG"
     }
   ],
-  "market_cap_band": "Large Cap",
+  "market_cap_band": "Mid Cap",
   "name": "Allison Transmission Holdings, Inc.",
   "primary_symbol": "ALSN",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

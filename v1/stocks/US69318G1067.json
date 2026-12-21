@@ -7,8 +7,8 @@
     "figi": "BBG002832GZ4",
     "isin": "US69318G1067"
   },
-  "industry": "Oil, Gas & Consumable Fuels",
-  "industry_group": "Energy",
+  "industry": "Oil, Gas & Fuels",
+  "industry_group": "Energy Production & Services",
   "isin": "US69318G1067",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,11 @@
       "currency": "USD",
       "exchange_mic": "XNYS",
       "symbol": "PBF"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "XLON",
+      "symbol": "0KE0.L"
     },
     {
       "currency": "MXN",
@@ -26,6 +31,11 @@
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "PEN.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "PEN.DE"
     },
     {
       "currency": "EUR",
@@ -47,7 +57,7 @@
   "name": "PBF Energy Inc.",
   "primary_symbol": "PBF",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

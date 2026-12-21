@@ -8,7 +8,7 @@
     "isin": "GB0005405286"
   },
   "industry": "Banks",
-  "industry_group": "Banks",
+  "industry_group": "Banking",
   "isin": "GB0005405286",
   "kind": "stock",
   "listings": [
@@ -16,6 +16,11 @@
       "currency": "USD",
       "exchange_mic": "XNYS",
       "symbol": "HSBC"
+    },
+    {
+      "currency": "HKD",
+      "exchange_mic": "XHKG",
+      "symbol": "0005.HK"
     },
     {
       "currency": "BRL",
@@ -63,16 +68,6 @@
       "symbol": "HBC1.SG"
     },
     {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "HBC2.F"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XSTU",
-      "symbol": "HBC2.SG"
-    },
-    {
       "currency": "MXN",
       "exchange_mic": "XMEX",
       "symbol": "HBCN.MX"
@@ -97,7 +92,7 @@
   "name": "HSBC Holdings Plc",
   "primary_symbol": "HSBC",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

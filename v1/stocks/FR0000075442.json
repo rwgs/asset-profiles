@@ -2,10 +2,12 @@
   "country": "France",
   "country_code": "FR",
   "identifiers": {
+    "composite_figi": "BBG00JHVTJ08",
+    "figi": "BBG00JHVTJ17",
     "isin": "FR0000075442"
   },
   "industry": "Specialty Retail",
-  "industry_group": "Retailing",
+  "industry_group": "Retail",
   "isin": "FR0000075442",
   "kind": "stock",
   "listings": [
@@ -13,6 +15,16 @@
       "currency": "EUR",
       "exchange_mic": "XLON",
       "symbol": "0F2N.L"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "6CE.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "6CE.MU"
     },
     {
       "currency": "EUR",
@@ -25,11 +37,11 @@
       "symbol": "ALLDL.PA"
     }
   ],
-  "market_cap_band": "Small Cap",
+  "market_cap_band": "Micro Cap",
   "name": "Groupe LDLC societe anonyme",
   "primary_symbol": "0F2N.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

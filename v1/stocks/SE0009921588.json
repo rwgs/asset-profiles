@@ -2,28 +2,52 @@
   "country": "Sweden",
   "country_code": "SE",
   "identifiers": {
-    "composite_figi": "BBG000BQRZX6",
+    "composite_figi": "BBG00G4XC0R4",
+    "figi": "BBG00G4XC0T2",
     "isin": "SE0009921588"
   },
-  "industry_group": "Automobiles & Components",
+  "industry": "Specialty Retail",
+  "industry_group": "Retail",
   "isin": "SE0009921588",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "SEK",
+      "exchange_mic": "XLON",
+      "symbol": "0RQ2.IL"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "BHJC.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "BHJC.SG"
+    },
+    {
+      "currency": "SEK",
+      "exchange_mic": "XSTO",
+      "symbol": "BILI-A.ST"
+    },
     {
       "currency": "SEK",
       "exchange_mic": "XSWX",
       "symbol": "SE0009921588.SW"
     }
   ],
-  "name": "BILIA AB-A SHS",
-  "primary_symbol": "SE0009921588.SW",
+  "market_cap_band": "Small Cap",
+  "name": "BILIA AB BILIA A ORD SHS",
+  "primary_symbol": "0RQ2.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Consumer Discretionary",
-  "summary": "BILIA AB-A SHS is an automotive retailer that sells new and used cars, as well as provides service and repair services. They represent several major car brands. The company is headquartered in Gothenburg, Sweden."
+  "summary": "BILIA AB is a Swedish car dealership group that sells and services new and used cars. The company represents several major car brands and operates dealerships in Sweden, Norway, and other countries. BILIA AB is headquartered in Gothenburg, Sweden.",
+  "website": "http://www.bilia.com"
 }

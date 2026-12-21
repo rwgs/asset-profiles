@@ -7,7 +7,8 @@
     "figi": "BBG00GXFPX77",
     "isin": "CA00379L3048"
   },
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "CA00379L3048",
   "kind": "stock",
   "listings": [
@@ -15,17 +16,24 @@
       "currency": "EUR",
       "exchange_mic": "XDUS",
       "symbol": "1AH0.DU"
+    },
+    {
+      "currency": "CAD",
+      "exchange_mic": "XTSE",
+      "symbol": "ABRA.TO"
     }
   ],
-  "name": "ABRASILV. RES.CORP.  O.N.",
+  "market_cap_band": "Small Cap",
+  "name": "AbraSilver Resource Corp.",
   "primary_symbol": "1AH0.DU",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Materials",
-  "summary": "ABRASILV. RES.CORP. O.N. is a Canadian-based resource company. It is involved in the exploration and development of precious metal projects. The company is headquartered in Canada."
+  "summary": "ABRASILV. RES.CORP. O.N. is a Canadian-based resource company. It is involved in the exploration and development of precious metal projects. The company is headquartered in Canada.",
+  "website": "https://www.abrasilver.com"
 }

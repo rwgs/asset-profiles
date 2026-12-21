@@ -1,8 +1,12 @@
 {
   "country": "Mexico",
   "country_code": "MX",
-  "industry": "Transportation Infrastructure",
-  "industry_group": "Transportation",
+  "identifiers": {
+    "composite_figi": "BBG000C6S5V6",
+    "figi": "BBG000C6S5V6"
+  },
+  "industry": "Transport Infrastructure",
+  "industry_group": "Transport & Logistics",
   "kind": "stock",
   "listings": [
     {
@@ -15,7 +19,7 @@
   "name": "Impulsora del Desarrollo y el Empleo en America Latina, S.A.B. de C.V.",
   "primary_symbol": "IDEALB-1.MX",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

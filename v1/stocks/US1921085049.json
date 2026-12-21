@@ -7,8 +7,8 @@
     "figi": "BBG000BF8VT5",
     "isin": "US1921085049"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "US1921085049",
   "kind": "stock",
   "listings": [
@@ -31,6 +31,11 @@
       "currency": "MXN",
       "exchange_mic": "XMEX",
       "symbol": "CDE.MX"
+    },
+    {
+      "currency": "CAD",
+      "exchange_mic": "XTSE",
+      "symbol": "CDE.TO"
     },
     {
       "currency": "EUR",
@@ -78,6 +83,8 @@
       "symbol": "CDM1.SG"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "CDM1.TI"
     }
   ],
@@ -85,7 +92,7 @@
   "name": "Coeur Mining, Inc.",
   "primary_symbol": "CDE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

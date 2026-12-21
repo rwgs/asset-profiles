@@ -1,10 +1,8 @@
 {
   "country": "United States",
   "country_code": "US",
-  "identifiers": {
-    "composite_figi": "BBG000V4VBZ9",
-    "figi": "BBG000V4VC78"
-  },
+  "industry": "Consumer Lending",
+  "industry_group": "Investing, Lending & Payments",
   "kind": "stock",
   "listings": [
     {
@@ -16,10 +14,12 @@
   "name": "Moneygram International",
   "primary_symbol": "9M1N.F",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "sector": "Financials",
+  "website": "https://corporate.moneygram.com"
 }

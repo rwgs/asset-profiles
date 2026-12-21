@@ -6,8 +6,8 @@
     "figi": "BBG00KGHJFY9",
     "isin": "SE0010832204"
   },
-  "industry": "Real Estate Management & Development",
-  "industry_group": "Real Estate",
+  "industry": "Real Estate Development & Services",
+  "industry_group": "Real Estate Development & Services",
   "isin": "SE0010832204",
   "kind": "stock",
   "listings": [
@@ -17,16 +17,21 @@
       "symbol": "6N5.BE"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "6N5.F"
+    },
+    {
       "currency": "SEK",
       "exchange_mic": "XSTO",
       "symbol": "CIBUS.ST"
     }
   ],
   "market_cap_band": "Small Cap",
-  "name": "CIBUS NORDIC REAL",
+  "name": "Cibus Real Estate AB (publ)",
   "primary_symbol": "6N5.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
@@ -34,5 +39,5 @@
   "schema_version": "1.0.0",
   "sector": "Real Estate",
   "summary": "CIBUS NORDIC REAL ESTATE AB (publ) is a Swedish real estate company that invests in grocery-anchored properties in the Nordic region. The company's strategy is to acquire and manage properties with strong tenants and stable cash flows. CIBUS NORDIC REAL ESTATE is headquartered in Stockholm, Sweden.",
-  "website": "http://www.cibusnordic.com"
+  "website": "https://www.cibusrealestate.com"
 }

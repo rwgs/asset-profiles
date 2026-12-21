@@ -1,6 +1,12 @@
 {
   "country": "China",
   "country_code": "CN",
+  "identifiers": {
+    "composite_figi": "BBG00J3Q25V9",
+    "figi": "BBG00J3Q25V9"
+  },
+  "industry": "Consumer Lending",
+  "industry_group": "Investing, Lending & Payments",
   "kind": "stock",
   "listings": [
     {
@@ -9,14 +15,16 @@
       "symbol": "VAI"
     }
   ],
-  "market_cap_band": "Nano Cap",
-  "name": "Valor Energy Incorporated Common Stock",
+  "market_cap_band": "Micro Cap",
+  "name": "Valor Energy Incorporated",
   "primary_symbol": "VAI",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "sector": "Financials",
+  "summary": "Valor Energy, Inc. is a holding company, which engages in the provision of automobile transaction and related services focusing on the ride-hailing industry. It also provides auto finance solutions through financing leases, car rental services to individual customers. It operates through the Automobile Transaction and Related Services, and the Online Ride-Hailing Platform Services segments. The company was founded in May 2014 and is headquartered in Chengdu, China."
 }

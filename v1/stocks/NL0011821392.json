@@ -7,7 +7,7 @@
     "isin": "NL0011821392"
   },
   "industry": "Electrical Equipment",
-  "industry_group": "Capital Goods",
+  "industry_group": "Industrial Goods",
   "isin": "NL0011821392",
   "kind": "stock",
   "listings": [
@@ -15,6 +15,11 @@
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "G14.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "G14.DE"
     },
     {
       "currency": "EUR",
@@ -49,11 +54,6 @@
     {
       "currency": "USD",
       "exchange_mic": "OTCM",
-      "symbol": "PHPPY"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
       "symbol": "SFFYF"
     }
   ],
@@ -61,7 +61,7 @@
   "name": "Signify N.V.",
   "primary_symbol": "G14.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

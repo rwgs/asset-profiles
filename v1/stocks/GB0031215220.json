@@ -6,8 +6,8 @@
     "figi": "BBG000BF6PR2",
     "isin": "GB0031215220"
   },
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "industry": "Hospitality & Leisure",
+  "industry_group": "Leisure & Consumer Services",
   "isin": "GB0031215220",
   "kind": "stock",
   "listings": [
@@ -15,11 +15,6 @@
       "currency": "USD",
       "exchange_mic": "XNYS",
       "symbol": "CCL"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "XNYS",
-      "symbol": "CUK"
     },
     {
       "currency": "USD",
@@ -39,11 +34,6 @@
     {
       "currency": "MXN",
       "exchange_mic": "XMEX",
-      "symbol": "CCL1N.MX"
-    },
-    {
-      "currency": "MXN",
-      "exchange_mic": "XMEX",
       "symbol": "CCLN.MX"
     },
     {
@@ -53,13 +43,18 @@
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "CVC1.F"
+      "exchange_mic": "XBER",
+      "symbol": "POH1.BE"
     },
     {
       "currency": "EUR",
       "exchange_mic": "XETR",
       "symbol": "POH1.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "POH1.DU"
     },
     {
       "currency": "EUR",
@@ -70,18 +65,13 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "POH1.SG"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "POH3.F"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "Carnival Corporation & plc",
   "primary_symbol": "CCL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

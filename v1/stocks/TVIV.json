@@ -1,8 +1,12 @@
 {
   "country": "United States",
   "country_code": "US",
-  "industry": "Diversified Financial Services",
-  "industry_group": "Diversified Financials",
+  "identifiers": {
+    "composite_figi": "BBG01YZ6KJ53",
+    "figi": "BBG01YZ6KJ53"
+  },
+  "industry": "Capital Markets",
+  "industry_group": "Investing, Lending & Payments",
   "kind": "stock",
   "listings": [
     {
@@ -11,15 +15,17 @@
       "symbol": "TVIV"
     }
   ],
-  "market_cap_band": "Nano Cap",
-  "name": "Texas Ventures Acquisition IV Corp Class A Ordinary Shares",
+  "market_cap_band": "Micro Cap",
+  "name": "Texas Ventures Acquisition IV Corp",
   "primary_symbol": "TVIV",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Financials"
+  "sector": "Financials",
+  "summary": "Texas Ventures Acquisition IV Corp. does not have significant operations. The company focuses on effecting a merger, amalgamation, share exchange, asset acquisition, share purchase, reorganization, or similar business combination with one or more businesses. It intends to acquire targets focused on industrial technology, such as software, mobile and IoT applications, digital and energy transition and consolidation, logistics and transportation, cloud, and cyber communications, as well as high-bandwidth services, including LTE, remote sensing, and 5G communications in the industrial sector. Texas Ventures Acquisition IV Corp. was incorporated in 2025 and is based in Houston, Texas.",
+  "website": "https://www.texasventures.com"
 }

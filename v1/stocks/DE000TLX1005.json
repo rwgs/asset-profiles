@@ -2,6 +2,8 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
+    "composite_figi": "BBG00C0L2R31",
+    "figi": "BBG00C0L2R59",
     "isin": "DE000TLX1005"
   },
   "industry": "Insurance",
@@ -23,11 +25,6 @@
       "currency": "EUR",
       "exchange_mic": "XWBO",
       "symbol": "CF01.VI"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "TLLXY"
     },
     {
       "currency": "EUR",
@@ -75,21 +72,16 @@
       "symbol": "TLX.VI"
     },
     {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "TLXC.F"
-    },
-    {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "TNXXF"
     }
   ],
-  "market_cap_band": "Mid Cap",
+  "market_cap_band": "Large Cap",
   "name": "Talanx AG",
   "primary_symbol": "0QA8.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

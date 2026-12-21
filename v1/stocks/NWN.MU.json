@@ -1,12 +1,12 @@
 {
-  "country": "United States",
-  "country_code": "US",
+  "country": "Canada",
+  "country_code": "CA",
   "identifiers": {
     "composite_figi": "BBG000BR9ZK8",
-    "cusip": "66765N105",
     "figi": "BBG000BRB200"
   },
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "kind": "stock",
   "listings": [
     {
@@ -15,15 +15,16 @@
       "symbol": "NWN.MU"
     }
   ],
-  "market_cap_band": "Mid Cap",
-  "name": "VANADIUMCORP RES.",
+  "market_cap_band": "Nano Cap",
+  "name": "Vanadiumcorp Resource Inc.",
   "primary_symbol": "NWN.MU",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Materials"
+  "sector": "Materials",
+  "website": "http://www.vanadiumcorp.com"
 }

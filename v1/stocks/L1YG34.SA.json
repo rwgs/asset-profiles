@@ -1,8 +1,12 @@
 {
   "country": "United Kingdom",
   "country_code": "GB",
+  "identifiers": {
+    "composite_figi": "BBG00XXX2X94",
+    "figi": "BBG00XXX2XB1"
+  },
   "industry": "Banks",
-  "industry_group": "Banks",
+  "industry_group": "Banking",
   "kind": "stock",
   "listings": [
     {
@@ -15,7 +19,7 @@
   "name": "LLOYDS BANKIDRN",
   "primary_symbol": "L1YG34.SA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

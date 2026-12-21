@@ -2,10 +2,12 @@
   "country": "Spain",
   "country_code": "ES",
   "identifiers": {
+    "composite_figi": "BBG00JHW01L3",
+    "figi": "BBG00SYG7864",
     "isin": "ES0109260531"
   },
   "industry": "IT Services",
-  "industry_group": "Telecommunication Services",
+  "industry_group": "Software & IT Services",
   "isin": "ES0109260531",
   "kind": "stock",
   "listings": [
@@ -21,8 +23,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "APR.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "APR.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "APR.MU"
     },
     {
       "currency": "EUR",
@@ -30,17 +42,17 @@
       "symbol": "APR.SG"
     }
   ],
-  "market_cap_band": "Micro Cap",
+  "market_cap_band": "Small Cap",
   "name": "Amper, S.A.",
   "primary_symbol": "0NO6.L",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Communications",
+  "sector": "Information Technology",
   "summary": "Amper, S.A. provides technological solutions in Madrid and internationally. The company offers deployments of the new FTTH fiber optic networks and the fourth generation mobile networks. It is also involved in the provision of integrated solutions in the field of industrial services and applied energy sectors; and design, manufacture, and assembly of solutions for the control of atmospheric pollution, as well as integration of products, services, and software platforms. In addition, the company develops, integrates, and implements solutions for coordination control centers and emergency management that integrates communications infrastructure. Amper, S.A. was founded in 1956 and is based in Madrid, Spain.",
   "website": "http://www.grupoamper.com"
 }

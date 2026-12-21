@@ -1,7 +1,11 @@
 {
   "country": "Turkey",
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "identifiers": {
+    "composite_figi": "BBG000BVB1X7",
+    "figi": "BBG000BVB292"
+  },
+  "industry": "Hospitality & Leisure",
+  "industry_group": "Leisure & Consumer Services",
   "kind": "stock",
   "listings": [
     {
@@ -14,7 +18,7 @@
   "name": "Altin Yunus Cesme Turistik Tesisler A.S.",
   "primary_symbol": "AYCES.IS",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

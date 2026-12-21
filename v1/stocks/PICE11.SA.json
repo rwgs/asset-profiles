@@ -1,7 +1,12 @@
 {
   "country": "Brazil",
   "country_code": "BR",
-  "industry_group": "Banks",
+  "identifiers": {
+    "composite_figi": "BBG00ZTJ3158",
+    "figi": "BBG00ZTJ3167"
+  },
+  "industry": "Capital Markets",
+  "industry_group": "Investing, Lending & Payments",
   "kind": "stock",
   "listings": [
     {
@@ -13,7 +18,7 @@
   "name": "Patria Infraestrutura Energia Core Fundo De Investimento Em Participacoes Em Infraestrutura",
   "primary_symbol": "PICE11.SA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

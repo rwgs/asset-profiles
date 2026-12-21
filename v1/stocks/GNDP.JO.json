@@ -1,8 +1,12 @@
 {
   "country": "South Africa",
   "country_code": "ZA",
-  "industry": "Air Freight & Logistics",
-  "industry_group": "Transportation",
+  "identifiers": {
+    "composite_figi": "BBG000CFPXB0",
+    "figi": "BBG000CFPY00"
+  },
+  "industry": "Freight & Logistics",
+  "industry_group": "Transport & Logistics",
   "kind": "stock",
   "listings": [
     {
@@ -11,10 +15,11 @@
       "symbol": "GNDP.JO"
     }
   ],
+  "market_cap_band": "Small Cap",
   "name": "Grindrod Limited",
   "primary_symbol": "GNDP.JO",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

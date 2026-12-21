@@ -6,7 +6,8 @@
     "cusip": "78029U205",
     "isin": "CA78029U2056"
   },
-  "industry_group": "Energy",
+  "industry": "Oil, Gas & Fuels",
+  "industry_group": "Energy Production & Services",
   "isin": "CA78029U2056",
   "kind": "stock",
   "listings": [
@@ -14,17 +15,24 @@
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "CA78029U2056.SG"
+    },
+    {
+      "currency": "USD",
+      "exchange_mic": "OTCM",
+      "symbol": "RHCCF"
     }
   ],
-  "name": "RHC HELIUM LTD",
+  "market_cap_band": "Nano Cap",
+  "name": "Royal Helium Ltd.",
   "primary_symbol": "CA78029U2056.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Energy",
-  "summary": "RHC Helium Ltd. is an exploration company focused on helium. The Company is engaged in the identification, acquisition, exploration, and, if warranted, development of helium resource properties. They are based out of Calgary, Canada."
+  "summary": "RHC Helium Ltd. is an exploration company focused on helium. The Company is engaged in the identification, acquisition, exploration, and, if warranted, development of helium resource properties. They are based out of Calgary, Canada.",
+  "website": "http://www.royalheliumltd.com"
 }

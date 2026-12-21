@@ -2,29 +2,31 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG00G2BW001",
     "cusip": "649604501",
     "isin": "US6496045013"
   },
-  "industry_group": "Real Estate",
+  "industry": "Mortgage REITs",
+  "industry_group": "Investing, Lending & Payments",
   "isin": "US6496045013",
   "kind": "stock",
   "listings": [
     {
-      "currency": "EUR",
-      "exchange_mic": "XSTU",
-      "symbol": "NKZB.SG"
+      "currency": "USD",
+      "exchange_mic": "XNAS",
+      "symbol": "NYMT"
     }
   ],
-  "name": "New York Mortgage Trust Inc. Re",
-  "primary_symbol": "NKZB.SG",
+  "market_cap_band": "Small Cap",
+  "name": "New York Mortgage Trust, Inc.",
+  "primary_symbol": "NYMT",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Real Estate",
-  "summary": "New York Mortgage Trust, Inc. is a real estate investment trust (REIT) that invests in mortgage-related assets, including residential mortgage-backed securities, mortgage loans, and other real estate-related investments. The company's objective is to deliver long-term value to its stockholders through dividends and capital appreciation. New York Mortgage Trust is headquartered in New York, NY."
+  "sector": "Financials",
+  "summary": "New York Mortgage Trust, Inc. acquires, invests in, finances, and manages mortgage-related single-family and multi-family residential assets in the United States. Its targeted investments include residential loans, second mortgages, and business purpose loans; structured multi-family property investments, such as preferred equity in, and mezzanine loans to owners of multi-family properties, as well as joint venture equity investments in multi-family properties; non-agency residential mortgage-backed securities (RMBS); agency RMBS; commercial mortgage-backed securities (CMBS); and other mortgage, residential housing, and credit-related assets. The company qualifies as a real estate investment trust for federal income tax purposes. It generally would not be subject to federal corporate income taxes if it distributes at least 90% of its taxable income to its stockholders. The company was incorporated in 2003 and is headquartered in New York, New York.",
+  "website": "http://www.nymtrust.com"
 }

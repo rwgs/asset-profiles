@@ -2,10 +2,12 @@
   "country": "Germany",
   "country_code": "DE",
   "identifiers": {
+    "composite_figi": "BBG007382FD3",
+    "figi": "BBG007382FG0",
     "isin": "DE000A0Z2ZZ5"
   },
-  "industry": "Diversified Telecommunication Services",
-  "industry_group": "Telecommunication Services",
+  "industry": "Fixed & Integrated Telecom",
+  "industry_group": "Telecommunications",
   "isin": "DE000A0Z2ZZ5",
   "kind": "stock",
   "listings": [
@@ -13,11 +15,6 @@
       "currency": "EUR",
       "exchange_mic": "XLON",
       "symbol": "0MV2.IL"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "FNA.F"
     },
     {
       "currency": "EUR",
@@ -74,7 +71,7 @@
   "name": "freenet AG",
   "primary_symbol": "0MV2.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -7,8 +7,8 @@
     "figi": "BBG000HH03N1",
     "isin": "US8581191009"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "US8581191009",
   "kind": "stock",
   "listings": [
@@ -21,6 +21,11 @@
       "currency": "EUR",
       "exchange_mic": "XBER",
       "symbol": "SD5.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "SD5.DE"
     },
     {
       "currency": "EUR",
@@ -43,6 +48,8 @@
       "symbol": "SD5.SG"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "ETLX",
       "symbol": "SD5.TI"
     },
     {
@@ -55,7 +62,7 @@
   "name": "Steel Dynamics, Inc.",
   "primary_symbol": "STLD",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -1,7 +1,12 @@
 {
   "country": "United States",
   "country_code": "US",
-  "industry_group": "Banks",
+  "identifiers": {
+    "composite_figi": "BBG000FT0V28",
+    "figi": "BBG000FT0V28"
+  },
+  "industry": "Banks",
+  "industry_group": "Banking",
   "kind": "stock",
   "listings": [
     {
@@ -10,15 +15,17 @@
       "symbol": "JPMC.BA"
     }
   ],
-  "name": "JPMORGAN CHASE &CO",
+  "market_cap_band": "Mega Cap",
+  "name": "JPMorgan Chase & Co.",
   "primary_symbol": "JPMC.BA",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Financials",
-  "summary": "JPMORGAN CHASE & CO is a financial holding company that provides a wide range of financial services globally. These services include investment banking, financial services for consumers and small businesses, commercial banking, financial transaction processing, and asset management. The company is headquartered in New York, NY."
+  "summary": "JPMORGAN CHASE & CO is a financial holding company that provides a wide range of financial services globally. These services include investment banking, financial services for consumers and small businesses, commercial banking, financial transaction processing, and asset management. The company is headquartered in New York, NY.",
+  "website": "http://www.jpmorganchase.com"
 }

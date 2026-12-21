@@ -6,8 +6,8 @@
     "figi": "BBG00R0D5T48",
     "isin": "AU0000066086"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Energy",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "AU0000066086",
   "kind": "stock",
   "listings": [
@@ -22,6 +22,11 @@
       "symbol": "VUL.AX"
     },
     {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "VUL.DE"
+    },
+    {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "VULNF"
@@ -31,13 +36,13 @@
   "name": "Vulcan Energy Resources Ltd.",
   "primary_symbol": "AU0000066086.SG",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Energy",
+  "sector": "Materials",
   "summary": "Vulcan Energy Resources Ltd is an Australian-German company focused on producing lithium hydroxide from geothermal brines in the Upper Rhine Valley of Germany. The company aims to supply battery-grade lithium to the European electric vehicle market.",
   "website": "http://www.v-er.com"
 }

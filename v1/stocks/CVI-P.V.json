@@ -1,8 +1,12 @@
 {
   "country": "Singapore",
   "country_code": "SG",
-  "industry": "Diversified Financial Services",
-  "industry_group": "Diversified Financials",
+  "identifiers": {
+    "composite_figi": "BBG00XJFSG61",
+    "figi": "BBG00XJFSG98"
+  },
+  "industry": "Payments & Specialty Finance",
+  "industry_group": "Investing, Lending & Payments",
   "kind": "stock",
   "listings": [
     {
@@ -15,7 +19,7 @@
   "name": "Compass Venture Inc.",
   "primary_symbol": "CVI-P.V",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

@@ -2,50 +2,27 @@
   "country": "France",
   "country_code": "FR",
   "identifiers": {
-    "composite_figi": "BBG000BCGY80",
+    "composite_figi": "BBG000BK7549",
     "cusip": "919134304",
-    "figi": "BBG000BCGYJ8",
+    "figi": "BBG000BK7549",
     "isin": "US9191343048"
   },
-  "industry": "Auto Components",
-  "industry_group": "Automobiles & Components",
+  "industry": "Auto Parts",
+  "industry_group": "Automotive",
   "isin": "US9191343048",
   "kind": "stock",
   "listings": [
     {
-      "currency": "EUR",
-      "exchange_mic": "XPAR",
-      "symbol": "FR.PA"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XWBO",
-      "symbol": "FR.VI"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
-      "symbol": "VLEEF"
-    },
-    {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "VLEEY"
-    },
-    {
-      "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "VSA2.F"
-    },
-    {
-      "symbol": "VSA2.TI"
     }
   ],
   "market_cap_band": "Mid Cap",
   "name": "Valeo SE",
-  "primary_symbol": "FR.PA",
+  "primary_symbol": "VLEEY",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

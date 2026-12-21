@@ -2,19 +2,34 @@
   "country": "Hong Kong",
   "country_code": "HK",
   "identifiers": {
-    "composite_figi": "BBG005D57WD0",
-    "figi": "BBG005D57WD0",
+    "composite_figi": "BBG000BG3WV3",
+    "figi": "BBG000BG3X87",
     "isin": "BMG3775G1539"
   },
-  "industry": "Independent Power and Renewable Electricity Producers",
+  "industry": "Power Producers & Renewables",
   "industry_group": "Utilities",
   "isin": "BMG3775G1539",
   "kind": "stock",
   "listings": [
     {
+      "currency": "HKD",
+      "exchange_mic": "XHKG",
+      "symbol": "0451.HK"
+    },
+    {
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "SMTLF"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "TJI.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XSTU",
+      "symbol": "TJI.SG"
     },
     {
       "currency": "EUR",
@@ -27,17 +42,17 @@
       "symbol": "TJID.SG"
     }
   ],
-  "market_cap_band": "Small Cap",
+  "market_cap_band": "Micro Cap",
   "name": "Dynasty Digital Holdings Limited",
-  "primary_symbol": "SMTLF",
+  "primary_symbol": "0451.HK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Utilities",
-  "summary": "GCL New Energy Holdings Limited, an investment holding company, develops, constructs, operates, and manages solar power plants in the People's Republic of China, Japan, the United States, and internationally. As of December 31, 2020, it owned and operated 157 solar power plants with an aggregate installed capacity of 4,830 megawatts. The company was formerly known as Same Time Holdings Limited and changed its name to GCL New Energy Holdings Limited in May 2014. GCL New Energy Holdings Limited was founded in 1982 and is based in Kowloon, Hong Kong. GCL New Energy Holdings Limited is a subsidiary of Elite Time Global Limited.",
-  "website": "http://www.gclnewenergy.com"
+  "summary": "Dynasty Digital Holdings Ltd, previously called GCL New Energy Holdings Ltd, is a holding company whose main businesses relate to power. It sells electricity, develops, builds, operates and manages photovoltaic power plants, and also sells LNG and related items.",
+  "website": "https://www.gcldynastydigital.com"
 }

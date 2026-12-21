@@ -1,7 +1,12 @@
 {
   "country": "Germany",
   "country_code": "DE",
-  "industry_group": "Health Care Equipment & Services",
+  "identifiers": {
+    "composite_figi": "BBG00GVK85X9",
+    "figi": "BBG00GVK85Z7"
+  },
+  "industry": "Medical Devices & Supplies",
+  "industry_group": "Health Care Equipment & Providers",
   "kind": "stock",
   "listings": [
     {
@@ -13,12 +18,12 @@
   "name": "DRAEGERWERK AG & CO KGAA DRAEGE",
   "primary_symbol": "0K5E.IL",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Health Care",
-  "summary": "Drägerwerk AG & Co. KGaA is a German company specializing in medical and safety technology. They develop, manufacture, and distribute products and systems for respiratory protection, gas detection, and patient monitoring, serving industries such as healthcare, fire services, mining, and chemical industries. The company is headquartered in Lübeck, Germany"
+  "summary": "Drägerwerk AG & Co. KGaA is a German company specializing in medical and safety technology. They develop, manufacture, and distribute products and systems for respiratory protection, gas detection, and patient monitoring, serving industries such as healthcare, fire services, mining, and chemical industries. The company is headquartered in Lübeck, Germany."
 }

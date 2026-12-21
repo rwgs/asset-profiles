@@ -4,8 +4,8 @@
   "identifiers": {
     "isin": "DE000A0LD2U1"
   },
-  "industry": "Equity Real Estate Investment Trusts (REITs)",
-  "industry_group": "Real Estate",
+  "industry": "Office REITs",
+  "industry_group": "REITs",
   "isin": "DE000A0LD2U1",
   "kind": "stock",
   "listings": [
@@ -13,6 +13,41 @@
       "currency": "USD",
       "exchange_mic": "OTCM",
       "symbol": "ALSRF"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "AOX.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "AOX.DE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "AOX.DU"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XFRA",
+      "symbol": "AOX.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAN",
+      "symbol": "AOX.HA"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XHAM",
+      "symbol": "AOX.HM"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "AOX.MU"
     },
     {
       "currency": "EUR",
@@ -29,7 +64,7 @@
   "name": "alstria office REIT-AG",
   "primary_symbol": "ALSRF",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

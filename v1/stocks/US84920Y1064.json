@@ -7,8 +7,8 @@
     "figi": "BBG006475XK6",
     "isin": "US84920Y1064"
   },
-  "industry": "Hotels, Restaurants & Leisure",
-  "industry_group": "Consumer Services",
+  "industry": "Specialty Retail",
+  "industry_group": "Retail",
   "isin": "US84920Y1064",
   "kind": "stock",
   "listings": [
@@ -19,8 +19,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "06S.BE"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "06S.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "06S.MU"
     },
     {
       "currency": "EUR",
@@ -33,11 +43,11 @@
       "symbol": "0A8T.L"
     }
   ],
-  "market_cap_band": "Nano Cap",
+  "market_cap_band": "Micro Cap",
   "name": "Sportsman's Warehouse Holdings, Inc.",
   "primary_symbol": "SPWH",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

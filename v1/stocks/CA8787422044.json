@@ -7,8 +7,8 @@
     "figi": "BBG000BSJXH4",
     "isin": "CA8787422044"
   },
-  "industry": "Metals & Mining",
-  "industry_group": "Materials",
+  "industry": "Mining & Metals",
+  "industry_group": "Basic Materials",
   "isin": "CA8787422044",
   "kind": "stock",
   "listings": [
@@ -25,11 +25,6 @@
     {
       "currency": "CAD",
       "exchange_mic": "XTSE",
-      "symbol": "TECK-A.TO"
-    },
-    {
-      "currency": "CAD",
-      "exchange_mic": "XTSE",
       "symbol": "TECK-B.TO"
     },
     {
@@ -39,25 +34,35 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "TEKB.BE"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "TEKB.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "TEKB.F"
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XSTU",
-      "symbol": "TEKB.SG"
+      "exchange_mic": "XMUN",
+      "symbol": "TEKB.MU"
     },
     {
       "currency": "EUR",
-      "exchange_mic": "XFRA",
-      "symbol": "TPT.F"
+      "exchange_mic": "XSTU",
+      "symbol": "TEKB.SG"
     }
   ],
   "market_cap_band": "Large Cap",
   "name": "Teck Resources Ltd",
   "primary_symbol": "TECK",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

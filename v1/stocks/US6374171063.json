@@ -2,29 +2,38 @@
   "country": "United States",
   "country_code": "US",
   "identifiers": {
-    "composite_figi": "BBG000FPN7T5",
+    "composite_figi": "BBG000CLP0Y4",
     "cusip": "637417106",
-    "figi": "BBG000FPND94",
+    "figi": "BBG000CLQ3T3",
     "isin": "US6374171063"
   },
-  "industry_group": "Real Estate",
+  "industry": "Retail REITs",
+  "industry_group": "REITs",
   "isin": "US6374171063",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "USD",
+      "exchange_mic": "XNYS",
+      "symbol": "NNN"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XSTU",
       "symbol": "CZ2.SG"
     }
   ],
-  "name": "National Retail Properties IncR",
-  "primary_symbol": "CZ2.SG",
+  "market_cap_band": "Mid Cap",
+  "name": "NNN REIT, Inc.",
+  "primary_symbol": "NNN",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
-  "sector": "Real Estate"
+  "sector": "Real Estate",
+  "summary": "NNN REIT, Inc. is a REIT that invests in high-quality properties subjected generally to long-term, net leases with minimal ongoing capital expenditures. As of June 30, 2026, the Company owned 3,774 properties across 50 states, the District of Columbia and Puerto Rico, encompassing approximately 40.4 million square feet of gross leasable area, with a weighted average remaining lease term of 10.1 years. NNN REIT, Inc. was incorporated in August 1984 in Maryland and is based in Orlando, Florida.",
+  "website": "http://www.nnnreit.com"
 }

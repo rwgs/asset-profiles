@@ -6,8 +6,8 @@
     "figi": "BBG000BRPPL1",
     "isin": "BE0974259880"
   },
-  "industry": "Automobiles",
-  "industry_group": "Automobiles & Components",
+  "industry": "Specialty Retail",
+  "industry_group": "Retail",
   "isin": "BE0974259880",
   "kind": "stock",
   "listings": [
@@ -15,6 +15,11 @@
       "currency": "EUR",
       "exchange_mic": "XBRU",
       "symbol": "DIE.BR"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XETR",
+      "symbol": "DJDA.DE"
     },
     {
       "currency": "EUR",
@@ -39,11 +44,6 @@
     {
       "currency": "USD",
       "exchange_mic": "OTCM",
-      "symbol": "SIETY"
-    },
-    {
-      "currency": "USD",
-      "exchange_mic": "OTCM",
       "symbol": "SIEVF"
     }
   ],
@@ -51,7 +51,7 @@
   "name": "D'Ieteren Group SA/NV",
   "primary_symbol": "DIE.BR",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"

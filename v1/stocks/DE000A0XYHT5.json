@@ -3,14 +3,19 @@
   "country_code": "DE",
   "identifiers": {
     "composite_figi": "BBG001R1TMV1",
-    "figi": "BBG00G9DQY76",
+    "figi": "BBG00G9DQYB1",
     "isin": "DE000A0XYHT5"
   },
   "industry": "Chemicals",
-  "industry_group": "Materials",
+  "industry_group": "Basic Materials",
   "isin": "DE000A0XYHT5",
   "kind": "stock",
   "listings": [
+    {
+      "currency": "EUR",
+      "exchange_mic": "XBER",
+      "symbol": "IBU.BE"
+    },
     {
       "currency": "EUR",
       "exchange_mic": "XETR",
@@ -18,8 +23,18 @@
     },
     {
       "currency": "EUR",
+      "exchange_mic": "XDUS",
+      "symbol": "IBU.DU"
+    },
+    {
+      "currency": "EUR",
       "exchange_mic": "XFRA",
       "symbol": "IBU.F"
+    },
+    {
+      "currency": "EUR",
+      "exchange_mic": "XMUN",
+      "symbol": "IBU.MU"
     },
     {
       "currency": "EUR",
@@ -29,15 +44,15 @@
   ],
   "market_cap_band": "Micro Cap",
   "name": "IBU-tec advanced materials AG",
-  "primary_symbol": "IBU.DE",
+  "primary_symbol": "IBU.BE",
   "provenance": {
-    "fetched_at": "2026-09-04T01:44:33Z",
+    "fetched_at": "2026-12-20T11:48:12Z",
     "license": "MIT",
     "source": "FinanceDatabase",
     "source_url": "https://github.com/JerBouma/FinanceDatabase"
   },
   "schema_version": "1.0.0",
   "sector": "Materials",
-  "summary": "IBU-tec advanced materials AG provides consulting, materials development, processing, and tolling services in the area of thermal processing for the chemical industry worldwide. It also offers contract manufacturing services. The company was founded in 1885 and is based in Weimar, Germany.",
+  "summary": "IBU-tec advanced materials AG is a German technology and engineering company. The company develops and produces innovative materials and technologies for various industries, including the battery, chemical, and automotive industries and is headquartered in Weimar, Germany. IBU-tec focuses on thermal process engineering and specialty materials.",
   "website": "http://www.ibu-tec.de"
 }
