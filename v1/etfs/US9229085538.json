@@ -3,32 +3,32 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.994375
+      "weight": 0.997472
     },
     {
       "asset_class": "Cash",
-      "weight": 0.005705
+      "weight": 0.00269
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": -8e-05
+      "weight": -0.000162
     }
   ],
-  "aum_usd": 73110660402.51,
+  "aum_usd": 69513540836.05,
   "category": "REITs",
   "category_group": "Real Estate",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 1.00008
+      "weight": 1.000162
     },
     {
       "country": "Unknown",
-      "weight": -8e-05
+      "weight": -0.000162
     }
   ],
-  "holdings_count": 153,
+  "holdings_count": 154,
   "identifiers": {
     "isin": "US9229085538"
   },
@@ -44,7 +44,7 @@
   "name": "Vanguard Real Estate ETF",
   "primary_symbol": "VNQ",
   "provenance": {
-    "fetched_at": "2026-12-20T11:48:12Z",
+    "fetched_at": "2026-12-27T12:51:08Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000862084"
@@ -53,27 +53,27 @@
   "sector_weights": [
     {
       "sector": "Real Estate",
-      "weight": 0.840421
+      "weight": 0.842902
     },
     {
       "sector": "Unknown",
-      "weight": 0.15138
+      "weight": 0.149637
     },
     {
       "sector": "Information Technology",
-      "weight": 0.004025
+      "weight": 0.003389
     },
     {
       "sector": "Communications",
-      "weight": 0.003419
+      "weight": 0.003265
     },
     {
       "sector": "Consumer Discretionary",
-      "weight": 0.000578
+      "weight": 0.000626
     },
     {
       "sector": "Industrials",
-      "weight": 0.000178
+      "weight": 0.000181
     }
   ],
   "top_holdings": [
@@ -81,61 +81,61 @@
       "cusip": "922031695",
       "isin": "US9220316957",
       "name": "Vanguard Real Estate II Index Fund",
-      "weight": 0.144993
+      "weight": 0.14613
     },
     {
       "cusip": "95040Q104",
       "isin": "US95040Q1040",
       "name": "Welltower Inc",
-      "weight": 0.0851
+      "weight": 0.089525
     },
     {
       "cusip": "74340W103",
       "isin": "US74340W1036",
       "name": "Prologis Inc",
-      "weight": 0.070144
+      "weight": 0.06514
     },
     {
       "cusip": "29444U700",
       "isin": "US29444U7000",
       "name": "Equinix Inc",
-      "weight": 0.052305
+      "weight": 0.054579
     },
     {
       "cusip": "03027X100",
       "isin": "US03027X1000",
       "name": "American Tower Corp",
-      "weight": 0.042042
+      "weight": 0.047761
     },
     {
       "cusip": "828806109",
       "isin": "US8288061091",
       "name": "Simon Property Group Inc",
-      "weight": 0.038768
+      "weight": 0.038549
     },
     {
       "cusip": "253868103",
       "isin": "US2538681030",
       "name": "Digital Realty Trust Inc",
-      "weight": 0.033705
-    },
-    {
-      "cusip": "756109104",
-      "isin": "US7561091049",
-      "name": "Realty Income Corp",
-      "weight": 0.030752
+      "weight": 0.036498
     },
     {
       "cusip": "74460D109",
       "isin": "US74460D1090",
       "name": "Public Storage",
-      "weight": 0.028287
+      "weight": 0.029734
     },
     {
-      "cusip": "92276F100",
-      "isin": "US92276F1003",
-      "name": "Ventas Inc",
-      "weight": 0.023133
+      "cusip": "756109104",
+      "isin": "US7561091049",
+      "name": "Realty Income Corp",
+      "weight": 0.02876
+    },
+    {
+      "cusip": "29476L107",
+      "isin": "US29476L1070",
+      "name": "Vivmark Residential",
+      "weight": 0.024187
     }
   ]
 }

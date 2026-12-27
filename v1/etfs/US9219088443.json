@@ -3,32 +3,32 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.997197
+      "weight": 0.996614
     },
     {
       "asset_class": "Cash",
-      "weight": 0.002797
+      "weight": 0.003332
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": 6e-06
+      "weight": 5.4e-05
     }
   ],
-  "aum_usd": 130905337639.9,
+  "aum_usd": 135710862266.66,
   "category": "Developed Markets",
   "category_group": "Equities",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 0.999994
+      "weight": 0.999946
     },
     {
       "country": "Unknown",
-      "weight": 6e-06
+      "weight": 5.4e-05
     }
   ],
-  "holdings_count": 341,
+  "holdings_count": 343,
   "identifiers": {
     "isin": "US9219088443"
   },
@@ -44,7 +44,7 @@
   "name": "Vanguard Dividend Appreciation ETF",
   "primary_symbol": "VIG",
   "provenance": {
-    "fetched_at": "2026-12-20T11:48:12Z",
+    "fetched_at": "2026-12-27T12:51:08Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036405"
@@ -53,105 +53,105 @@
   "sector_weights": [
     {
       "sector": "Information Technology",
-      "weight": 0.254286
+      "weight": 0.250056
     },
     {
       "sector": "Financials",
-      "weight": 0.217803
+      "weight": 0.208724
     },
     {
       "sector": "Health Care",
-      "weight": 0.177614
+      "weight": 0.194601
     },
     {
       "sector": "Industrials",
-      "weight": 0.117979
+      "weight": 0.10829
     },
     {
       "sector": "Consumer Staples",
-      "weight": 0.093277
+      "weight": 0.096517
     },
     {
       "sector": "Consumer Discretionary",
-      "weight": 0.041578
+      "weight": 0.039397
     },
     {
       "sector": "Energy",
-      "weight": 0.033503
+      "weight": 0.038558
     },
     {
       "sector": "Materials",
-      "weight": 0.032299
+      "weight": 0.032665
     },
     {
       "sector": "Utilities",
-      "weight": 0.028857
+      "weight": 0.027805
     },
     {
       "sector": "Unknown",
-      "weight": 0.002803
+      "weight": 0.003386
     }
   ],
   "top_holdings": [
     {
-      "cusip": "11135F101",
-      "isin": "US11135F1012",
-      "name": "Broadcom Inc",
-      "weight": 0.046291
-    },
-    {
       "cusip": "037833100",
       "isin": "US0378331005",
       "name": "Apple Inc",
-      "weight": 0.044512
-    },
-    {
-      "cusip": "594918104",
-      "isin": "US5949181045",
-      "name": "Microsoft Corp",
-      "weight": 0.043382
-    },
-    {
-      "cusip": "46625H100",
-      "isin": "US46625H1005",
-      "name": "JPMorgan Chase & Co",
-      "weight": 0.040742
+      "weight": 0.047671
     },
     {
       "cusip": "532457108",
       "isin": "US5324571083",
       "name": "Eli Lilly & Co",
-      "weight": 0.03928
+      "weight": 0.047362
+    },
+    {
+      "cusip": "594918104",
+      "isin": "US5949181045",
+      "name": "Microsoft Corp",
+      "weight": 0.047056
+    },
+    {
+      "cusip": "11135F101",
+      "isin": "US11135F1012",
+      "name": "Broadcom Inc",
+      "weight": 0.037642
+    },
+    {
+      "cusip": "46625H100",
+      "isin": "US46625H1005",
+      "name": "JPMorgan Chase & Co",
+      "weight": 0.037409
     },
     {
       "cusip": "30233Q108",
       "isin": "US30233Q1085",
       "name": "ExxonMobil Holdings Corp",
-      "weight": 0.027847
+      "weight": 0.032151
     },
     {
       "cusip": "478160104",
       "isin": "US4781601046",
       "name": "Johnson & Johnson",
-      "weight": 0.026672
+      "weight": 0.027492
     },
     {
       "cusip": "92826C839",
       "isin": "US92826C8394",
       "name": "Visa Inc",
-      "weight": 0.02446
+      "weight": 0.027468
     },
     {
       "cusip": "931142103",
       "isin": "US9311421039",
       "name": "Walmart Inc",
-      "weight": 0.021071
+      "weight": 0.022984
     },
     {
-      "cusip": "57636Q104",
-      "isin": "US57636Q1040",
-      "name": "Mastercard Inc",
-      "weight": 0.019987
+      "cusip": "00287Y109",
+      "isin": "US00287Y1091",
+      "name": "AbbVie Inc",
+      "weight": 0.02176
     }
   ]
 }

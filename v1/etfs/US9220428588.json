@@ -3,164 +3,169 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.96033
+      "weight": 0.960834
     },
     {
       "asset_class": "Cash",
-      "weight": 0.040129
+      "weight": 0.039499
     },
     {
       "asset_class": "Derivative-FX",
-      "weight": 5e-05
+      "weight": 6.2e-05
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": -0.00051
+      "weight": -0.000395
     }
   ],
-  "aum_usd": 163696122659.37,
+  "aum_usd": 155123427306.52,
   "category": "Emerging Markets",
   "category_group": "Equities",
   "country_weights": [
     {
       "country": "Taiwan, Province of China",
       "country_code": "TW",
-      "weight": 0.295087
+      "weight": 0.323761
     },
     {
       "country": "Hong Kong",
       "country_code": "HK",
-      "weight": 0.193116
+      "weight": 0.180579
     },
     {
       "country": "India",
       "country_code": "IN",
-      "weight": 0.16339
+      "weight": 0.16409
     },
     {
       "country": "China",
       "country_code": "CN",
-      "weight": 0.061485
+      "weight": 0.058692
     },
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 0.053144
+      "weight": 0.050966
     },
     {
       "country": "Brazil",
       "country_code": "BR",
-      "weight": 0.041168
+      "weight": 0.038394
     },
     {
       "country": "South Africa",
       "country_code": "ZA",
-      "weight": 0.035331
+      "weight": 0.035804
     },
     {
       "country": "Saudi Arabia",
       "country_code": "SA",
-      "weight": 0.02946
+      "weight": 0.029159
     },
     {
       "country": "Mexico",
       "country_code": "MX",
-      "weight": 0.020904
+      "weight": 0.020829
     },
     {
       "country": "Malaysia",
       "country_code": "MY",
-      "weight": 0.01721
+      "weight": 0.017404
     },
     {
       "country": "Thailand",
       "country_code": "TH",
-      "weight": 0.016537
+      "weight": 0.016734
     },
     {
       "country": "United Arab Emirates",
       "country_code": "AE",
-      "weight": 0.014733
-    },
-    {
-      "country": "Türkiye",
-      "country_code": "TR",
-      "weight": 0.009313
-    },
-    {
-      "country": "Greece",
-      "country_code": "GR",
-      "weight": 0.007852
-    },
-    {
-      "country": "Indonesia",
-      "country_code": "ID",
-      "weight": 0.007268
+      "weight": 0.015967
     },
     {
       "country": "Kuwait",
       "country_code": "KW",
-      "weight": 0.007085
+      "weight": 0.007213
+    },
+    {
+      "country": "Türkiye",
+      "country_code": "TR",
+      "weight": 0.006741
+    },
+    {
+      "country": "Indonesia",
+      "country_code": "ID",
+      "weight": 0.006204
     },
     {
       "country": "Chile",
       "country_code": "CL",
-      "weight": 0.006233
+      "weight": 0.005786
     },
     {
       "country": "Qatar",
       "country_code": "QA",
-      "weight": 0.005758
+      "weight": 0.005708
     },
     {
       "country": "Philippines",
       "country_code": "PH",
-      "weight": 0.004324
+      "weight": 0.004052
     },
     {
       "country": "Hungary",
       "country_code": "HU",
-      "weight": 0.004034
+      "weight": 0.003894
     },
     {
       "country": "Colombia",
       "country_code": "CO",
-      "weight": 0.001668
+      "weight": 0.002142
     },
     {
       "country": "Romania",
       "country_code": "RO",
-      "weight": 0.001353
+      "weight": 0.001372
     },
     {
       "country": "Czechia",
       "country_code": "CZ",
-      "weight": 0.001336
+      "weight": 0.001341
     },
     {
       "country": "Egypt",
       "country_code": "EG",
-      "weight": 0.000922
-    },
-    {
-      "country": "Iceland",
-      "country_code": "IS",
-      "weight": 0.000744
+      "weight": 0.000862
     },
     {
       "country": "Singapore",
       "country_code": "SG",
-      "weight": 0.000701
+      "weight": 0.000844
+    },
+    {
+      "country": "Iceland",
+      "country_code": "IS",
+      "weight": 0.000758
+    },
+    {
+      "country": "Viet Nam",
+      "country_code": "VN",
+      "weight": 0.000522
     },
     {
       "country": "United Kingdom",
       "country_code": "GB",
-      "weight": 0.000296
+      "weight": 0.000246
+    },
+    {
+      "country": "Greece",
+      "country_code": "GR",
+      "weight": 5e-06
     },
     {
       "country": "France",
       "country_code": "FR",
-      "weight": 3e-06
+      "weight": 1e-06
     },
     {
       "country": "Russian Federation",
@@ -168,16 +173,11 @@
       "weight": 0.0
     },
     {
-      "country": "Viet Nam",
-      "country_code": "VN",
-      "weight": 0.0
-    },
-    {
       "country": "Unknown",
-      "weight": -0.000454
+      "weight": -7e-05
     }
   ],
-  "holdings_count": 6393,
+  "holdings_count": 6557,
   "identifiers": {
     "isin": "US9220428588"
   },
@@ -193,7 +193,7 @@
   "name": "Vanguard FTSE Emerging Markets ETF",
   "primary_symbol": "VWO",
   "provenance": {
-    "fetched_at": "2026-12-20T11:48:12Z",
+    "fetched_at": "2026-12-27T12:51:08Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001000275"
@@ -202,103 +202,103 @@
   "sector_weights": [
     {
       "sector": "Information Technology",
-      "weight": 0.289905
+      "weight": 0.305786
     },
     {
       "sector": "Financials",
-      "weight": 0.187618
+      "weight": 0.187207
     },
     {
       "sector": "Consumer Discretionary",
-      "weight": 0.091388
+      "weight": 0.083064
     },
     {
       "sector": "Unknown",
-      "weight": 0.072543
-    },
-    {
-      "sector": "Communications",
-      "weight": 0.070997
+      "weight": 0.073702
     },
     {
       "sector": "Industrials",
-      "weight": 0.070252
+      "weight": 0.068284
     },
     {
       "sector": "Materials",
-      "weight": 0.066666
+      "weight": 0.065468
+    },
+    {
+      "sector": "Communications",
+      "weight": 0.064752
     },
     {
       "sector": "Energy",
-      "weight": 0.037314
+      "weight": 0.039477
     },
     {
       "sector": "Health Care",
-      "weight": 0.035907
+      "weight": 0.037353
     },
     {
       "sector": "Consumer Staples",
-      "weight": 0.033082
+      "weight": 0.032371
     },
     {
       "sector": "Utilities",
-      "weight": 0.026013
+      "weight": 0.024349
     },
     {
       "sector": "Real Estate",
-      "weight": 0.018315
+      "weight": 0.018187
     }
   ],
   "top_holdings": [
     {
       "isin": "TW0002330008",
       "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.154073
+      "weight": 0.158346
+    },
+    {
+      "name": "Vanguard Cmt Funds-Vanguard Market Liquidity Fund",
+      "weight": 0.031221
     },
     {
       "cusip": "G87572163",
       "isin": "KYG875721634",
       "name": "Tencent Holdings Ltd",
-      "weight": 0.032777
-    },
-    {
-      "name": "Vanguard Cmt Funds-Vanguard Market Liquidity Fund",
-      "weight": 0.028399
+      "weight": 0.027896
     },
     {
       "isin": "KYG017191142",
       "name": "Alibaba Group Holding Ltd",
-      "weight": 0.023904
+      "weight": 0.021205
     },
     {
       "isin": "TW0002454006",
       "name": "MediaTek Inc",
-      "weight": 0.01343
-    },
-    {
-      "name": "Vanguard Cmt Funds-Vanguard Market Liquidity Fund",
-      "weight": 0.012585
+      "weight": 0.015778
     },
     {
       "isin": "CNE1000002H1",
       "name": "China Construction Bank Corp",
-      "weight": 0.008864
+      "weight": 0.010546
     },
     {
-      "isin": "TW0002308004",
-      "name": "Delta Electronics Inc",
-      "weight": 0.008128
+      "name": "Vanguard Cmt Funds-Vanguard Market Liquidity Fund",
+      "weight": 0.009331
     },
     {
       "isin": "TW0002317005",
       "name": "Hon Hai Precision Industry Co Ltd",
-      "weight": 0.007995
+      "weight": 0.008266
+    },
+    {
+      "isin": "INE040A01034",
+      "name": "HDFC Bank Ltd",
+      "weight": 0.007636
     },
     {
       "cusip": "Y72596102",
       "isin": "INE002A01018",
       "name": "Reliance Industries Ltd",
-      "weight": 0.007902
+      "weight": 0.00754
     }
   ]
 }

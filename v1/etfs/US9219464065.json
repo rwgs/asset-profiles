@@ -3,32 +3,32 @@
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.99845
+      "weight": 0.998955
     },
     {
       "asset_class": "Cash",
-      "weight": 0.00156
+      "weight": 0.00101
     },
     {
       "asset_class": "Derivative-equity",
-      "weight": -1e-05
+      "weight": 3.5e-05
     }
   ],
-  "aum_usd": 99196193338.95,
+  "aum_usd": 100998159633.04,
   "category": "Developed Markets",
   "category_group": "Equities",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 1.00001
+      "weight": 0.999965
     },
     {
       "country": "Unknown",
-      "weight": -1e-05
+      "weight": 3.5e-05
     }
   ],
-  "holdings_count": 616,
+  "holdings_count": 603,
   "identifiers": {
     "isin": "US9219464065"
   },
@@ -44,7 +44,7 @@
   "name": "Vanguard High Dividend Yield ETF",
   "primary_symbol": "VYM",
   "provenance": {
-    "fetched_at": "2026-12-20T11:48:12Z",
+    "fetched_at": "2026-12-27T12:51:08Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036405"
@@ -53,51 +53,51 @@
   "sector_weights": [
     {
       "sector": "Financials",
-      "weight": 0.219121
+      "weight": 0.205767
     },
     {
       "sector": "Information Technology",
-      "weight": 0.164498
+      "weight": 0.156895
     },
     {
       "sector": "Health Care",
-      "weight": 0.131659
+      "weight": 0.143077
     },
     {
       "sector": "Industrials",
-      "weight": 0.123642
+      "weight": 0.116143
     },
     {
       "sector": "Energy",
-      "weight": 0.094367
+      "weight": 0.109901
     },
     {
       "sector": "Consumer Staples",
-      "weight": 0.077461
+      "weight": 0.081668
     },
     {
       "sector": "Consumer Discretionary",
-      "weight": 0.062761
+      "weight": 0.06073
     },
     {
       "sector": "Utilities",
-      "weight": 0.053832
+      "weight": 0.053167
     },
     {
       "sector": "Materials",
-      "weight": 0.035502
+      "weight": 0.036717
     },
     {
       "sector": "Communications",
-      "weight": 0.030695
+      "weight": 0.030049
     },
     {
       "sector": "Unknown",
-      "weight": 0.006351
+      "weight": 0.005817
     },
     {
       "sector": "Real Estate",
-      "weight": 0.000111
+      "weight": 6.8e-05
     }
   ],
   "top_holdings": [
@@ -105,61 +105,61 @@
       "cusip": "11135F101",
       "isin": "US11135F1012",
       "name": "Broadcom Inc",
-      "weight": 0.073507
+      "weight": 0.061138
     },
     {
       "cusip": "46625H100",
       "isin": "US46625H1005",
       "name": "JPMorgan Chase & Co",
-      "weight": 0.038181
+      "weight": 0.036321
     },
     {
       "cusip": "30233Q108",
       "isin": "US30233Q1085",
       "name": "ExxonMobil Holdings Corp",
-      "weight": 0.026257
+      "weight": 0.031071
     },
     {
       "cusip": "478160104",
       "isin": "US4781601046",
       "name": "Johnson & Johnson",
-      "weight": 0.025073
-    },
-    {
-      "cusip": "17275R102",
-      "isin": "US17275R1023",
-      "name": "Cisco Systems Inc",
-      "weight": 0.018601
+      "weight": 0.026532
     },
     {
       "cusip": "00287Y109",
       "isin": "US00287Y1091",
       "name": "AbbVie Inc",
-      "weight": 0.018034
-    },
-    {
-      "cusip": "060505104",
-      "isin": "US0605051046",
-      "name": "Bank of America Corp",
-      "weight": 0.016632
-    },
-    {
-      "cusip": "91324P102",
-      "isin": "US91324P1021",
-      "name": "UnitedHealth Group Inc",
-      "weight": 0.015188
-    },
-    {
-      "cusip": "149123101",
-      "isin": "US1491231015",
-      "name": "Caterpillar Inc",
-      "weight": 0.015024
+      "weight": 0.021042
     },
     {
       "cusip": "166764100",
       "isin": "US1667641005",
       "name": "Chevron Corp",
-      "weight": 0.014823
+      "weight": 0.017611
+    },
+    {
+      "cusip": "17275R102",
+      "isin": "US17275R1023",
+      "name": "Cisco Systems Inc",
+      "weight": 0.016642
+    },
+    {
+      "cusip": "742718109",
+      "isin": "US7427181091",
+      "name": "Procter & Gamble Co/The",
+      "weight": 0.015184
+    },
+    {
+      "cusip": "58933Y105",
+      "isin": "US58933Y1055",
+      "name": "Merck & Co Inc",
+      "weight": 0.014908
+    },
+    {
+      "cusip": "91324P102",
+      "isin": "US91324P1021",
+      "name": "UnitedHealth Group Inc",
+      "weight": 0.014811
     }
   ]
 }

@@ -1,51 +1,46 @@
 {
-  "as_of_date": "2026-07-31",
+  "as_of_date": "2027-07-31",
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.998379
+      "weight": 0.987626
     },
     {
       "asset_class": "Cash",
-      "weight": 0.001621
+      "weight": 0.012374
     }
   ],
-  "aum_usd": 5588678123.61,
+  "aum_usd": 6196970877.73,
   "category": "Developed Markets",
   "category_group": "Equities",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 0.881403
+      "weight": 0.899579
     },
     {
       "country": "Switzerland",
       "country_code": "CH",
-      "weight": 0.047274
+      "weight": 0.044861
     },
     {
       "country": "Canada",
       "country_code": "CA",
-      "weight": 0.043496
+      "weight": 0.030951
     },
     {
       "country": "Cayman Islands",
       "country_code": "KY",
-      "weight": 0.016346
+      "weight": 0.014713
     },
     {
       "country": "Taiwan, Province of China",
       "country_code": "TW",
-      "weight": 0.011252
-    },
-    {
-      "country": "Ireland",
-      "country_code": "IE",
-      "weight": 0.000229
+      "weight": 0.009895
     }
   ],
-  "holdings_count": 47,
+  "holdings_count": 46,
   "identifiers": {
     "isin": "US00214Q1040"
   },
@@ -61,7 +56,7 @@
   "name": "ARK Innovation ETF",
   "primary_symbol": "ARKK",
   "provenance": {
-    "fetched_at": "2026-12-20T11:48:12Z",
+    "fetched_at": "2026-12-27T12:51:08Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001579982"
@@ -70,31 +65,31 @@
   "sector_weights": [
     {
       "sector": "Health Care",
-      "weight": 0.277973
+      "weight": 0.282279
     },
     {
       "sector": "Information Technology",
-      "weight": 0.2151
+      "weight": 0.192294
     },
     {
       "sector": "Financials",
-      "weight": 0.17797
+      "weight": 0.172003
     },
     {
       "sector": "Consumer Discretionary",
-      "weight": 0.126692
+      "weight": 0.1347
     },
     {
       "sector": "Industrials",
-      "weight": 0.103932
-    },
-    {
-      "sector": "Communications",
-      "weight": 0.065587
+      "weight": 0.114104
     },
     {
       "sector": "Unknown",
-      "weight": 0.032746
+      "weight": 0.074885
+    },
+    {
+      "sector": "Communications",
+      "weight": 0.029736
     }
   ],
   "top_holdings": [
@@ -103,69 +98,66 @@
       "isin": "US88160R1014",
       "name": "TESLA INC",
       "symbol": "TSLA",
-      "weight": 0.096914
-    },
-    {
-      "cusip": "88023B103",
-      "isin": "US88023B1035",
-      "name": "TEMPUS AI INC",
-      "symbol": "TEM",
-      "weight": 0.048647
+      "weight": 0.1115
     },
     {
       "cusip": "84615Q103",
       "isin": "US84615Q1031",
       "name": "SPACE EXPLORATION TECHNOLOGIES CORP",
       "symbol": "SPCX",
-      "weight": 0.048509
+      "weight": 0.060189
+    },
+    {
+      "cusip": "88023B103",
+      "isin": "US88023B1035",
+      "name": "TEMPUS AI INC",
+      "symbol": "TEM",
+      "weight": 0.056991
     },
     {
       "isin": "CH0334081137",
       "name": "CRISPR THERAPEUTICS AG",
       "symbol": "CRSP",
-      "weight": 0.047117
-    },
-    {
-      "cusip": "82509L107",
-      "isin": "CA82509L1076",
-      "name": "SHOPIFY INC",
-      "symbol": "SHOP",
-      "weight": 0.043351
-    },
-    {
-      "cusip": "19260Q107",
-      "isin": "US19260Q1076",
-      "name": "COINBASE GLOBAL INC",
-      "symbol": "COIN",
-      "weight": 0.041478
-    },
-    {
-      "cusip": "007903107",
-      "isin": "US0079031078",
-      "name": "ADVANCED MICRO DEVICES INC",
-      "symbol": "AMD",
-      "weight": 0.039649
+      "weight": 0.044656
     },
     {
       "cusip": "172573107",
       "isin": "US1725731079",
       "name": "CIRCLE INTERNET GROUP INC",
       "symbol": "CRCL",
-      "weight": 0.038846
+      "weight": 0.044637
     },
     {
-      "cusip": "770700102",
-      "isin": "US7707001027",
-      "name": "ROBINHOOD MARKETS INC",
-      "symbol": "HOOD",
-      "weight": 0.036184
+      "name": "OPENAI GROUP PBC SERIES C",
+      "weight": 0.040241
+    },
+    {
+      "cusip": "19260Q107",
+      "isin": "US19260Q1076",
+      "name": "COINBASE GLOBAL INC",
+      "symbol": "COIN",
+      "weight": 0.037592
     },
     {
       "cusip": "90184D100",
       "isin": "US90184D1000",
       "name": "TWIST BIOSCIENCE CORP",
       "symbol": "TWST",
-      "weight": 0.032937
+      "weight": 0.033186
+    },
+    {
+      "cusip": "82509L107",
+      "isin": "CA82509L1076",
+      "name": "SHOPIFY INC",
+      "symbol": "SHOP",
+      "weight": 0.030809
+    },
+    {
+      "cusip": "67066G104",
+      "isin": "US67066G1040",
+      "name": "NVIDIA CORP",
+      "symbol": "NVDA",
+      "weight": 0.029459
     }
   ]
 }

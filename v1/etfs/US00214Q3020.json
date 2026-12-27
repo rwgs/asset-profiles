@@ -1,36 +1,36 @@
 {
-  "as_of_date": "2026-07-31",
+  "as_of_date": "2027-07-31",
   "asset_class_weights": [
     {
       "asset_class": "Equity",
-      "weight": 0.99819
+      "weight": 0.996227
     },
     {
       "asset_class": "Cash",
-      "weight": 0.00181
+      "weight": 0.003773
     }
   ],
-  "aum_usd": 1558357006.37,
+  "aum_usd": 2218350171.81,
   "category": "Developed Markets",
   "category_group": "Health Care",
   "country_weights": [
     {
       "country": "United States",
       "country_code": "US",
-      "weight": 0.904428
+      "weight": 0.920637
     },
     {
       "country": "Switzerland",
       "country_code": "CH",
-      "weight": 0.062974
+      "weight": 0.052926
     },
     {
       "country": "United Kingdom",
       "country_code": "GB",
-      "weight": 0.032598
+      "weight": 0.026437
     }
   ],
-  "holdings_count": 33,
+  "holdings_count": 35,
   "identifiers": {
     "isin": "US00214Q3020"
   },
@@ -46,7 +46,7 @@
   "name": "ARK Genomic Revolution ETF",
   "primary_symbol": "ARKG",
   "provenance": {
-    "fetched_at": "2026-12-20T11:48:12Z",
+    "fetched_at": "2026-12-27T12:51:08Z",
     "license": "public domain",
     "source": "SEC EDGAR N-PORT",
     "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001579982"
@@ -55,82 +55,82 @@
   "sector_weights": [
     {
       "sector": "Health Care",
-      "weight": 0.99819
+      "weight": 0.996227
     },
     {
       "sector": "Unknown",
-      "weight": 0.00181
+      "weight": 0.003773
     }
   ],
   "top_holdings": [
     {
-      "cusip": "88025U109",
-      "isin": "US88025U1097",
-      "name": "10X GENOMICS INC",
-      "symbol": "TXG",
-      "weight": 0.093879
+      "cusip": "88023B103",
+      "isin": "US88023B1035",
+      "name": "TEMPUS AI INC",
+      "symbol": "TEM",
+      "weight": 0.084864
     },
     {
       "cusip": "90184D100",
       "isin": "US90184D1000",
       "name": "TWIST BIOSCIENCE CORP",
       "symbol": "TWST",
-      "weight": 0.077238
+      "weight": 0.082288
     },
     {
-      "cusip": "88023B103",
-      "isin": "US88023B1035",
-      "name": "TEMPUS AI INC",
-      "symbol": "TEM",
-      "weight": 0.065568
-    },
-    {
-      "isin": "CH0334081137",
-      "name": "CRISPR THERAPEUTICS AG",
-      "symbol": "CRSP",
-      "weight": 0.062808
-    },
-    {
-      "cusip": "71535D106",
-      "isin": "US71535D1063",
-      "name": "PERSONALIS INC",
-      "symbol": "PSNL",
-      "weight": 0.054705
+      "cusip": "88025U109",
+      "isin": "US88025U1097",
+      "name": "10X GENOMICS INC",
+      "symbol": "TXG",
+      "weight": 0.080124
     },
     {
       "cusip": "00091E109",
       "isin": "US00091E1091",
       "name": "ABSCI CORP",
       "symbol": "ABSI",
-      "weight": 0.051362
+      "weight": 0.054595
+    },
+    {
+      "isin": "CH0334081137",
+      "name": "CRISPR THERAPEUTICS AG",
+      "symbol": "CRSP",
+      "weight": 0.052819
     },
     {
       "cusip": "40131M109",
       "isin": "US40131M1099",
       "name": "GUARDANT HEALTH INC",
       "symbol": "GH",
-      "weight": 0.047389
+      "weight": 0.050314
     },
     {
-      "cusip": "452327109",
-      "isin": "US4523271090",
-      "name": "ILLUMINA INC",
-      "symbol": "ILMN",
-      "weight": 0.047354
-    },
-    {
-      "cusip": "532457108",
-      "isin": "US5324571083",
-      "name": "ELI LILLY & COMPANY",
-      "symbol": "LLY",
-      "weight": 0.046814
+      "cusip": "632307104",
+      "isin": "US6323071042",
+      "name": "NATERA INC",
+      "symbol": "NTRA",
+      "weight": 0.047789
     },
     {
       "cusip": "14167L103",
       "isin": "US14167L1035",
       "name": "CAREDX INC",
       "symbol": "CDNA",
-      "weight": 0.042959
+      "weight": 0.04373
+    },
+    {
+      "cusip": "532457108",
+      "isin": "US5324571083",
+      "name": "ELI LILLY & COMPANY",
+      "symbol": "LLY",
+      "weight": 0.04322
+    },
+    {
+      "cusip": "452327109",
+      "isin": "US4523271090",
+      "name": "ILLUMINA INC",
+      "symbol": "ILMN",
+      "weight": 0.040785
     }
   ]
 }
