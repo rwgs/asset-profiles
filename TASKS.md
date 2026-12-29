@@ -1771,6 +1771,34 @@ one fix, and `v1/` no longer holds any of them.
   - Dependencies or blockers: none in code. The licence question is the only
     thing that can stop it, and it is answerable before any work.
 
+- [ ] **T27 (Phase 2 follow-on).** Date an ETF record by its holdings, not by
+  its fund's fiscal year end. **Found 2026-12-20 by a site that reads N-PORT filings
+  itself.**
+  - `parse_nport_xml` in `scripts/sources/edgar.py` takes `as_of_date` from
+    `repPdEnd`, which is the end of the fund's fiscal year. The month the
+    holdings are for is `repPdDate`. A filing of VOO's read that day had
+    2026-12-31 in the first and 2026-09-30 in the second.
+  - So a record can carry a date still to come: at `9f876438b2`, of the 48
+    records in `v1/etfs/`, all dated, 28 are later than that refresh's own day,
+    2026-12-27, the latest 2027-07-31. The others are wrong as well unless the
+    filing is for the last month of the fiscal year.
+  - Why it matters: a client cannot tell how old a record's weights are, and
+    one that takes the newest record would take the wrong one.
+  - Scope: read `repPdDate`, and give the fixture in
+    `scripts/tests/test_edgar.py`, which has only `repPdEnd`, both tags with
+    different dates.
+  - Acceptance criteria: after a refresh, every record built from an N-PORT
+    filing has that filing's `repPdDate` as its `as_of_date`, and a look through
+    all of `v1/etfs/` finds none later than the day it was built.
+  - Automated validation: a test that fails while `repPdEnd` is read; and
+    whether `validate.py` should refuse a date later than the build, which
+    would have caught this.
+  - Manual validation: compare two funds' dates with `repPdDate` in the filings
+    the build read, by their accession numbers, which `source_url` does not give;
+    at least one whose fiscal year ends in another month.
+  - Dependencies or blockers: none. The weekly refresh rebuilds the records once
+    the fix is on `main`.
+
 - [~] **T3.** Make text I/O and diagnostics platform-independent.
   **Submitted as [#8](https://github.com/wealthfolio/asset-profiles/pull/8),
   2026-09-02. Awaiting CI approval (P1) and review. Committed on `origin/main`
